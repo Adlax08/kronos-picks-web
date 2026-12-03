@@ -234,6 +234,29 @@
 .market-row .m-detail { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: #6B7280; }
 .market-row.strong .m-pick { color: #047857; }
 
+/* Marcador exacto: sub-bloque dentro del desplegable del partido. */
+.scoreboard-block {
+  margin: 0.35rem 1rem 0.6rem;
+  padding: 0.5rem 0 0.15rem;
+  border-top: 1px dashed #e5e7eb;
+}
+.scoreboard-head {
+  display: flex; align-items: center; gap: 0.4rem;
+  padding: 0.2rem 0 0.45rem;
+}
+.scoreboard-head .material-symbols-outlined { font-size: 15px; color: #6B7280; }
+.scoreboard-title {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.07em; color: #4b5563;
+}
+.scoreboard-best {
+  margin-left: auto;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: #6B7280;
+}
+.scoreboard-best strong { color: #047857; }
+.scoreboard-rows .market-row { padding-left: 0; padding-right: 0; }
+.scoreboard-rows .market-row:first-child { border-top: 0; }
+
 .league-tag {
   font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; font-weight: 600;
   letter-spacing: 0.06em; color: #4b5563;

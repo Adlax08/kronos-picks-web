@@ -240,6 +240,49 @@
       </div>
       ${p.note ? `<p class="font-label-sm text-[10px] text-on-surface-variant mt-3">${esc(p.note)}</p>` : ""}`;
   }
+  function _matchKey(home, away) {
+    return `${String(home || "").trim().toLowerCase()}|${String(away || "").trim().toLowerCase()}`;
+  }
+
+  /* Marcadores exactos: deporte oculto (registry.Sport.hidden). Su carta se
+     muestra dentro del partido de fútbol, no como pestaña propia. */
+  function _scoreboardMap(day) {
+    const marcadores = ((day || {}).results || {}).marcadores || {};
+    const map = {};
+    (marcadores.predictions || []).forEach((p) => {
+      if (!p || !p.home || !p.away) return;
+      map[_matchKey(p.home, p.away)] = {
+        context: p.context || "",
+        markets: p.markets || [],
+        score_pick: p.score_pick || "",
+        score_prob: p.score_prob,
+        league_label: p.league_label || "",
+      };
+    });
+    return map;
+  }
+
+  function scoreboardHTML(sb) {
+    if (!sb || !(sb.markets || []).length) return "";
+    const mejor = sb.score_pick || (sb.markets[0] || {}).pick || "";
+    const filas = sb.markets.map((m, i) => `
+      <div class="market-row ${m.strong ? "strong" : ""}">
+        <span class="m-label">#${i + 1}</span>
+        <span class="m-pick">${esc(m.pick)}</span>
+        <span class="m-prob" data-target="${m.prob ?? ""}">${m.prob != null ? "0%" : "-"}</span>
+        <span class="m-detail"></span>
+      </div>`).join("");
+    return `
+      <div class="scoreboard-block">
+        <div class="scoreboard-head">
+          <span class="material-symbols-outlined">scoreboard</span>
+          <span class="scoreboard-title">Marcador exacto</span>
+          ${mejor ? `<span class="scoreboard-best">Más probable <strong>${esc(mejor)}</strong>${sb.score_prob != null ? ` · ${fmtProb(sb.score_prob)}` : ""}</span>` : ""}
+        </div>
+        <div class="scoreboard-rows">${filas}</div>
+      </div>`;
+  }
+
   function gameRowHTML(g) {
     const conv = g.convergence === true;
     return `
@@ -275,6 +318,7 @@
               <span class="m-prob" data-target="${m.prob ?? ""}">${m.prob != null ? "0%" : "-"}</span>
               <span class="m-detail">${esc(m.detail)}</span>
             </div>`).join("")}
+          ${scoreboardHTML(g.scoreboard)}
         </div>
       </div>`;
   }
@@ -361,6 +405,8 @@
   /* ═══════════ REGISTRO DE PICKS (últimos 30 días) ═══════════ */
 
   const SPORT_NAMES = { beisbol: "Béisbol", tenis: "Tenis", futbol: "Fútbol", amfut: "NFL/NCAAF", basquet: "Básquetbol" };
+  /* Deportes que no se listan como pestaña: su contenido va dentro del partido. */
+  const HIDDEN_SPORTS = new Set(["marcadores"]);
   const ESTADO_CLASS = {
     GANADO: "estado-ganado", PERDIDO: "estado-perdido",
     PENDIENTE: "estado-pendiente", ANULADO: "estado-anulado",
@@ -1031,7 +1077,7 @@
     staticDay = day;
     staticResults = results;
     els.resultsSection.classList.remove("hidden");
-    els.dateHint.textContent = `${fmtDateLong(date)} · ${day.sports_total || 0} partidos`;
+    els.dateHint.textContent = `${fmtDateLong(date)} · ${day.sports_total || "0 partidos"}`;
     renderStaticSports();
     renderStaticSport();
     renderDayResults($("liveDayResults"), results);
@@ -1043,6 +1089,7 @@
     const res = day.results || {};
     const sports = day.sports || [];
     const keys = Object.keys(res).filter((k) => {
+      if (HIDDEN_SPORTS.has(k)) return false;
       const r = res[k] || {};
       return (r.predictions && r.predictions.length) || (r.picks && r.picks.length);
     });
@@ -1098,7 +1145,14 @@
     els.leagueSelect.value = codes.includes(prev) ? prev : "ALL";
     const league = els.leagueSelect.value;
 
-    const preds = predictions.filter((g) => league === "ALL" || g.league_code === league);
+    const scoreboards = _scoreboardMap(day);
+    const preds = predictions
+      .filter((g) => league === "ALL" || g.league_code === league)
+      .map((g) => {
+        if (g.scoreboard) return g;
+        const sb = scoreboards[_matchKey(g.home, g.away)];
+        return sb ? { ...g, scoreboard: sb } : g;
+      });
     const pks = picks.filter((p) => league === "ALL" || p.league_code === league);
     const rmap = _resultsMap(staticResults);
     buildLogoMap(predictions);
