@@ -404,7 +404,7 @@
 
   /* ═══════════ REGISTRO DE PICKS (últimos 30 días) ═══════════ */
 
-  const SPORT_NAMES = { beisbol: "Béisbol", tenis: "Tenis", futbol: "Fútbol", amfut: "NFL/NCAAF", basquet: "Básquetbol" };
+  const SPORT_NAMES = { beisbol: "Béisbol", tenis: "Tenis", futbol: "Fútbol", amfut: "NFL/NCAAF", basquet: "Básquetbol", esports: "Esports" };
   /* Deportes que no se listan como pestaña: su contenido va dentro del partido. */
   const HIDDEN_SPORTS = new Set(["marcadores"]);
   const ESTADO_CLASS = {
