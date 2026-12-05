@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T12:11:51",
- "sports_total": "81 partidos",
+ "generated_at": "2026-12-05T14:11:49",
+ "sports_total": "63 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -310,8 +310,8 @@
    "date": "2026-12-05",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 9,
-   "message": "9 partidos proyectados",
+   "n": 7,
+   "message": "7 partidos proyectados",
    "picks": [
     {
      "match": "Arthur Nagel vs Walid Ahouda",
@@ -378,6 +378,21 @@
      "estado": "PENDIENTE"
     },
     {
+     "match": "Gonzalo Zeitune vs Lorenzo Bocchi",
+     "market": "HANDICAP SETS",
+     "pick": "Lorenzo Bocchi +1.5",
+     "prob": 0.9011,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": "EV +21.7% · momio 1.3509",
+     "edge": 0.19320000000000004,
+     "ev": 0.21729599,
+     "odds": 1.3509,
+     "line": 1.5,
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour"
+    },
+    {
      "match": "Leo Raquillet vs Sergey Fomin",
      "market": "HANDICAP SETS",
      "pick": "Sergey Fomin +1.5",
@@ -408,6 +423,21 @@
      "edge": null,
      "ev": null,
      "estado": "PENDIENTE"
+    },
+    {
+     "match": "Gonzalo Zeitune vs Lorenzo Bocchi",
+     "market": "ML",
+     "pick": "Lorenzo Bocchi",
+     "prob": 0.86,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": "EV +60.8% · momio 1.8696",
+     "edge": null,
+     "ev": 0.607856,
+     "odds": 1.8696,
+     "line": null,
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour"
     },
     {
      "match": "Arthur Nagel vs Walid Ahouda",
@@ -559,14 +589,15 @@
      "pick": "Michiel De Krom +1.5",
      "prob": 0.7445999999999999,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": "EV +149.4% · momio 3.35",
-     "edge": 0.5277,
-     "ev": 1.4944099999999998,
-     "odds": 3.35,
-     "line": 1.5,
+     "units": null,
+     "note": null,
      "league_code": "CHALLENGER",
-     "league_label": "ATP Challenger Tour"
+     "league_label": "ATP Challenger Tour",
+     "odds": 3.35,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Nicolas Zanellato vs Rafael Tosetto",
@@ -605,14 +636,15 @@
      "pick": "Noah Lopez",
      "prob": 0.7142999999999999,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": "EV +4.7% · momio 1.4651",
-     "edge": null,
-     "ev": 0.04652092999999996,
-     "odds": 1.4651,
-     "line": null,
+     "units": null,
+     "note": null,
      "league_code": "CHALLENGER",
-     "league_label": "ATP Challenger Tour"
+     "league_label": "ATP Challenger Tour",
+     "odds": 2.3,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Edoardo Cherie Ligniere vs Ergi Kirkin",
@@ -632,59 +664,6 @@
     }
    ],
    "predictions": [
-    {
-     "home": "Clara Burel",
-     "away": "Teodora Kostovic",
-     "home_logo": "https://a.espncdn.com/i/headshots/tennis/players/full/3508.png",
-     "away_logo": "https://a.espncdn.com/i/headshots/tennis/players/full/16002.png",
-     "home_flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
-     "away_flag": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "WTA",
-     "league_label": "WTA Tour",
-     "context": "Open Angers Loire Trélazé, Hard, Ronda: Semifinal, BO3",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Ganador del partido",
-       "pick": "Teodora Kostovic",
-       "prob": 0.5368999999999999,
-       "detail": "Clara Burel 46% · Teodora Kostovic 54%",
-       "strong": false
-      },
-      {
-       "label": "Total Juegos O/U",
-       "pick": "UNDER",
-       "prob": 0.5714,
-       "detail": "UNDER 22.5 · 57% · Proyectado 20.6",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Juegos",
-       "pick": "Clara Burel",
-       "prob": 0.5957,
-       "detail": "Clara Burel +2.5 (mercado) · 60%",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Sets",
-       "pick": "Teodora Kostovic",
-       "prob": 0.5943,
-       "detail": "Hándicap Sets -1.5 · 41% · (+146)",
-       "strong": false
-      },
-      {
-       "label": "Juegos 1er Set O/U",
-       "pick": "UNDER",
-       "prob": 0.5254,
-       "detail": "UNDER 9.5 · 53% · Proyectado 9.2",
-       "strong": false
-      }
-     ],
-     "convergence": false,
-     "momentum_ok": true
-    },
     {
      "home": "Facundo Mena",
      "away": "Valerio Aboian",
@@ -707,17 +686,10 @@
        "strong": true
       },
       {
-       "label": "Total Juegos O/U",
-       "pick": "UNDER",
-       "prob": 0.5291,
-       "detail": "UNDER 23.5 · 53% · Proyectado 23.0",
-       "strong": false
-      },
-      {
        "label": "Hándicap Juegos",
-       "pick": "Facundo Mena",
-       "prob": 0.5003,
-       "detail": "Facundo Mena -2.5 (mercado) · 50%",
+       "pick": "Valerio Aboian",
+       "prob": 0.6719,
+       "detail": "Valerio Aboian +5.5 (mercado) · 67%",
        "strong": false
       },
       {
@@ -762,15 +734,15 @@
       {
        "label": "Total Juegos O/U",
        "pick": "OVER",
-       "prob": 0.5199,
-       "detail": "OVER 22.5 · 52% · Proyectado 23.4",
+       "prob": 0.5316,
+       "detail": "OVER 19.5 · 53% · Proyectado 23.4",
        "strong": false
       },
       {
        "label": "Hándicap Juegos",
-       "pick": "Jamie Mackenzie",
-       "prob": 0.5848,
-       "detail": "Jamie Mackenzie +1.5 (mercado) · 58%",
+       "pick": "Garrett Johns",
+       "prob": 0.6748,
+       "detail": "Garrett Johns +4.5 (mercado) · 67%",
        "strong": false
       },
       {
@@ -845,59 +817,6 @@
      "momentum_ok": false
     },
     {
-     "home": "Bastian Malla",
-     "away": "Michiel De Krom",
-     "home_logo": "",
-     "away_logo": "",
-     "home_flag": "",
-     "away_flag": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "CHALLENGER",
-     "league_label": "ATP Challenger Tour",
-     "context": "Bogotá challenger, Clay, BO3",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Ganador del partido",
-       "pick": "Michiel De Krom",
-       "prob": 0.6208,
-       "detail": "Bastian Malla 38% · Michiel De Krom 62%",
-       "strong": true
-      },
-      {
-       "label": "Total Juegos O/U",
-       "pick": "UNDER",
-       "prob": 0.5601,
-       "detail": "UNDER 24.5 · 56% · Proyectado 22.0",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Juegos",
-       "pick": "Michiel De Krom",
-       "prob": 0.6605,
-       "detail": "Michiel De Krom +3.5 (mercado) · 66%",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Sets",
-       "pick": "Michiel De Krom",
-       "prob": 0.7445999999999999,
-       "detail": "Hándicap Sets -1.5 · 26% · (+292)",
-       "strong": false
-      },
-      {
-       "label": "Juegos 1er Set O/U",
-       "pick": "OVER",
-       "prob": 0.5178,
-       "detail": "OVER 9.5 · 52% · Proyectado 9.6",
-       "strong": false
-      }
-     ],
-     "convergence": false,
-     "momentum_ok": true
-    },
-    {
      "home": "Gonzalo Zeitune",
      "away": "Lorenzo Bocchi",
      "home_logo": "",
@@ -920,16 +839,16 @@
       },
       {
        "label": "Total Juegos O/U",
-       "pick": "OVER",
-       "prob": 0.5219,
-       "detail": "OVER 19.0 · 52% · Proyectado 20.9",
+       "pick": "UNDER",
+       "prob": 0.6654,
+       "detail": "UNDER 26.5 · 67% · Proyectado 20.9",
        "strong": false
       },
       {
        "label": "Hándicap Juegos",
-       "pick": "Gonzalo Zeitune",
-       "prob": 0.5481,
-       "detail": "Gonzalo Zeitune +5.5 (mercado) · 55%",
+       "pick": "Lorenzo Bocchi",
+       "prob": 0.673,
+       "detail": "Lorenzo Bocchi +1.5 (mercado) · 67%",
        "strong": false
       },
       {
@@ -974,15 +893,15 @@
       {
        "label": "Total Juegos O/U",
        "pick": "UNDER",
-       "prob": 0.5837,
-       "detail": "UNDER 22.5 · 58% · Proyectado 22.0",
+       "prob": 0.6584,
+       "detail": "UNDER 26.5 · 66% · Proyectado 22.0",
        "strong": false
       },
       {
        "label": "Hándicap Juegos",
-       "pick": "Gabriele Crivellaro",
-       "prob": 0.5807,
-       "detail": "Gabriele Crivellaro +3.5 (mercado) · 58%",
+       "pick": "Noah Lopez",
+       "prob": 0.6563,
+       "detail": "Noah Lopez +1.5 (mercado) · 66%",
        "strong": false
       },
       {
@@ -1096,11 +1015,11 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 21.2,
+   "elapsed_s": 17.0,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true,
-   "picks_total_brutos": 8,
+   "picks_total_brutos": 9,
    "picks_policy": {
     "mercados_excluidos": [
      "HANDICAP JUEGOS",
@@ -1110,7 +1029,7 @@
      "CHALLENGER": 0.7
     },
     "conservados": 3,
-    "descartados": 5
+    "descartados": 6
    }
   },
   "futbol": {
@@ -1118,8 +1037,8 @@
    "date": "2026-12-05",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 21,
-   "message": "21 partidos proyectados",
+   "n": 12,
+   "message": "12 partidos proyectados",
    "picks": [
     {
      "match": "Aston Villa vs Crystal Palace",
@@ -1163,13 +1082,13 @@
      "tier": "TOP PICK",
      "units": "2.0",
      "note": ">=70%",
-     "odds": 1.3534,
+     "odds": 1.8475,
      "line": null,
      "edge": null,
-     "ev": 0.1755963418676661,
+     "ev": 0.6047836867153192,
      "convergence": true,
      "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-05T18:08:18.840754+00:00",
+     "odds_checked_at": "2026-12-05T20:08:17.270310+00:00",
      "league_code": "ITA",
      "league_label": "Serie A"
     },
@@ -1211,17 +1130,15 @@
      "pick": "O/U 1.5: OVER",
      "prob": 0.8597433328163299,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": ">=75%",
+     "units": null,
+     "note": null,
+     "league_code": "FRA",
+     "league_label": "Ligue 1",
      "odds": null,
-     "line": 1.5,
+     "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "league_code": "FRA",
-     "league_label": "Ligue 1"
+     "estado": "PENDIENTE"
     },
     {
      "match": "Grimsby Town vs Oldham Athletic",
@@ -1261,17 +1178,15 @@
      "pick": "O/U 1.5: OVER",
      "prob": 0.8447522791031599,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": ">=75%",
+     "units": null,
+     "note": null,
+     "league_code": "ENG",
+     "league_label": "Premier League",
      "odds": null,
-     "line": 1.5,
+     "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "league_code": "ENG",
-     "league_label": "Premier League"
+     "estado": "PENDIENTE"
     },
     {
      "match": "Reading vs Stockport County",
@@ -1313,13 +1228,13 @@
      "tier": "MUY BUENO",
      "units": "1.5",
      "note": ">=75%",
-     "odds": null,
+     "odds": 1.4016,
      "line": 1.5,
      "edge": null,
-     "ev": null,
+     "ev": 0.17225970802170953,
      "convergence": true,
      "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-05T18:08:18.840754+00:00",
+     "odds_checked_at": "2026-12-05T20:08:17.270310+00:00",
      "league_code": "FRA",
      "league_label": "Ligue 1"
     },
@@ -1361,17 +1276,15 @@
      "pick": "O/U 1.5: OVER",
      "prob": 0.8262439883264088,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": ">=75%",
+     "units": null,
+     "note": null,
+     "league_code": "FRA",
+     "league_label": "Ligue 1",
      "odds": null,
-     "line": 1.5,
+     "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-05T18:08:18.840754+00:00",
-     "league_code": "FRA",
-     "league_label": "Ligue 1"
+     "estado": "PENDIENTE"
     },
     {
      "match": "Exeter City vs Stevenage",
@@ -1388,6 +1301,24 @@
      "edge": null,
      "ev": null,
      "estado": "PENDIENTE"
+    },
+    {
+     "match": "AZ Alkmaar vs PSV Eindhoven",
+     "market": "O/U 1.5",
+     "pick": "O/U 1.5: OVER",
+     "prob": 0.8261331146090529,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": ">=75%",
+     "odds": null,
+     "line": 1.5,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "PropLine",
+     "odds_checked_at": "2026-12-05T20:08:17.270310+00:00",
+     "league_code": "NED",
+     "league_label": "Eredivisie"
     },
     {
      "match": "Al Fayha vs Al Fateh",
@@ -1461,17 +1392,15 @@
      "pick": "O/U 1.5: OVER",
      "prob": 0.8072566686569377,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": ">=75%",
+     "units": null,
+     "note": null,
+     "league_code": "FAC",
+     "league_label": "FA Cup",
      "odds": null,
-     "line": 1.5,
+     "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "league_code": "FAC",
-     "league_label": "FA Cup"
+     "estado": "PENDIENTE"
     },
     {
      "match": "Al Riyadh vs Al Hazem",
@@ -1513,17 +1442,15 @@
      "pick": "O/U 1.5: OVER",
      "prob": 0.8009087493189317,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": ">=75%",
+     "units": null,
+     "note": null,
+     "league_code": "ENG",
+     "league_label": "Premier League",
      "odds": null,
-     "line": 1.5,
+     "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "league_code": "ENG",
-     "league_label": "Premier League"
+     "estado": "PENDIENTE"
     },
     {
      "match": "Santa Clara vs FC Porto",
@@ -1531,17 +1458,15 @@
      "pick": "O/U 1.5: OVER",
      "prob": 0.7615737594737186,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": ">=75%",
-     "odds": 6.14,
-     "line": 1.5,
-     "edge": null,
-     "ev": 3.6760628831686324,
-     "convergence": true,
-     "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-05T18:08:18.840754+00:00",
+     "units": null,
+     "note": null,
      "league_code": "POR",
-     "league_label": "Primeira Liga"
+     "league_label": "Primeira Liga",
+     "odds": 6.14,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Eintracht Frankfurt vs Werder Bremen",
@@ -1549,17 +1474,15 @@
      "pick": "O/U 2.5: OVER",
      "prob": 0.7565472803933158,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": ">=70%",
-     "odds": null,
-     "line": 2.5,
+     "units": null,
+     "note": null,
+     "league_code": "GER",
+     "league_label": "Bundesliga",
+     "odds": 4.54,
+     "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-05T18:08:18.840754+00:00",
-     "league_code": "GER",
-     "league_label": "Bundesliga"
+     "estado": "PENDIENTE"
     },
     {
      "match": "Sparta Rotterdam vs NEC Nijmegen",
@@ -1567,17 +1490,15 @@
      "pick": "O/U 2.5: OVER",
      "prob": 0.7296566786734633,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": ">=70%",
+     "units": null,
+     "note": null,
+     "league_code": "NED",
+     "league_label": "Eredivisie",
      "odds": null,
-     "line": 2.5,
+     "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-05T18:08:18.840754+00:00",
-     "league_code": "NED",
-     "league_label": "Eredivisie"
+     "estado": "PENDIENTE"
     },
     {
      "match": "Braga vs Arouca",
@@ -1593,7 +1514,7 @@
      "ev": null,
      "convergence": true,
      "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-05T18:08:18.840754+00:00",
+     "odds_checked_at": "2026-12-05T20:08:17.270310+00:00",
      "league_code": "POR",
      "league_label": "Primeira Liga"
     },
@@ -1603,17 +1524,15 @@
      "pick": "O/U 2.5: OVER",
      "prob": 0.7279452710618681,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": ">=70%",
+     "units": null,
+     "note": null,
+     "league_code": "ITA",
+     "league_label": "Serie A",
      "odds": null,
-     "line": 2.5,
+     "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-05T18:08:18.840754+00:00",
-     "league_code": "ITA",
-     "league_label": "Serie A"
+     "estado": "PENDIENTE"
     },
     {
      "match": "Cruz Azul vs Toluca",
@@ -1632,6 +1551,24 @@
      "odds_checked_at": "",
      "league_code": "MEX",
      "league_label": "Liga MX"
+    },
+    {
+     "match": "Monaco vs Angers",
+     "market": "1X2",
+     "pick": "1X2: HOME (1)",
+     "prob": 0.7254745499530274,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=70%",
+     "odds": 1.6993,
+     "line": null,
+     "edge": null,
+     "ev": 0.23279890273517945,
+     "convergence": true,
+     "odds_provider": "PropLine",
+     "odds_checked_at": "2026-12-05T20:08:17.270310+00:00",
+     "league_code": "FRA",
+     "league_label": "Ligue 1"
     },
     {
      "match": "Barrow vs Kidderminster Harriers",
@@ -1657,17 +1594,15 @@
      "pick": "O/U 2.5: OVER",
      "prob": 0.7217219858865505,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": ">=70%",
+     "units": null,
+     "note": null,
+     "league_code": "ESP",
+     "league_label": "La Liga",
      "odds": null,
-     "line": 2.5,
+     "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-05T18:08:18.840754+00:00",
-     "league_code": "ESP",
-     "league_label": "La Liga"
+     "estado": "PENDIENTE"
     },
     {
      "match": "Lens vs Le Havre AC",
@@ -1695,220 +1630,18 @@
      "tier": "TOP PICK",
      "units": "2.0",
      "note": ">=70%",
-     "odds": null,
+     "odds": 4.99,
      "line": 2.5,
      "edge": null,
-     "ev": null,
+     "ev": 2.4959835409221345,
      "convergence": true,
      "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-05T18:08:18.840754+00:00",
+     "odds_checked_at": "2026-12-05T20:08:17.270310+00:00",
      "league_code": "ENG",
      "league_label": "Premier League"
     }
    ],
    "predictions": [
-    {
-     "home": "Manchester United",
-     "away": "Coventry City",
-     "home_logo": "data/logos/f6d8fc40cd27b99b.png",
-     "away_logo": "data/logos/3895353d11fe9b91.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ENG",
-     "league_label": "Premier League",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "Manchester United",
-       "prob": 0.5791789518711095,
-       "detail": "Local 58% · Empate 26% · Visitante 16%",
-       "strong": false
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "1X",
-       "prob": 0.8420394499567636,
-       "detail": "1X 84% · X2 42% · 12 74%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "OVER",
-       "prob": 0.5885727911991532,
-       "detail": "OVER 2.5 goles · 59%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.8447522791031599,
-       "detail": "OVER 1.5 goles · 84%",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "SÍ",
-       "prob": 0.6047288792309398,
-       "detail": "BTTS Sí 60%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 3.15",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "AWAY +1.5",
-       "prob": 0.647438753189103,
-       "detail": "Línea +1.5 · AWAY 65%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "LOCAL OVER",
-       "prob": 0.6474027343787273,
-       "detail": "LOCAL OVER 1.5 goles 65%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "2-0 10.2% · 2-1 9.9% · 1-1 9.5%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "2-0",
-        "prob": 0.1016,
-        "detail": "10.2%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "2-1",
-        "prob": 0.0993,
-        "detail": "9.9%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "1-1",
-        "prob": 0.0946,
-        "detail": "9.5%",
-        "strong": false
-       }
-      ],
-      "score_pick": "2-0",
-      "score_prob": 0.10155,
-      "league_label": "Premier League"
-     }
-    },
-    {
-     "home": "Nottingham Forest",
-     "away": "Brighton & Hove Albion",
-     "home_logo": "data/logos/9c144c3e8cc19b7e.png",
-     "away_logo": "data/logos/272eb8bf479b8427.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ENG",
-     "league_label": "Premier League",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "Brighton & Hove Albion",
-       "prob": 0.6814934887115736,
-       "detail": "Local 12% · Empate 20% · Visitante 68%",
-       "strong": true
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "X2",
-       "prob": 0.8779786244653276,
-       "detail": "1X 32% · X2 88% · 12 80%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "OVER",
-       "prob": 0.5606917383630367,
-       "detail": "OVER 2.5 goles · 56%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.8009087493189317,
-       "detail": "OVER 1.5 goles · 80%",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "NO",
-       "prob": 0.5226383717448951,
-       "detail": "BTTS Sí 48%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 2.97",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "AWAY +1.5",
-       "prob": 0.988751383374543,
-       "detail": "Línea +1.5 · AWAY 99%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "LOCAL UNDER",
-       "prob": 0.9243246478954659,
-       "detail": "LOCAL UNDER 1.5 goles 92%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "0-2 12.0% · 0-1 11.0% · 1-2 9.7%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "0-2",
-        "prob": 0.12,
-        "detail": "12.0%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "0-1",
-        "prob": 0.1096,
-        "detail": "11.0%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "1-2",
-        "prob": 0.097,
-        "detail": "9.7%",
-        "strong": false
-       }
-      ],
-      "score_pick": "0-2",
-      "score_prob": 0.11995,
-      "league_label": "Premier League"
-     }
-    },
     {
      "home": "Brentford",
      "away": "Manchester City",
@@ -1947,6 +1680,13 @@
        "pick": "OVER",
        "prob": 0.8551264576093393,
        "detail": "OVER 1.5 goles · 86%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under casa",
+       "pick": "-",
+       "prob": null,
+       "detail": "Línea 2.5 · OVER 4.99 · UNDER 1.17",
        "strong": false
       },
       {
@@ -2008,107 +1748,6 @@
       "score_pick": "1-2",
       "score_prob": 0.0821,
       "league_label": "Premier League"
-     }
-    },
-    {
-     "home": "Villarreal",
-     "away": "Real Sociedad",
-     "home_logo": "data/logos/bb5707c00c2d9e29.png",
-     "away_logo": "data/logos/7e2eba457bae8208.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ESP",
-     "league_label": "La Liga",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "Villarreal",
-       "prob": 0.5463839312903488,
-       "detail": "Local 55% · Empate 23% · Visitante 23%",
-       "strong": false
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "12",
-       "prob": 0.7742911667386148,
-       "detail": "1X 77% · X2 45% · 12 77%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "OVER",
-       "prob": 0.7217219858865505,
-       "detail": "OVER 2.5 goles · 72%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.8860009557158208,
-       "detail": "OVER 1.5 goles · 89%",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "SÍ",
-       "prob": 0.6919700477670028,
-       "detail": "BTTS Sí 69%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 3.96",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "AWAY +1.5",
-       "prob": 0.6309282891454627,
-       "detail": "Línea +1.5 · AWAY 63%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "LOCAL OVER",
-       "prob": 0.8179019066350436,
-       "detail": "LOCAL OVER 1.5 goles 82%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "2-1 8.7% · 1-1 7.1% · 3-1 6.9%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "2-1",
-        "prob": 0.0871,
-        "detail": "8.7%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "1-1",
-        "prob": 0.0707,
-        "detail": "7.1%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "3-1",
-        "prob": 0.0693,
-        "detail": "6.9%",
-        "strong": false
-       }
-      ],
-      "score_pick": "2-1",
-      "score_prob": 0.0871,
-      "league_label": "La Liga"
      }
     },
     {
@@ -2213,107 +1852,6 @@
      }
     },
     {
-     "home": "Frosinone",
-     "away": "Inter",
-     "home_logo": "data/logos/556be4cdf773d0d8.png",
-     "away_logo": "data/logos/09f24cb7afdfb8ff.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ITA",
-     "league_label": "Serie A",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "Inter",
-       "prob": 0.4875739082432731,
-       "detail": "Local 31% · Empate 20% · Visitante 49%",
-       "strong": false
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "12",
-       "prob": 0.8011993514894689,
-       "detail": "1X 51% · X2 69% · 12 80%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "OVER",
-       "prob": 0.7279452710618681,
-       "detail": "OVER 2.5 goles · 73%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.8805298919548561,
-       "detail": "OVER 1.5 goles · 88%",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "SÍ",
-       "prob": 0.6717521979698362,
-       "detail": "BTTS Sí 67%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 4.20",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "AWAY +1.5",
-       "prob": 0.6302206117654203,
-       "detail": "Línea +1.5 · AWAY 63%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "LOCAL OVER",
-       "prob": 0.8727959807496429,
-       "detail": "LOCAL OVER 1.5 goles 87%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "1-2 7.3% · 1-1 6.9% · 2-2 6.8%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "1-2",
-        "prob": 0.0735,
-        "detail": "7.3%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "1-1",
-        "prob": 0.0685,
-        "detail": "6.9%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "2-2",
-        "prob": 0.0679,
-        "detail": "6.8%",
-        "strong": false
-       }
-      ],
-      "score_pick": "1-2",
-      "score_prob": 0.07345,
-      "league_label": "Serie A"
-     }
-    },
-    {
      "home": "Napoli",
      "away": "Lecce",
      "home_logo": "data/logos/dad144df5fe47453.png",
@@ -2412,208 +1950,6 @@
       "score_pick": "3-0",
       "score_prob": 0.09945,
       "league_label": "Serie A"
-     }
-    },
-    {
-     "home": "Eintracht Frankfurt",
-     "away": "Werder Bremen",
-     "home_logo": "data/logos/c3f516e0e4811754.png",
-     "away_logo": "data/logos/c8d9b7c019354bde.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "GER",
-     "league_label": "Bundesliga",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "Eintracht Frankfurt",
-       "prob": 0.6214777284194835,
-       "detail": "Local 62% · Empate 18% · Visitante 20%",
-       "strong": true
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "12",
-       "prob": 0.8244152716321628,
-       "detail": "1X 80% · X2 38% · 12 82%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "OVER",
-       "prob": 0.7565472803933158,
-       "detail": "OVER 2.5 goles · 76%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.8975120537825921,
-       "detail": "OVER 1.5 goles · 90%",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "SÍ",
-       "prob": 0.6880933180445001,
-       "detail": "BTTS Sí 69%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 4.55",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "HOME -0.5",
-       "prob": 0.6659287701327048,
-       "detail": "Línea -0.5 · HOME 67%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "LOCAL OVER",
-       "prob": 0.911823661370879,
-       "detail": "LOCAL OVER 1.5 goles 91%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "2-1 7.6% · 3-1 7.0% · 3-2 5.9%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "2-1",
-        "prob": 0.0756,
-        "detail": "7.6%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "3-1",
-        "prob": 0.0705,
-        "detail": "7.0%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "3-2",
-        "prob": 0.0585,
-        "detail": "5.9%",
-        "strong": false
-       }
-      ],
-      "score_pick": "2-1",
-      "score_prob": 0.07565,
-      "league_label": "Bundesliga"
-     }
-    },
-    {
-     "home": "Lille",
-     "away": "AJ Auxerre",
-     "home_logo": "data/logos/6797eb76fa0fc516.png",
-     "away_logo": "data/logos/e689faa9366b6326.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "FRA",
-     "league_label": "Ligue 1",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "Lille",
-       "prob": 0.5955514144030913,
-       "detail": "Local 60% · Empate 25% · Visitante 16%",
-       "strong": false
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "1X",
-       "prob": 0.8430007803816852,
-       "detail": "1X 84% · X2 40% · 12 75%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "OVER",
-       "prob": 0.6705088580199625,
-       "detail": "OVER 2.5 goles · 67%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.8597433328163299,
-       "detail": "OVER 1.5 goles · 86%",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "SÍ",
-       "prob": 0.6440082182757547,
-       "detail": "BTTS Sí 64%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 3.43",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "AWAY +1.5",
-       "prob": 0.6971094301614627,
-       "detail": "Línea +1.5 · AWAY 70%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "LOCAL OVER",
-       "prob": 0.6620442458461206,
-       "detail": "LOCAL OVER 1.5 goles 66%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "2-1 9.9% · 2-0 8.7% · 1-1 8.5%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "2-1",
-        "prob": 0.099,
-        "detail": "9.9%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "2-0",
-        "prob": 0.0868,
-        "detail": "8.7%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "1-1",
-        "prob": 0.0846,
-        "detail": "8.5%",
-        "strong": false
-       }
-      ],
-      "score_pick": "2-1",
-      "score_prob": 0.09905,
-      "league_label": "Ligue 1"
      }
     },
     {
@@ -2859,13 +2195,6 @@
        "strong": false
       },
       {
-       "label": "Over/Under casa",
-       "pick": "-",
-       "prob": null,
-       "detail": "Línea 2.5 · OVER 2.63 · UNDER 1.48",
-       "strong": false
-      },
-      {
        "label": "BTTS (Ambos marcan)",
        "pick": "SÍ",
        "prob": 0.5598173659758716,
@@ -3025,107 +2354,6 @@
       "score_pick": "1-1",
       "score_prob": 0.10385,
       "league_label": "Ligue 1"
-     }
-    },
-    {
-     "home": "Sparta Rotterdam",
-     "away": "NEC Nijmegen",
-     "home_logo": "data/logos/7c21e6c27e11f93f.png",
-     "away_logo": "data/logos/007d93c7f421294a.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NED",
-     "league_label": "Eredivisie",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "NEC Nijmegen",
-       "prob": 0.41066848138144646,
-       "detail": "Local 37% · Empate 22% · Visitante 41%",
-       "strong": false
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "12",
-       "prob": 0.781271379034167,
-       "detail": "1X 59% · X2 63% · 12 78%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "OVER",
-       "prob": 0.7296566786734633,
-       "detail": "OVER 2.5 goles · 73%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.8689799607098442,
-       "detail": "OVER 1.5 goles · 87%",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "SÍ",
-       "prob": 0.6871143543356569,
-       "detail": "BTTS Sí 69%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 4.08",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "HOME -0.5",
-       "prob": 0.58919273315253,
-       "detail": "Línea -0.5 · HOME 59%",
-       "strong": false
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "LOCAL OVER",
-       "prob": 0.8256353638937222,
-       "detail": "LOCAL OVER 1.5 goles 83%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "1-2 7.4% · 1-1 7.3% · 2-2 7.3%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "1-2",
-        "prob": 0.0739,
-        "detail": "7.4%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "1-1",
-        "prob": 0.0732,
-        "detail": "7.3%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "2-2",
-        "prob": 0.0732,
-        "detail": "7.3%",
-        "strong": false
-       }
-      ],
-      "score_pick": "1-2",
-      "score_prob": 0.0739,
-      "league_label": "Eredivisie"
      }
     },
     {
@@ -3331,107 +2559,6 @@
      }
     },
     {
-     "home": "Santa Clara",
-     "away": "FC Porto",
-     "home_logo": "data/logos/b30075dcac9c66e8.png",
-     "away_logo": "data/logos/b8cdba590c7a968e.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "POR",
-     "league_label": "Primeira Liga",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "FC Porto",
-       "prob": 0.47101785136826524,
-       "detail": "Local 25% · Empate 28% · Visitante 47%",
-       "strong": false
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "X2",
-       "prob": 0.7470525579992576,
-       "detail": "1X 53% · X2 75% · 12 72%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "UNDER",
-       "prob": 0.5023511468958246,
-       "detail": "UNDER 2.5 goles · 50%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.7615737594737186,
-       "detail": "OVER 1.5 goles · 76%",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "SÍ",
-       "prob": 0.530238660063613,
-       "detail": "BTTS Sí 53%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 2.49",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "AWAY +1.5",
-       "prob": 0.7956032560421793,
-       "detail": "Línea +1.5 · AWAY 80%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "VISITANTE UNDER",
-       "prob": 0.7330848746108589,
-       "detail": "VISITANTE UNDER 1.5 goles 73%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "1-1 12.5% · 0-1 12.2% · 1-2 9.0%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "1-1",
-        "prob": 0.1248,
-        "detail": "12.5%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "0-1",
-        "prob": 0.1217,
-        "detail": "12.2%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "1-2",
-        "prob": 0.0901,
-        "detail": "9.0%",
-        "strong": false
-       }
-      ],
-      "score_pick": "1-1",
-      "score_prob": 0.1248,
-      "league_label": "Primeira Liga"
-     }
-    },
-    {
      "home": "Braga",
      "away": "Arouca",
      "home_logo": "data/logos/cdc5f61c0afeb34e.png",
@@ -3530,107 +2657,6 @@
       "score_pick": "1-1",
       "score_prob": 0.1227,
       "league_label": "Primeira Liga"
-     }
-    },
-    {
-     "home": "Dover Athletic",
-     "away": "Leicester City",
-     "home_logo": "data/logos/ed585769450765a4.png",
-     "away_logo": "data/logos/43ff649413596d34.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "FAC",
-     "league_label": "FA Cup",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "Leicester City",
-       "prob": 0.4169343813255382,
-       "detail": "Local 38% · Empate 20% · Visitante 42%",
-       "strong": false
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "12",
-       "prob": 0.7988923213192848,
-       "detail": "1X 58% · X2 62% · 12 80%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "OVER",
-       "prob": 0.5791826483917617,
-       "detail": "OVER 2.5 goles · 58%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.8072566686569377,
-       "detail": "OVER 1.5 goles · 81%",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "SÍ",
-       "prob": 0.5237732600087291,
-       "detail": "BTTS Sí 52%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 3.12",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "AWAY +1.5",
-       "prob": 0.7547784078727822,
-       "detail": "Línea +1.5 · AWAY 75%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "VISITANTE UNDER",
-       "prob": 0.6626272662068446,
-       "detail": "VISITANTE UNDER 1.5 goles 66%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "1-1 11.2% · 1-2 8.5% · 2-1 8.2%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "1-1",
-        "prob": 0.112,
-        "detail": "11.2%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "1-2",
-        "prob": 0.0854,
-        "detail": "8.5%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "2-1",
-        "prob": 0.0819,
-        "detail": "8.2%",
-        "strong": false
-       }
-      ],
-      "score_pick": "1-1",
-      "score_prob": 0.112,
-      "league_label": "FA Cup"
      }
     },
     {
@@ -3836,11 +2862,11 @@
      }
     }
    ],
-   "elapsed_s": 72.3,
+   "elapsed_s": 69.0,
    "sport": "futbol",
    "sport_name": "Fútbol",
    "all_leagues": true,
-   "picks_total_brutos": 21,
+   "picks_total_brutos": 12,
    "picks_policy": {
     "mercados_excluidos": [
      "BTTS"
@@ -3850,14 +2876,13 @@
      "ESP": 0.7,
      "FAC": 0.7,
      "FRA": 0.7,
-     "GER": 0.7,
      "ITA": 0.7,
      "MEX": 0.7,
      "NED": 0.7,
      "POR": 0.7
     },
-    "conservados": 20,
-    "descartados": 1
+    "conservados": 12,
+    "descartados": 0
    }
   },
   "amfut": {
@@ -4002,7 +3027,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 18.7,
+   "elapsed_s": 17.1,
    "sport": "amfut",
    "sport_name": "NFL/NCAAF",
    "all_leagues": true,
@@ -4024,9 +3049,45 @@
    "date": "2026-12-05",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 40,
-   "message": "40 partidos proyectados",
+   "n": 34,
+   "message": "34 partidos proyectados",
    "picks": [
+    {
+     "match": "Galatasaray @ Tofas SK Bursa",
+     "market": "Moneyline",
+     "pick": "ML: AWAY (Galatasaray)",
+     "prob": 0.8946,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=89% · momio 1.6494 · EV +47.6%",
+     "league_code": "TUR",
+     "league_label": "",
+     "odds": 1.649,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": false,
+     "odds_provider": "",
+     "odds_checked_at": ""
+    },
+    {
+     "match": "Nancy @ Boulazac",
+     "market": "Moneyline",
+     "pick": "ML: AWAY (Nancy)",
+     "prob": 0.8738,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=87% · momio 1.8772 · EV +64.0%",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
+     "odds": 1.877,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": false,
+     "odds_provider": "",
+     "odds_checked_at": ""
+    },
     {
      "match": "Tianjin @ Zhejiang Chouzhou",
      "market": "Moneyline",
@@ -4203,17 +3264,15 @@
      "pick": "ML: HOME (Peristeri)",
      "prob": 0.7592,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": ">=76% · momio 1.3003 · EV -1.3% · sin historico · favorito del mercado",
+     "units": null,
+     "note": null,
      "league_code": "GRE",
-     "league_label": "",
+     "league_label": "Todas las ligas",
      "odds": 1.3,
      "line": null,
      "edge": null,
      "ev": null,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": ""
+     "estado": "PENDIENTE"
     },
     {
      "match": "Beijing @ Beijing Royal Fighters",
@@ -4282,8 +3341,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.6094546407885741,
-       "detail": "Línea 207.5 · OVER 61% / UNDER 39%",
+       "prob": 0.6173918457560275,
+       "detail": "Línea 206.5 · OVER 62% / UNDER 38%",
        "strong": false
       },
       {
@@ -4326,8 +3385,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5281665001406923,
-       "detail": "Línea 224.5 · OVER 53% / UNDER 47%",
+       "prob": 0.5364133059767895,
+       "detail": "Línea 223.5 · OVER 54% / UNDER 46%",
        "strong": false
       },
       {
@@ -4342,10 +3401,10 @@
      "momentum_ok": false
     },
     {
-     "home": "St. John's Red Storm",
-     "away": "Arizona Wildcats",
-     "home_logo": "data/logos/80e9c0f30936db87.png",
-     "away_logo": "data/logos/f19b594fbef59ae3.png",
+     "home": "Michigan State Spartans",
+     "away": "Drake Bulldogs",
+     "home_logo": "data/logos/aee5a568b4f3fdb4.png",
+     "away_logo": "data/logos/68385d934720b3ae.png",
      "home_abbrev": "",
      "away_abbrev": "",
      "league_code": "NCAA",
@@ -4355,118 +3414,30 @@
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "St. John's Red Storm",
-       "prob": 0.6335857196455126,
-       "detail": "Local 63% · Visitante 37%",
+       "pick": "Michigan State Spartans",
+       "prob": 0.9256826355362142,
+       "detail": "Local 93% · Visitante 7%",
        "strong": true
       },
       {
        "label": "Spread",
-       "pick": "Arizona Wildcats",
-       "prob": 0.5008072697879428,
-       "detail": "Arizona Wildcats +5.3 · 50%",
+       "pick": "Drake Bulldogs",
+       "prob": 0.5885202539338511,
+       "detail": "Drake Bulldogs +24.5 · 59%",
        "strong": false
       },
       {
        "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5552456842359573,
-       "detail": "Línea 166.5 · OVER 44% / UNDER 56%",
+       "pick": "OVER",
+       "prob": 0.9730183196455658,
+       "detail": "Línea 73.5 · OVER 97% / UNDER 3%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 160.9",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Michigan Wolverines",
-     "away": "Louisville Cardinals",
-     "home_logo": "data/logos/b905de63bee5eeb9.png",
-     "away_logo": "data/logos/970a162ff7145a8c.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAA",
-     "league_label": "Todas las ligas",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Michigan Wolverines",
-       "prob": 0.7272152963166372,
-       "detail": "Local 73% · Visitante 27%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Michigan Wolverines",
-       "prob": 0.5004098979839355,
-       "detail": "Michigan Wolverines -7.9 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5370462058629341,
-       "detail": "Línea 163.5 · OVER 46% / UNDER 54%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 159.8",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Creighton Bluejays",
-     "away": "Nebraska Cornhuskers",
-     "home_logo": "data/logos/f52ed6818835f39d.png",
-     "away_logo": "data/logos/8bb04bf4d33fec1d.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAA",
-     "league_label": "Todas las ligas",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Nebraska Cornhuskers",
-       "prob": 0.627465091691404,
-       "detail": "Local 37% · Visitante 63%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Creighton Bluejays",
-       "prob": 0.5006991096280407,
-       "detail": "Creighton Bluejays +6.2 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5469363322087918,
-       "detail": "Línea 156.5 · OVER 45% / UNDER 55%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 151.8",
+       "detail": "Total 150.8",
        "strong": false
       }
      ],
@@ -4495,15 +3466,15 @@
       {
        "label": "Spread",
        "pick": "Hofstra Pride",
-       "prob": 0.6265457066155451,
-       "detail": "Hofstra Pride +11.5 · 63%",
+       "prob": 0.8036736398638662,
+       "detail": "Hofstra Pride +31.5 · 80%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.6997238472407578,
-       "detail": "Línea 128.5 · OVER 70% / UNDER 30%",
+       "prob": 0.5791382176166637,
+       "detail": "Línea 141.5 · OVER 58% / UNDER 42%",
        "strong": false
       },
       {
@@ -4511,50 +3482,6 @@
        "pick": "-",
        "prob": null,
        "detail": "Total 149.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Michigan State Spartans",
-     "away": "Drake Bulldogs",
-     "home_logo": "data/logos/aee5a568b4f3fdb4.png",
-     "away_logo": "data/logos/68385d934720b3ae.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAA",
-     "league_label": "Todas las ligas",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Michigan State Spartans",
-       "prob": 0.9256826355362142,
-       "detail": "Local 93% · Visitante 7%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Michigan State Spartans",
-       "prob": 0.5591161035492228,
-       "detail": "Michigan State Spartans -10.5 · 56%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.9885759290417717,
-       "detail": "Línea 59.5 · OVER 99% / UNDER 1%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 150.8",
        "strong": false
       }
      ],
@@ -4590,8 +3517,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.9544259039328853,
-       "detail": "Línea 74.5 · OVER 95% / UNDER 5%",
+       "prob": 0.9567621275753622,
+       "detail": "Línea 73.5 · OVER 96% / UNDER 4%",
        "strong": false
       },
       {
@@ -4634,8 +3561,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5416806623746696,
-       "detail": "Línea 149.5 · OVER 54% / UNDER 46%",
+       "prob": 0.5515527848462487,
+       "detail": "Línea 148.5 · OVER 55% / UNDER 45%",
        "strong": false
       },
       {
@@ -4721,9 +3648,9 @@
       },
       {
        "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5970941602373397,
-       "detail": "Línea 162.5 · OVER 40% / UNDER 60%",
+       "pick": "OVER",
+       "prob": 0.5996731704230077,
+       "detail": "Línea 142.5 · OVER 60% / UNDER 40%",
        "strong": false
       },
       {
@@ -4759,15 +3686,15 @@
       {
        "label": "Spread",
        "pick": "Texas State Bobcats",
-       "prob": 0.5533635468159689,
-       "detail": "Texas State Bobcats +23.5 · 55%",
+       "prob": 0.6843961992396068,
+       "detail": "Texas State Bobcats +36.5 · 68%",
        "strong": false
       },
       {
        "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.6223589016491484,
-       "detail": "Línea 135.5 · OVER 62% / UNDER 38%",
+       "pick": "UNDER",
+       "prob": 0.5048809749834678,
+       "detail": "Línea 148.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
@@ -4826,10 +3753,10 @@
      "momentum_ok": false
     },
     {
-     "home": "Obradoiro CAB",
-     "away": "Bilbao Basket",
-     "home_logo": "data/logos/d27b364cfacc2bf0.png",
-     "away_logo": "data/logos/a33c2987a0e97309.png",
+     "home": "Forca Lleida CE",
+     "away": "La Laguna Tenerife",
+     "home_logo": "data/logos/4a1db0fb1dbb6626.png",
+     "away_logo": "data/logos/d61d8832c7641fd2.png",
      "home_abbrev": "",
      "away_abbrev": "",
      "league_code": "ESP",
@@ -4839,74 +3766,30 @@
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "Bilbao Basket",
-       "prob": 0.5084684449898189,
-       "detail": "Local 49% · Visitante 51%",
-       "strong": false
-      },
-      {
-       "label": "Spread",
-       "pick": "Obradoiro CAB",
-       "prob": 0.5,
-       "detail": "Obradoiro CAB +1.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 177.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 177.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Basket Zaragoza 2002",
-     "away": "CB Breogan",
-     "home_logo": "data/logos/aba6939817084fdd.png",
-     "away_logo": "data/logos/f97c604d6021a94e.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ESP",
-     "league_label": "Liga ACB",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Basket Zaragoza 2002",
-       "prob": 0.68613702447125,
-       "detail": "Local 69% · Visitante 31%",
+       "pick": "La Laguna Tenerife",
+       "prob": 0.7437908589061004,
+       "detail": "Local 26% · Visitante 74%",
        "strong": true
       },
       {
        "label": "Spread",
-       "pick": "Basket Zaragoza 2002",
+       "pick": "Forca Lleida CE",
        "prob": 0.5,
-       "detail": "Basket Zaragoza 2002 -5.5 · 50%",
+       "detail": "Forca Lleida CE +9.5 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
        "prob": 0.5,
-       "detail": "Línea 194.5 · OVER 50% / UNDER 50%",
+       "detail": "Línea 184.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 194.5",
+       "detail": "Total 184.5",
        "strong": false
       }
      ],
@@ -4914,10 +3797,10 @@
      "momentum_ok": false
     },
     {
-     "home": "Bourg-en-Bresse",
-     "away": "Dijon JDA",
-     "home_logo": "",
-     "away_logo": "data/logos/c3d4b64713a5ab34.png",
+     "home": "Saint Quentin",
+     "away": "Nanterre 92",
+     "home_logo": "data/logos/f7c2b41c4d9a2894.png",
+     "away_logo": "data/logos/84d4252daf0e0c7b.png",
      "home_abbrev": "",
      "away_abbrev": "",
      "league_code": "FRA",
@@ -4927,30 +3810,30 @@
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "Bourg-en-Bresse",
-       "prob": 0.6489881184368673,
-       "detail": "Local 65% · Visitante 35%",
+       "pick": "Nanterre 92",
+       "prob": 0.7216198968671744,
+       "detail": "Local 28% · Visitante 72%",
        "strong": true
       },
       {
        "label": "Spread",
-       "pick": "Bourg-en-Bresse",
+       "pick": "Saint Quentin",
        "prob": 0.5,
-       "detail": "Bourg-en-Bresse -4.5 · 50%",
+       "detail": "Saint Quentin +9.5 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
        "prob": 0.5,
-       "detail": "Línea 179.5 · OVER 50% / UNDER 50%",
+       "detail": "Línea 170.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 179.5",
+       "detail": "Total 170.5",
        "strong": false
       }
      ],
@@ -4958,10 +3841,10 @@
      "momentum_ok": false
     },
     {
-     "home": "JL Bourg Basket",
-     "away": "JDA Dijon Basket",
-     "home_logo": "data/logos/2431b40d33386e6a.png",
-     "away_logo": "data/logos/c3d4b64713a5ab34.png",
+     "home": "Le Mans",
+     "away": "Roanne",
+     "home_logo": "data/logos/85130b7cf428809a.png",
+     "away_logo": "data/logos/3258af878242f895.png",
      "home_abbrev": "",
      "away_abbrev": "",
      "league_code": "FRA",
@@ -4971,30 +3854,30 @@
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "JL Bourg Basket",
-       "prob": 0.6565675265244327,
-       "detail": "Local 66% · Visitante 34%",
+       "pick": "Le Mans",
+       "prob": 0.7189039478606412,
+       "detail": "Local 72% · Visitante 28%",
        "strong": true
       },
       {
        "label": "Spread",
-       "pick": "JL Bourg Basket",
+       "pick": "Le Mans",
        "prob": 0.5,
-       "detail": "JL Bourg Basket -4.5 · 50%",
+       "detail": "Le Mans -9.5 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
        "prob": 0.5,
-       "detail": "Línea 177.5 · OVER 50% / UNDER 50%",
+       "detail": "Línea 169.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 177.5",
+       "detail": "Total 169.5",
        "strong": false
       }
      ],
@@ -5002,43 +3885,43 @@
      "momentum_ok": false
     },
     {
-     "home": "Niners Chemnitz",
-     "away": "Rostock Seawolves",
-     "home_logo": "data/logos/1dd750a5c3415ab1.png",
-     "away_logo": "data/logos/270838027d3b3f5d.png",
+     "home": "Boulazac",
+     "away": "Nancy",
+     "home_logo": "data/logos/f21e944d7523f62d.png",
+     "away_logo": "data/logos/c22807ecaddf675b.png",
      "home_abbrev": "",
      "away_abbrev": "",
-     "league_code": "GER",
-     "league_label": "BBL Alemania",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
      "context": "Probabilidad implícita del mercado",
      "extra": "Probabilidad implícita del mercado",
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "Niners Chemnitz",
-       "prob": 0.7047017702108468,
-       "detail": "Local 70% · Visitante 30%",
+       "pick": "Nancy",
+       "prob": 0.8738203425375742,
+       "detail": "Local 13% · Visitante 87%",
        "strong": true
       },
       {
        "label": "Spread",
-       "pick": "Niners Chemnitz",
+       "pick": "Boulazac",
        "prob": 0.5,
-       "detail": "Niners Chemnitz -4.5 · 50%",
+       "detail": "Boulazac +8.5 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
        "prob": 0.5,
-       "detail": "Línea 83.5 · OVER 50% / UNDER 50%",
+       "detail": "Línea 162.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 83.5",
+       "detail": "Total 162.5",
        "strong": false
       }
      ],
@@ -5046,87 +3929,43 @@
      "momentum_ok": false
     },
     {
-     "home": "RASTA Vechta",
-     "away": "Hamburg Towers",
-     "home_logo": "data/logos/805635708751be5e.png",
-     "away_logo": "data/logos/1688f9a96932c5d4.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "GER",
-     "league_label": "BBL Alemania",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "RASTA Vechta",
-       "prob": 0.7271954267114622,
-       "detail": "Local 73% · Visitante 27%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "RASTA Vechta",
-       "prob": 0.5,
-       "detail": "RASTA Vechta -6.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 179.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 179.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Reyer Venezia",
-     "away": "Derthona Basket",
-     "home_logo": "data/logos/565fa6651cf52614.png",
+     "home": "Gravelines",
+     "away": "Elan Chalon",
+     "home_logo": "data/logos/df17dccaf0630bc5.png",
      "away_logo": "",
      "home_abbrev": "",
      "away_abbrev": "",
-     "league_code": "ITA",
-     "league_label": "Todas las ligas",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
      "context": "Probabilidad implícita del mercado",
      "extra": "Probabilidad implícita del mercado",
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "Reyer Venezia",
-       "prob": 0.6757051309996076,
-       "detail": "Local 68% · Visitante 32%",
-       "strong": true
+       "pick": "Gravelines",
+       "prob": 0.5398773006134969,
+       "detail": "Local 54% · Visitante 46%",
+       "strong": false
       },
       {
        "label": "Spread",
-       "pick": "Reyer Venezia",
+       "pick": "Gravelines",
        "prob": 0.5,
-       "detail": "Reyer Venezia -4.5 · 50%",
+       "detail": "Gravelines -2.5 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
        "prob": 0.5,
-       "detail": "Línea 173.5 · OVER 50% / UNDER 50%",
+       "detail": "Línea 160.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 173.5",
+       "detail": "Total 160.5",
        "strong": false
       }
      ],
@@ -5134,29 +3973,73 @@
      "momentum_ok": false
     },
     {
-     "home": "Denizli Basket",
-     "away": "Bursaspor",
-     "home_logo": "data/logos/b707c716694d2dab.png",
-     "away_logo": "data/logos/9badeccf2074c58d.png",
+     "home": "Riesen Ludwigsburg",
+     "away": "S.oliver Wurzburg",
+     "home_logo": "data/logos/500fb172ee9dde14.png",
+     "away_logo": "data/logos/b9579700e1084e48.png",
      "home_abbrev": "",
      "away_abbrev": "",
-     "league_code": "TUR",
-     "league_label": "Todas las ligas",
+     "league_code": "GER",
+     "league_label": "BBL Alemania",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Riesen Ludwigsburg",
+       "prob": 0.5599484106645196,
+       "detail": "Local 56% · Visitante 44%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "Riesen Ludwigsburg",
+       "prob": 0.5,
+       "detail": "Riesen Ludwigsburg -3.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 172.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 172.5",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "MHP RIESEN Ludwigsburg",
+     "away": "Würzburg Baskets",
+     "home_logo": "data/logos/500fb172ee9dde14.png",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "GER",
+     "league_label": "BBL Alemania",
      "context": "Sin histórico de liga · probabilidad base",
      "extra": "Sin histórico de liga · probabilidad base",
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "Denizli Basket",
+       "pick": "MHP RIESEN Ludwigsburg",
        "prob": 0.6062963362447668,
        "detail": "Local 61% · Visitante 39%",
        "strong": true
       },
       {
        "label": "Spread",
-       "pick": "Bursaspor",
+       "pick": "Würzburg Baskets",
        "prob": 0.5010261853358494,
-       "detail": "Bursaspor +4.5 · 50%",
+       "detail": "Würzburg Baskets +4.5 · 50%",
        "strong": false
       },
       {
@@ -5178,43 +4061,43 @@
      "momentum_ok": false
     },
     {
-     "home": "Peristeri",
-     "away": "AS Karditsas",
-     "home_logo": "data/logos/24af55b97cf0b937.png",
-     "away_logo": "data/logos/9e771a35eddaced5.png",
+     "home": "Tofas SK Bursa",
+     "away": "Galatasaray",
+     "home_logo": "data/logos/816852317591a0c8.png",
+     "away_logo": "data/logos/cbe72d14a7a97668.png",
      "home_abbrev": "",
      "away_abbrev": "",
-     "league_code": "GRE",
+     "league_code": "TUR",
      "league_label": "Todas las ligas",
      "context": "Probabilidad implícita del mercado",
      "extra": "Probabilidad implícita del mercado",
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "Peristeri",
-       "prob": 0.7591984760817191,
-       "detail": "Local 76% · Visitante 24%",
+       "pick": "Galatasaray",
+       "prob": 0.8946029879739799,
+       "detail": "Local 11% · Visitante 89%",
        "strong": true
       },
       {
        "label": "Spread",
-       "pick": "Peristeri",
+       "pick": "Tofas SK Bursa",
        "prob": 0.5,
-       "detail": "Peristeri -12.5 · 50%",
+       "detail": "Tofas SK Bursa +10.5 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
        "prob": 0.5,
-       "detail": "Línea 77.5 · OVER 50% / UNDER 50%",
+       "detail": "Línea 126.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 77.5",
+       "detail": "Total 126.5",
        "strong": false
       }
      ],
@@ -5222,131 +4105,43 @@
      "momentum_ok": false
     },
     {
-     "home": "AEK",
-     "away": "BC Kolossos Rhodes",
-     "home_logo": "data/logos/848c411b371ada54.png",
-     "away_logo": "data/logos/d1bc89b411d665b7.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "GRE",
-     "league_label": "Todas las ligas",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "AEK",
-       "prob": 0.5941892412753164,
-       "detail": "Local 59% · Visitante 41%",
-       "strong": false
-      },
-      {
-       "label": "Spread",
-       "pick": "AEK",
-       "prob": 0.5,
-       "detail": "AEK -2.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 73.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 73.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Marousi",
-     "away": "Iraklis",
+     "home": "Tofaş",
+     "away": "Galatasaray S.K.",
      "home_logo": "",
-     "away_logo": "data/logos/c284475e303e06e6.png",
+     "away_logo": "data/logos/cbe72d14a7a97668.png",
      "home_abbrev": "",
      "away_abbrev": "",
-     "league_code": "GRE",
+     "league_code": "TUR",
      "league_label": "Todas las ligas",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
+     "context": "Sin histórico de liga · probabilidad base",
+     "extra": "Sin histórico de liga · probabilidad base",
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "Marousi",
-       "prob": 0.6370511637997897,
-       "detail": "Local 64% · Visitante 36%",
+       "pick": "Tofaş",
+       "prob": 0.6062963362447668,
+       "detail": "Local 61% · Visitante 39%",
        "strong": true
       },
       {
        "label": "Spread",
-       "pick": "Marousi",
-       "prob": 0.5,
-       "detail": "Marousi -3.5 · 50%",
+       "pick": "Galatasaray S.K.",
+       "prob": 0.5010261853358494,
+       "detail": "Galatasaray S.K. +4.5 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 85.5 · OVER 50% / UNDER 50%",
+       "prob": 0.5001130021944945,
+       "detail": "Línea 197.8 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 85.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Aris",
-     "away": "Vikos BC",
-     "home_logo": "data/logos/777c589094b8a57b.png",
-     "away_logo": "data/logos/ba0a3e18ecc4c4c7.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "GRE",
-     "league_label": "Todas las ligas",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Aris",
-       "prob": 0.9791993490677461,
-       "detail": "Local 98% · Visitante 2%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Aris",
-       "prob": 0.5,
-       "detail": "Aris -23.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 166.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 166.5",
+       "detail": "Total 197.8",
        "strong": false
       }
      ],
@@ -6014,11 +4809,11 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 99.8,
+   "elapsed_s": 100.9,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 26,
+   "picks_total_brutos": 20,
    "picks_policy": {
     "mercados_excluidos": [
      "Spread",
@@ -6030,16 +4825,14 @@
      "ESP": 0.75,
      "FRA": 0.75,
      "GER": 0.75,
-     "GRE": 0.75,
      "ISR": 0.75,
-     "ITA": 0.75,
      "KOR": 0.65,
      "NBA": 0.75,
      "NCAA": 0.75,
      "TUR": 0.75
     },
-    "conservados": 6,
-    "descartados": 20
+    "conservados": 7,
+    "descartados": 13
    }
   },
   "esports": {
@@ -6047,75 +4840,47 @@
    "date": "2026-12-05",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 8,
-   "message": "8 partidos tier-1",
+   "n": 7,
+   "message": "7 partidos tier-1",
    "picks": [
     {
      "match": "1W vs PARIVISION",
      "market": "Ganador de serie",
      "pick": "PARIVISION",
-     "prob": 0.6158,
+     "prob": 0.6124,
      "tier": "BUENO",
-     "units": null,
-     "note": null,
+     "units": "1.5",
+     "note": "≥61% · momio 1.64103 · Bo3 · edge +0.7% · Elo+ML+mercado",
      "league_code": "DOTA",
      "league_label": "Dota 2",
-     "odds": 1.617,
+     "odds": 1.641,
      "line": null,
-     "edge": null,
-     "ev": null,
-     "estado": "PENDIENTE"
+     "edge": 0.0067,
+     "ev": 0.004964102564102513,
+     "convergence": true,
+     "home_team": "PARIVISION",
+     "away_team": "1W"
     },
     {
      "match": "Shopify Rebellion Black vs Team Envy",
      "market": "Total de mapas",
      "pick": "Más de 4.5 mapas",
-     "prob": 0.6128,
+     "prob": 0.6118,
      "tier": "BUENO",
      "units": "1.5",
-     "note": "≥61% · línea 4.5 · momio 2.65 · edge +26.0% · Elo+ML+mercado",
+     "note": "≥61% · línea 4.5 · momio 2.7 · edge +26.1% · Elo+ML+mercado",
      "league_code": "VAL",
      "league_label": "Valorant",
-     "odds": 2.65,
+     "odds": 2.7,
      "line": 4.5,
-     "edge": 0.2601,
-     "ev": 0.62392,
+     "edge": 0.2609,
+     "ev": 0.6518600000000001,
      "convergence": false,
      "home_team": "Team Envy",
      "away_team": "Shopify Rebellion Black"
     }
    ],
    "predictions": [
-    {
-     "home": "PARIVISION",
-     "away": "1W",
-     "home_logo": "",
-     "away_logo": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "DOTA",
-     "league_label": "Dota 2",
-     "context": "DreamLeague · Bo3",
-     "extra": "Elo 1605 vs 1512 · forma 67%/50%",
-     "markets": [
-      {
-       "label": "Ganador de serie",
-       "pick": "PARIVISION",
-       "prob": 0.6376,
-       "detail": "Bo3 · Local 64% · Visitante 36% · Elo+ML+mercado",
-       "strong": true
-      },
-      {
-       "label": "Total de mapas",
-       "pick": "Menos de 2.5",
-       "prob": 0.5215,
-       "detail": "Over 48% · Under 52% · línea 2.5",
-       "strong": false
-      }
-     ],
-     "convergence": true,
-     "momentum_ok": false
-    },
     {
      "home": "DO KONCA",
      "away": "Inner Circle",
@@ -6126,24 +4891,54 @@
      "league_code": "DOTA",
      "league_label": "Dota 2",
      "context": "DreamLeague · Bo3",
-     "extra": "Elo 1462 vs 1589 · forma 36%/50%",
+     "extra": "Elo 1462 vs 1594 · forma 36%/50%",
      "markets": [
       {
        "label": "Ganador de serie",
        "pick": "DO KONCA",
-       "prob": 0.6069,
+       "prob": 0.7032,
+       "detail": "Bo3 · Local 70% · Visitante 30% · Elo+ML+mercado",
+       "strong": true
+      },
+      {
+       "label": "Total de mapas",
+       "pick": "Menos de 2.5",
+       "prob": 0.7392,
+       "detail": "Over 26% · Under 74% · línea 2.5",
+       "strong": true
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "PARIVISION",
+     "away": "1W",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "DOTA",
+     "league_label": "Dota 2",
+     "context": "DreamLeague · Bo3",
+     "extra": "Elo 1606 vs 1511 · forma 67%/50%",
+     "markets": [
+      {
+       "label": "Ganador de serie",
+       "pick": "PARIVISION",
+       "prob": 0.6124,
        "detail": "Bo3 · Local 61% · Visitante 39% · Elo+ML+mercado",
        "strong": true
       },
       {
        "label": "Total de mapas",
        "pick": "Menos de 2.5",
-       "prob": 0.5532,
-       "detail": "Over 45% · Under 55% · línea 2.5",
+       "prob": 0.5114,
+       "detail": "Over 49% · Under 51% · línea 2.5",
        "strong": false
       }
      ],
-     "convergence": false,
+     "convergence": true,
      "momentum_ok": false
     },
     {
@@ -6156,19 +4951,19 @@
      "league_code": "DOTA",
      "league_label": "Dota 2",
      "context": "DreamLeague · Bo3",
-     "extra": "Elo 1479 vs 1614 · forma 40%/58%",
+     "extra": "Elo 1478 vs 1616 · forma 40%/58%",
      "markets": [
       {
        "label": "Ganador de serie",
        "pick": "CyberHero",
-       "prob": 0.5242,
+       "prob": 0.52,
        "detail": "Bo3 · Local 48% · Visitante 52% · Elo+ML+mercado",
        "strong": false
       },
       {
        "label": "Total de mapas",
        "pick": "Menos de 2.5",
-       "prob": 0.5032,
+       "prob": 0.5004,
        "detail": "Over 50% · Under 50% · línea 2.5",
        "strong": false
       }
@@ -6186,50 +4981,20 @@
      "league_code": "DOTA",
      "league_label": "Dota 2",
      "context": "DreamLeague · Bo3",
-     "extra": "Elo 1464 vs 1491 · forma 42%/25%",
+     "extra": "Elo 1473 vs 1491 · forma 42%/25%",
      "markets": [
       {
        "label": "Ganador de serie",
        "pick": "GamerLegion",
-       "prob": 0.5972,
-       "detail": "Bo3 · Local 60% · Visitante 40% · Elo+ML+mercado",
+       "prob": 0.5606,
+       "detail": "Bo3 · Local 56% · Visitante 44% · Elo+ML",
        "strong": false
       },
       {
        "label": "Total de mapas",
-       "pick": "Menos de 2.5",
-       "prob": 0.5073,
-       "detail": "Over 49% · Under 51% · línea 2.5",
-       "strong": false
-      }
-     ],
-     "convergence": true,
-     "momentum_ok": false
-    },
-    {
-     "home": "DO KONCA",
-     "away": "Inner Circle x Insanity",
-     "home_logo": "",
-     "away_logo": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "DOTA",
-     "league_label": "Dota 2",
-     "context": "Dota 2 DreamLeague · Bo3",
-     "extra": "Elo 1462 vs 1583 · forma 36%/50%",
-     "markets": [
-      {
-       "label": "Ganador de serie",
-       "pick": "DO KONCA",
-       "prob": 0.6107,
-       "detail": "Bo3 · Local 61% · Visitante 39% · Elo+ML+mercado",
-       "strong": true
-      },
-      {
-       "label": "Total de mapas",
-       "pick": "Menos de 2.5",
-       "prob": 0.5406,
-       "detail": "Over 46% · Under 54% · línea 2.5",
+       "pick": "Más de 2.5",
+       "prob": 0.558,
+       "detail": "Over 56% · Under 44% · línea 2.5",
        "strong": false
       }
      ],
@@ -6246,21 +5011,14 @@
      "league_code": "DOTA",
      "league_label": "Dota 2",
      "context": "DreamLeague S30 · Bo3",
-     "extra": "Elo 1605 vs 1500 · forma 67%/50%",
+     "extra": "Elo 1606 vs 1500 · forma 67%/50%",
      "markets": [
       {
        "label": "Ganador de serie",
        "pick": "PARIVISION",
-       "prob": 0.6339,
-       "detail": "Bo3 · Local 63% · Visitante 37% · Elo+ML+mercado",
+       "prob": 0.6214,
+       "detail": "Bo3 · Local 62% · Visitante 38% · Elo+ML+mercado",
        "strong": true
-      },
-      {
-       "label": "Total de mapas",
-       "pick": "Menos de 2.5",
-       "prob": 0.5312,
-       "detail": "Over 47% · Under 53% · línea 2.5",
-       "strong": false
       }
      ],
      "convergence": true,
@@ -6281,16 +5039,9 @@
       {
        "label": "Ganador de serie",
        "pick": "DO KONCA",
-       "prob": 0.632,
-       "detail": "Bo3 · Local 63% · Visitante 37% · Elo+ML+mercado",
+       "prob": 0.7198,
+       "detail": "Bo3 · Local 72% · Visitante 28% · Elo+ML+mercado",
        "strong": true
-      },
-      {
-       "label": "Total de mapas",
-       "pick": "Menos de 2.5",
-       "prob": 0.5589,
-       "detail": "Over 44% · Under 56% · línea 2.5",
-       "strong": false
       }
      ],
      "convergence": false,
@@ -6311,14 +5062,14 @@
       {
        "label": "Ganador de serie",
        "pick": "Shopify Rebellion Black",
-       "prob": 0.5591999999999999,
+       "prob": 0.5590999999999999,
        "detail": "Bo7 · Local 44% · Visitante 56% · Elo+ML+mercado",
        "strong": false
       },
       {
        "label": "Total de mapas",
        "pick": "Más de 4.5",
-       "prob": 0.6128,
+       "prob": 0.6118,
        "detail": "Over 61% · Under 39% · línea 4.5",
        "strong": true
       }
@@ -6327,17 +5078,18 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 6.3,
+   "elapsed_s": 6.8,
    "sport": "esports",
    "sport_name": "Esports",
    "all_leagues": true,
-   "picks_total_brutos": 1,
+   "picks_total_brutos": 2,
    "picks_policy": {
     "mercados_excluidos": [],
     "min_prob": {
+     "DOTA": 0.6,
      "VAL": 0.6
     },
-    "conservados": 1,
+    "conservados": 2,
     "descartados": 0
    }
   }
