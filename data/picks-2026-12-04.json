@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T20:11:14",
- "sports_total": "43 partidos",
+ "generated_at": "2026-12-04T21:32:10",
+ "sports_total": "41 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -1599,11 +1599,11 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 26.3,
+   "elapsed_s": 14.8,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true,
-   "picks_total_brutos": 19,
+   "picks_total_brutos": 20,
    "picks_policy": {
     "mercados_excluidos": [
      "HANDICAP JUEGOS",
@@ -1613,7 +1613,7 @@
      "CHALLENGER": 0.7
     },
     "conservados": 0,
-    "descartados": 19
+    "descartados": 20
    }
   },
   "futbol": {
@@ -1701,7 +1701,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 17.5,
+   "elapsed_s": 19.1,
    "sport": "amfut",
    "sport_name": "NFL/NCAAF",
    "all_leagues": true,
@@ -1723,8 +1723,8 @@
    "date": "2026-12-04",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 15,
-   "message": "15 partidos proyectados",
+   "n": 13,
+   "message": "13 partidos proyectados",
    "picks": [
     {
      "match": "Shenzhen @ Guangdong",
@@ -1819,50 +1819,6 @@
    ],
    "predictions": [
     {
-     "home": "Atlanta Hawks",
-     "away": "Philadelphia 76ers",
-     "home_logo": "data/logos/cf63c8f41affe6cc.png",
-     "away_logo": "data/logos/b982ee13feadb04f.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NBA",
-     "league_label": "NBA",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Atlanta Hawks",
-       "prob": 0.6244104790081018,
-       "detail": "Local 62% · Visitante 38%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Atlanta Hawks",
-       "prob": 0.5769671962253444,
-       "detail": "Atlanta Hawks +1.5 · 58%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5410631579668835,
-       "detail": "Línea 226.5 · OVER 54% / UNDER 46%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 231.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
      "home": "Dallas Mavericks",
      "away": "San Antonio Spurs",
      "home_logo": "data/logos/0c8e5563b51acd1e.png",
@@ -1900,50 +1856,6 @@
        "pick": "-",
        "prob": null,
        "detail": "Total 225.0",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Illinois Fighting Illini",
-     "away": "UConn Huskies",
-     "home_logo": "data/logos/b0acbc580ffe6d24.png",
-     "away_logo": "data/logos/172f5445d7ee4222.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAA",
-     "league_label": "Todas las ligas",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Illinois Fighting Illini",
-       "prob": 0.6998558527839897,
-       "detail": "Local 70% · Visitante 30%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Illinois Fighting Illini",
-       "prob": 0.5371354895904783,
-       "detail": "Illinois Fighting Illini -4.5 · 54%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5681684701119983,
-       "detail": "Línea 161.5 · OVER 43% / UNDER 57%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 154.6",
        "strong": false
       }
      ],
@@ -2479,11 +2391,11 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 86.8,
+   "elapsed_s": 89.9,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 13,
+   "picks_total_brutos": 11,
    "picks_policy": {
     "mercados_excluidos": [
      "Spread",
@@ -2492,12 +2404,10 @@
     "min_prob": {
      "ABA": 0.75,
      "CHN": 0.65,
-     "KOR": 0.65,
-     "NBA": 0.75,
-     "NCAA": 0.75
+     "KOR": 0.65
     },
     "conservados": 5,
-    "descartados": 8
+    "descartados": 6
    }
   },
   "esports": {
