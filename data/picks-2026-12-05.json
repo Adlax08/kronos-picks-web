@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T16:12:10",
- "sports_total": "39 partidos",
+ "generated_at": "2026-12-05T18:19:16",
+ "sports_total": "78 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -310,8 +310,8 @@
    "date": "2026-12-05",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 3,
-   "message": "3 partidos proyectados",
+   "n": 49,
+   "message": "49 partidos proyectados",
    "picks": [
     {
      "match": "Arthur Nagel vs Walid Ahouda",
@@ -522,6 +522,21 @@
      "estado": "PENDIENTE"
     },
     {
+     "match": "Denis Shapovalov vs Taylor Fritz",
+     "market": "ML",
+     "pick": "Taylor Fritz",
+     "prob": 0.7934,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": "EV +27.4% · momio 1.6061",
+     "edge": null,
+     "ev": 0.27427974000000005,
+     "odds": 1.6061,
+     "line": null,
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour"
+    },
+    {
      "match": "Arthur Nagel vs Walid Ahouda",
      "market": "TOTAL JUEGOS",
      "pick": "UNDER 23.5",
@@ -607,14 +622,15 @@
      "pick": "Nicolas Zanellato",
      "prob": 0.7359,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": "EV +40.5% · momio 1.9091",
-     "edge": null,
-     "ev": 0.40490669,
-     "odds": 1.9091,
-     "line": null,
+     "units": null,
+     "note": null,
      "league_code": "CHALLENGER",
-     "league_label": "ATP Challenger Tour"
+     "league_label": "ATP Challenger Tour",
+     "odds": 1.5714,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Alejo Sanchez Quilez vs Philip Henning",
@@ -667,59 +683,6 @@
    ],
    "predictions": [
     {
-     "home": "Nicolas Zanellato",
-     "away": "Rafael Tosetto",
-     "home_logo": "",
-     "away_logo": "",
-     "home_flag": "",
-     "away_flag": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "CHALLENGER",
-     "league_label": "ATP Challenger Tour",
-     "context": "Bogotá challenger, Clay, BO3",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Ganador del partido",
-       "pick": "Nicolas Zanellato",
-       "prob": 0.7359,
-       "detail": "Nicolas Zanellato 74% · Rafael Tosetto 26%",
-       "strong": true
-      },
-      {
-       "label": "Total Juegos O/U",
-       "pick": "UNDER",
-       "prob": 0.6206,
-       "detail": "UNDER 26.5 · 62% · Proyectado 22.6",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Juegos",
-       "pick": "Nicolas Zanellato",
-       "prob": 0.6728,
-       "detail": "Nicolas Zanellato +1.5 (mercado) · 67%",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Sets",
-       "pick": "Nicolas Zanellato",
-       "prob": 0.5095,
-       "detail": "Hándicap Sets -1.5 · 51% · (-104)",
-       "strong": false
-      },
-      {
-       "label": "Juegos 1er Set O/U",
-       "pick": "OVER",
-       "prob": 0.5074,
-       "detail": "OVER 9.5 · 51% · Proyectado 9.6",
-       "strong": false
-      }
-     ],
-     "convergence": true,
-     "momentum_ok": false
-    },
-    {
      "home": "Peter Sallay",
      "away": "Rafael Kis Balazs",
      "home_logo": "",
@@ -730,13 +693,13 @@
      "away_abbrev": "",
      "league_code": "CHALLENGER",
      "league_label": "ATP Challenger Tour",
-     "context": "Bogotá challenger, Clay, BO3",
+     "context": "Temuco challenger, Hard, BO3",
      "extra": "",
      "markets": [
       {
        "label": "Ganador del partido",
        "pick": "Peter Sallay",
-       "prob": 0.7129,
+       "prob": 0.7122,
        "detail": "Peter Sallay 71% · Rafael Kis Balazs 29%",
        "strong": true
       },
@@ -744,21 +707,21 @@
        "label": "Total Juegos O/U",
        "pick": "UNDER",
        "prob": 0.5567,
-       "detail": "UNDER 21.5 · 56% · Proyectado 21.1",
+       "detail": "UNDER 21.5 · 56% · Proyectado 21.6",
        "strong": false
       },
       {
        "label": "Hándicap Sets",
        "pick": "Rafael Kis Balazs",
-       "prob": 0.5095000000000001,
-       "detail": "Hándicap Sets -1.5 · 49% · (+104)",
+       "prob": 0.515,
+       "detail": "Hándicap Sets -1.5 · 48% · (+106)",
        "strong": false
       },
       {
        "label": "Juegos 1er Set O/U",
        "pick": "UNDER",
        "prob": 0.501,
-       "detail": "UNDER 9.5 · 50% · Proyectado 9.3",
+       "detail": "UNDER 9.5 · 50% · Proyectado 9.4",
        "strong": false
       }
      ],
@@ -776,28 +739,28 @@
      "away_abbrev": "",
      "league_code": "CHALLENGER",
      "league_label": "ATP Challenger Tour",
-     "context": "Bogotá challenger, Clay, BO3",
+     "context": "Temuco challenger, Hard, BO3",
      "extra": "",
      "markets": [
       {
        "label": "Ganador del partido",
        "pick": "Scott Jones",
-       "prob": 0.6583,
-       "detail": "Corey Gaal 34% · Scott Jones 66%",
+       "prob": 0.6834,
+       "detail": "Corey Gaal 32% · Scott Jones 68%",
        "strong": true
       },
       {
        "label": "Total Juegos O/U",
        "pick": "UNDER",
        "prob": 0.5078,
-       "detail": "UNDER 22.5 · 51% · Proyectado 22.7",
+       "detail": "UNDER 22.5 · 51% · Proyectado 22.9",
        "strong": false
       },
       {
        "label": "Hándicap Sets",
        "pick": "Scott Jones",
-       "prob": 0.7984,
-       "detail": "Hándicap Sets -1.5 · 20% · (+396)",
+       "prob": 0.8074,
+       "detail": "Hándicap Sets -1.5 · 19% · (+419)",
        "strong": false
       },
       {
@@ -810,13 +773,2175 @@
      ],
      "convergence": true,
      "momentum_ok": false
+    },
+    {
+     "home": "Stefan Kozlov",
+     "away": "Valerio Aboian",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Stefan Kozlov",
+       "prob": 0.6224,
+       "detail": "Stefan Kozlov 62% · Valerio Aboian 38%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5097,
+       "detail": "OVER 22.5 · 51% · Proyectado 23.1",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Valerio Aboian",
+       "prob": 0.6192,
+       "detail": "Hándicap Sets -1.5 · 38% · (+163)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5439,
+       "detail": "OVER 9.5 · 54% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Filip Misolic",
+     "away": "Svyatoslav Gulin",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Filip Misolic",
+       "prob": 0.7572,
+       "detail": "Filip Misolic 76% · Svyatoslav Gulin 24%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.524,
+       "detail": "UNDER 22.5 · 52% · Proyectado 22.4",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Filip Misolic",
+       "prob": 0.623,
+       "detail": "Hándicap Sets -1.5 · 62% · (-165)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5568,
+       "detail": "OVER 9.5 · 56% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Mees Rottgering",
+     "away": "Ryan Peniston",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Ryan Peniston",
+       "prob": 0.6831,
+       "detail": "Mees Rottgering 32% · Ryan Peniston 68%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5088,
+       "detail": "OVER 22.5 · 51% · Proyectado 22.5",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Ryan Peniston",
+       "prob": 0.7976,
+       "detail": "Hándicap Sets -1.5 · 20% · (+394)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.541,
+       "detail": "OVER 9.5 · 54% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "Ivan Gakhov",
+     "away": "Jamie Mackenzie",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Ivan Gakhov",
+       "prob": 0.545,
+       "detail": "Ivan Gakhov 55% · Jamie Mackenzie 45%",
+       "strong": false
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5238,
+       "detail": "UNDER 22.5 · 52% · Proyectado 22.8",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Jamie Mackenzie",
+       "prob": 0.6969000000000001,
+       "detail": "Hándicap Sets -1.5 · 30% · (+230)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5657,
+       "detail": "OVER 9.5 · 57% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "John Echeverria",
+     "away": "Kasra Rahmani",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Kasra Rahmani",
+       "prob": 0.6322,
+       "detail": "John Echeverria 37% · Kasra Rahmani 63%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5446,
+       "detail": "UNDER 21.5 · 54% · Proyectado 22.0",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Kasra Rahmani",
+       "prob": 0.7958000000000001,
+       "detail": "Hándicap Sets -1.5 · 20% · (+390)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5311,
+       "detail": "OVER 9.5 · 53% · Proyectado 9.8",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "Nicolas Oliveira",
+     "away": "Rafael Tosetto",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Rafael Tosetto",
+       "prob": 0.7662,
+       "detail": "Nicolas Oliveira 23% · Rafael Tosetto 77%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5246,
+       "detail": "UNDER 22.5 · 52% · Proyectado 22.0",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Rafael Tosetto",
+       "prob": 0.8389,
+       "detail": "Hándicap Sets -1.5 · 16% · (+521)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5029,
+       "detail": "UNDER 9.5 · 50% · Proyectado 9.4",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Edoardo Cherie Ligniere",
+     "away": "Ergi Kirkin",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Ergi Kirkin",
+       "prob": 0.9408,
+       "detail": "Edoardo Cherie Ligniere 6% · Ergi Kirkin 94%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.6814,
+       "detail": "OVER 16.5 · 68% · Proyectado 18.7",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Ergi Kirkin",
+       "prob": 0.9523,
+       "detail": "Hándicap Sets -1.5 · 5% · (+1995)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5992,
+       "detail": "UNDER 8.5 · 60% · Proyectado 8.8",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Dominik Palan",
+     "away": "Muhammad Shoaib",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Dominik Palan",
+       "prob": 0.7628,
+       "detail": "Dominik Palan 76% · Muhammad Shoaib 24%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5079,
+       "detail": "UNDER 20.5 · 51% · Proyectado 21.1",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Dominik Palan",
+       "prob": 0.6094,
+       "detail": "Hándicap Sets -1.5 · 61% · (-156)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5288999999999999,
+       "detail": "UNDER 9.5 · 53% · Proyectado 9.4",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Alejandro Manzanera Pertusa",
+     "away": "Carles Hernandez",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Alejandro Manzanera Pertusa",
+       "prob": 0.8605,
+       "detail": "Alejandro Manzanera Pertusa 86% · Carles Hernandez 14%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5238,
+       "detail": "OVER 20.5 · 52% · Proyectado 22.1",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Alejandro Manzanera Pertusa",
+       "prob": 0.6587,
+       "detail": "Hándicap Sets -1.5 · 66% · (-193)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5717,
+       "detail": "UNDER 9.5 · 57% · Proyectado 9.2",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Bastian Malla",
+     "away": "Valentin Basel",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Bastian Malla",
+       "prob": 0.6681,
+       "detail": "Bastian Malla 67% · Valentin Basel 33%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5124,
+       "detail": "OVER 21.5 · 51% · Proyectado 22.2",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Valentin Basel",
+       "prob": 0.6097,
+       "detail": "Hándicap Sets -1.5 · 39% · (+156)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5089,
+       "detail": "UNDER 9.5 · 51% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Gabriele Crivellaro",
+     "away": "Gonzalo Zeitune",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Gabriele Crivellaro",
+       "prob": 0.6233,
+       "detail": "Gabriele Crivellaro 62% · Gonzalo Zeitune 38%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5232,
+       "detail": "UNDER 21.5 · 52% · Proyectado 22.0",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Gonzalo Zeitune",
+       "prob": 0.5796,
+       "detail": "Hándicap Sets -1.5 · 42% · (+138)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5219,
+       "detail": "UNDER 9.5 · 52% · Proyectado 9.5",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "Lasse Poertner",
+     "away": "Micah Braswell",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Micah Braswell",
+       "prob": 0.7826,
+       "detail": "Lasse Poertner 22% · Micah Braswell 78%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5053,
+       "detail": "OVER 22.5 · 51% · Proyectado 22.4",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Micah Braswell",
+       "prob": 0.8379,
+       "detail": "Hándicap Sets -1.5 · 16% · (+517)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5451,
+       "detail": "OVER 9.5 · 55% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Jiri Vesely",
+     "away": "Kuzey Cekirge",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Jiri Vesely",
+       "prob": 0.9008,
+       "detail": "Jiri Vesely 90% · Kuzey Cekirge 10%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5197,
+       "detail": "OVER 19.5 · 52% · Proyectado 21.4",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Jiri Vesely",
+       "prob": 0.7239,
+       "detail": "Hándicap Sets -1.5 · 72% · (-262)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5908,
+       "detail": "UNDER 9.5 · 59% · Proyectado 9.2",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Mate Valkusz",
+     "away": "Matej Sabanov",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Mate Valkusz",
+       "prob": 0.785,
+       "detail": "Mate Valkusz 78% · Matej Sabanov 21%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5670999999999999,
+       "detail": "UNDER 22.5 · 57% · Proyectado 21.6",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Mate Valkusz",
+       "prob": 0.6242,
+       "detail": "Hándicap Sets -1.5 · 62% · (-166)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5244,
+       "detail": "OVER 9.5 · 52% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Omar Jasika",
+     "away": "Scott Jones",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Omar Jasika",
+       "prob": 0.5848,
+       "detail": "Omar Jasika 58% · Scott Jones 42%",
+       "strong": false
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5069,
+       "detail": "OVER 22.5 · 51% · Proyectado 22.7",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Scott Jones",
+       "prob": 0.6531,
+       "detail": "Hándicap Sets -1.5 · 35% · (+188)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5458,
+       "detail": "OVER 9.5 · 55% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": true
+    },
+    {
+     "home": "Gabriel Diallo",
+     "away": "Michael Zheng",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Gabriel Diallo",
+       "prob": 0.5945,
+       "detail": "Gabriel Diallo 59% · Michael Zheng 41%",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Michael Zheng",
+       "prob": 0.62,
+       "detail": "Hándicap Sets -1.5 · 38% · (+163)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5868,
+       "detail": "OVER 9.5 · 59% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "Denis Shapovalov",
+     "away": "Taylor Fritz",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Taylor Fritz",
+       "prob": 0.7934,
+       "detail": "Denis Shapovalov 21% · Taylor Fritz 79%",
+       "strong": true
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Taylor Fritz",
+       "prob": 0.8805000000000001,
+       "detail": "Hándicap Sets -1.5 · 12% · (+737)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5814,
+       "detail": "OVER 9.5 · 58% · Proyectado 9.8",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Gabriel Diallo",
+     "away": "Jiho Lee",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Gabriel Diallo",
+       "prob": 0.9627,
+       "detail": "Gabriel Diallo 96% · Jiho Lee 4%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5487,
+       "detail": "OVER 16.5 · 55% · Proyectado 17.7",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Gabriel Diallo",
+       "prob": 0.9298,
+       "detail": "Hándicap Sets -1.5 · 93% · (-1324)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5827,
+       "detail": "UNDER 8.5 · 58% · Proyectado 8.7",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Brandon Nakashima",
+     "away": "Denis Shapovalov",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Brandon Nakashima",
+       "prob": 0.6683,
+       "detail": "Brandon Nakashima 67% · Denis Shapovalov 33%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5107999999999999,
+       "detail": "UNDER 22.5 · 51% · Proyectado 23.0",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Denis Shapovalov",
+       "prob": 0.5424,
+       "detail": "Hándicap Sets -1.5 · 46% · (+119)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5847,
+       "detail": "OVER 9.5 · 58% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Arthur Cazaux",
+     "away": "Vladislav Melnic",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Arthur Cazaux",
+       "prob": 0.8579,
+       "detail": "Arthur Cazaux 86% · Vladislav Melnic 14%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5536,
+       "detail": "UNDER 22.5 · 55% · Proyectado 21.6",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Arthur Cazaux",
+       "prob": 0.7828,
+       "detail": "Hándicap Sets -1.5 · 78% · (-360)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.6936,
+       "detail": "UNDER 9.5 · 69% · Proyectado 9.5",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Niklas Guttau",
+     "away": "Tanguy Genier",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Tanguy Genier",
+       "prob": 0.6184000000000001,
+       "detail": "Niklas Guttau 38% · Tanguy Genier 62%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5105,
+       "detail": "UNDER 22.5 · 51% · Proyectado 23.3",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Tanguy Genier",
+       "prob": 0.7779,
+       "detail": "Hándicap Sets -1.5 · 22% · (+350)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5011,
+       "detail": "UNDER 9.5 · 50% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Conor Gannon",
+     "away": "Joshua Charlton",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Joshua Charlton",
+       "prob": 0.8906000000000001,
+       "detail": "Conor Gannon 11% · Joshua Charlton 89%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5473,
+       "detail": "OVER 19.5 · 55% · Proyectado 20.9",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Joshua Charlton",
+       "prob": 0.9238,
+       "detail": "Hándicap Sets -1.5 · 8% · (+1213)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5746,
+       "detail": "UNDER 9.5 · 57% · Proyectado 9.4",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Ben Jones",
+     "away": "Hunter Heck",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Ben Jones",
+       "prob": 0.6976,
+       "detail": "Ben Jones 70% · Hunter Heck 30%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5386,
+       "detail": "UNDER 22.5 · 54% · Proyectado 22.8",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Hunter Heck",
+       "prob": 0.5389999999999999,
+       "detail": "Hándicap Sets -1.5 · 46% · (+117)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5307,
+       "detail": "OVER 9.5 · 53% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Oliver Bonding",
+     "away": "Oliver Okonkwo",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Oliver Bonding",
+       "prob": 0.7192,
+       "detail": "Oliver Bonding 72% · Oliver Okonkwo 28%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5016,
+       "detail": "OVER 22.5 · 50% · Proyectado 22.9",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Oliver Okonkwo",
+       "prob": 0.5299,
+       "detail": "Hándicap Sets -1.5 · 47% · (+113)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5421,
+       "detail": "OVER 9.5 · 54% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Filip Pieczonka",
+     "away": "John Hallquist Lithen",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Filip Pieczonka",
+       "prob": 0.7195,
+       "detail": "Filip Pieczonka 72% · John Hallquist Lithen 28%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5589,
+       "detail": "UNDER 21.5 · 56% · Proyectado 20.7",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Filip Pieczonka",
+       "prob": 0.5917,
+       "detail": "Hándicap Sets -1.5 · 59% · (-145)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5048,
+       "detail": "UNDER 9.5 · 50% · Proyectado 9.4",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Luc Fomba",
+     "away": "William Rejchtman Vinciguerra",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "William Rejchtman Vinciguerra",
+       "prob": 0.7661,
+       "detail": "Luc Fomba 23% · William Rejchtman Vinciguerra 77%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5677,
+       "detail": "UNDER 22.5 · 57% · Proyectado 21.4",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "William Rejchtman Vinciguerra",
+       "prob": 0.8485,
+       "detail": "Hándicap Sets -1.5 · 15% · (+560)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5313,
+       "detail": "OVER 9.5 · 53% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Adrien Burdet",
+     "away": "Giorgio Tabacco",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Giorgio Tabacco",
+       "prob": 0.7972,
+       "detail": "Adrien Burdet 20% · Giorgio Tabacco 80%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5569999999999999,
+       "detail": "UNDER 22.5 · 56% · Proyectado 21.0",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Giorgio Tabacco",
+       "prob": 0.8471,
+       "detail": "Hándicap Sets -1.5 · 15% · (+554)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5079,
+       "detail": "OVER 9.5 · 51% · Proyectado 9.3",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Alexandre Reco",
+     "away": "Oleksandr Ovcharenko",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Oleksandr Ovcharenko",
+       "prob": 0.645,
+       "detail": "Alexandre Reco 36% · Oleksandr Ovcharenko 64%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5614,
+       "detail": "UNDER 22.5 · 56% · Proyectado 21.8",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Oleksandr Ovcharenko",
+       "prob": 0.7374,
+       "detail": "Hándicap Sets -1.5 · 26% · (+281)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5313,
+       "detail": "OVER 9.5 · 53% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "Amir Omarkhanov",
+     "away": "Gabriele Brancatelli",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Amir Omarkhanov",
+       "prob": 0.9181,
+       "detail": "Amir Omarkhanov 92% · Gabriele Brancatelli 8%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5526,
+       "detail": "OVER 18.5 · 55% · Proyectado 20.7",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Amir Omarkhanov",
+       "prob": 0.7453,
+       "detail": "Hándicap Sets -1.5 · 75% · (-293)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5625,
+       "detail": "OVER 8.5 · 56% · Proyectado 9.1",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Lorenzo Carboni",
+     "away": "Pietro Marino",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Lorenzo Carboni",
+       "prob": 0.8253,
+       "detail": "Lorenzo Carboni 83% · Pietro Marino 17%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5445,
+       "detail": "UNDER 21.5 · 54% · Proyectado 21.8",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Lorenzo Carboni",
+       "prob": 0.6692,
+       "detail": "Hándicap Sets -1.5 · 67% · (-202)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5195000000000001,
+       "detail": "UNDER 9.5 · 52% · Proyectado 9.3",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Isaac Nortey",
+     "away": "Luca Potenza",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Luca Potenza",
+       "prob": 0.8727,
+       "detail": "Isaac Nortey 13% · Luca Potenza 87%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5800000000000001,
+       "detail": "UNDER 21.5 · 58% · Proyectado 20.7",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Luca Potenza",
+       "prob": 0.9081,
+       "detail": "Hándicap Sets -1.5 · 9% · (+989)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5079,
+       "detail": "UNDER 9.5 · 51% · Proyectado 9.4",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Adam Nagoudi",
+     "away": "Daniel Jade",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Daniel Jade",
+       "prob": 0.779,
+       "detail": "Adam Nagoudi 22% · Daniel Jade 78%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5996,
+       "detail": "UNDER 21.5 · 60% · Proyectado 20.5",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Daniel Jade",
+       "prob": 0.845,
+       "detail": "Hándicap Sets -1.5 · 16% · (+545)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5389999999999999,
+       "detail": "UNDER 9.5 · 54% · Proyectado 9.4",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Arpit Sharma",
+     "away": "Federico Iannaccone",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Federico Iannaccone",
+       "prob": 0.7888,
+       "detail": "Arpit Sharma 21% · Federico Iannaccone 79%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.637,
+       "detail": "UNDER 21.5 · 64% · Proyectado 19.3",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Federico Iannaccone",
+       "prob": 0.8556,
+       "detail": "Hándicap Sets -1.5 · 14% · (+593)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5244,
+       "detail": "UNDER 9.5 · 52% · Proyectado 9.2",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Alberto Barroso Campos",
+     "away": "Kasra Rahmani",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Kasra Rahmani",
+       "prob": 0.5791999999999999,
+       "detail": "Alberto Barroso Campos 42% · Kasra Rahmani 58%",
+       "strong": false
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5485,
+       "detail": "UNDER 21.5 · 55% · Proyectado 21.9",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Kasra Rahmani",
+       "prob": 0.7699,
+       "detail": "Hándicap Sets -1.5 · 23% · (+335)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5285,
+       "detail": "OVER 9.5 · 53% · Proyectado 9.8",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "Josip Simundza",
+     "away": "Kunanan Pantaratorn",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Josip Simundza",
+       "prob": 0.5805,
+       "detail": "Josip Simundza 58% · Kunanan Pantaratorn 42%",
+       "strong": false
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.6213,
+       "detail": "OVER 17.5 · 62% · Proyectado 22.4",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Juegos",
+       "pick": "Kunanan Pantaratorn",
+       "prob": 0.7867,
+       "detail": "Kunanan Pantaratorn +7.0 (mercado) · 79%",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Kunanan Pantaratorn",
+       "prob": 0.6357999999999999,
+       "detail": "Hándicap Sets -1.5 · 36% · (+175)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5137,
+       "detail": "OVER 9.5 · 51% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": true
+    },
+    {
+     "home": "Julien De Cuyper",
+     "away": "Ye Chen",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Ye Chen",
+       "prob": 0.5852999999999999,
+       "detail": "Julien De Cuyper 41% · Ye Chen 59%",
+       "strong": false
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5034,
+       "detail": "OVER 22.5 · 50% · Proyectado 22.7",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Ye Chen",
+       "prob": 0.7579,
+       "detail": "Hándicap Sets -1.5 · 24% · (+313)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.502,
+       "detail": "UNDER 9.5 · 50% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Corban Crowther",
+     "away": "Grigoriy Lomakin",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Corban Crowther",
+       "prob": 0.5361,
+       "detail": "Corban Crowther 54% · Grigoriy Lomakin 46%",
+       "strong": false
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5058,
+       "detail": "UNDER 22.0 · 51% · Proyectado 23.0",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Juegos",
+       "pick": "Corban Crowther",
+       "prob": 0.5387,
+       "detail": "Corban Crowther +1.0 (mercado) · 54%",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Grigoriy Lomakin",
+       "prob": 0.685,
+       "detail": "Hándicap Sets -1.5 · 32% · (+217)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5163,
+       "detail": "OVER 9.5 · 52% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": true
+    },
+    {
+     "home": "Ali Habib",
+     "away": "Filip Peliwo",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Filip Peliwo",
+       "prob": 0.7662,
+       "detail": "Ali Habib 23% · Filip Peliwo 77%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5333,
+       "detail": "UNDER 22.5 · 53% · Proyectado 21.8",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Filip Peliwo",
+       "prob": 0.8386,
+       "detail": "Hándicap Sets -1.5 · 16% · (+520)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5081,
+       "detail": "OVER 9.5 · 51% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "George Lazarov",
+     "away": "Michal Krajci",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Michal Krajci",
+       "prob": 0.7996,
+       "detail": "George Lazarov 20% · Michal Krajci 80%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5262,
+       "detail": "UNDER 21.5 · 53% · Proyectado 21.7",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Michal Krajci",
+       "prob": 0.8808,
+       "detail": "Hándicap Sets -1.5 · 12% · (+739)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "UNDER",
+       "prob": 0.5234,
+       "detail": "UNDER 9.5 · 52% · Proyectado 9.4",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Aleksandr Braynin",
+     "away": "Nikolai Barsukov",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Nikolai Barsukov",
+       "prob": 0.6105,
+       "detail": "Aleksandr Braynin 39% · Nikolai Barsukov 61%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5113,
+       "detail": "UNDER 22.5 · 51% · Proyectado 23.4",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Nikolai Barsukov",
+       "prob": 0.8289,
+       "detail": "Hándicap Sets -1.5 · 17% · (+484)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5169,
+       "detail": "OVER 9.5 · 52% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Dominik Recek",
+     "away": "Kalin Ivanovski",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Kalin Ivanovski",
+       "prob": 0.7359,
+       "detail": "Dominik Recek 26% · Kalin Ivanovski 74%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5287,
+       "detail": "UNDER 22.5 · 53% · Proyectado 22.8",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Kalin Ivanovski",
+       "prob": 0.8525,
+       "detail": "Hándicap Sets -1.5 · 15% · (+578)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5189,
+       "detail": "OVER 9.5 · 52% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Iiro Vasa",
+     "away": "Mario Gonzalez Fernandez",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Mario Gonzalez Fernandez",
+       "prob": 0.6343,
+       "detail": "Iiro Vasa 37% · Mario Gonzalez Fernandez 63%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5439,
+       "detail": "UNDER 22.5 · 54% · Proyectado 22.2",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Mario Gonzalez Fernandez",
+       "prob": 0.7108,
+       "detail": "Hándicap Sets -1.5 · 29% · (+246)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5092,
+       "detail": "OVER 9.5 · 51% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "Jan Hrazdil",
+     "away": "John Sperle",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "John Sperle",
+       "prob": 0.7668,
+       "detail": "Jan Hrazdil 23% · John Sperle 77%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.507,
+       "detail": "UNDER 22.5 · 51% · Proyectado 22.4",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "John Sperle",
+       "prob": 0.8479,
+       "detail": "Hándicap Sets -1.5 · 15% · (+557)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5262,
+       "detail": "OVER 9.5 · 53% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Aidan Mchugh",
+     "away": "Filippo Moroni",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Aidan Mchugh",
+       "prob": 0.5433,
+       "detail": "Aidan Mchugh 54% · Filippo Moroni 46%",
+       "strong": false
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.506,
+       "detail": "UNDER 22.5 · 51% · Proyectado 23.0",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Filippo Moroni",
+       "prob": 0.6658,
+       "detail": "Hándicap Sets -1.5 · 33% · (+199)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5378,
+       "detail": "OVER 9.5 · 54% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Martin Borisiouk",
+     "away": "Michael Vrbensky",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Michael Vrbensky",
+       "prob": 0.5427,
+       "detail": "Martin Borisiouk 46% · Michael Vrbensky 54%",
+       "strong": false
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5281,
+       "detail": "UNDER 22.5 · 53% · Proyectado 22.2",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Michael Vrbensky",
+       "prob": 0.6934,
+       "detail": "Hándicap Sets -1.5 · 31% · (+226)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5287,
+       "detail": "OVER 9.5 · 53% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": true
+    },
+    {
+     "home": "Jelle Sels",
+     "away": "Robin Catry",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Robin Catry",
+       "prob": 0.6672,
+       "detail": "Jelle Sels 33% · Robin Catry 67%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5087,
+       "detail": "OVER 21.5 · 51% · Proyectado 22.8",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Robin Catry",
+       "prob": 0.8112,
+       "detail": "Hándicap Sets -1.5 · 19% · (+430)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5192,
+       "detail": "OVER 9.5 · 52% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
+     "home": "Andrea Colombo",
+     "away": "Lorenzo Rottoli",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHALLENGER",
+     "league_label": "ATP Challenger Tour",
+     "context": "Bogotá challenger, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Lorenzo Rottoli",
+       "prob": 0.6275,
+       "detail": "Andrea Colombo 37% · Lorenzo Rottoli 63%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.5059,
+       "detail": "UNDER 22.5 · 51% · Proyectado 22.5",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Lorenzo Rottoli",
+       "prob": 0.7392000000000001,
+       "detail": "Hándicap Sets -1.5 · 26% · (+283)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5313,
+       "detail": "OVER 9.5 · 53% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
     }
    ],
-   "elapsed_s": 18.1,
+   "elapsed_s": 18.2,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true,
-   "picks_total_brutos": 5,
+   "picks_total_brutos": 40,
    "picks_policy": {
     "mercados_excluidos": [
      "HANDICAP JUEGOS",
@@ -826,7 +2951,7 @@
      "CHALLENGER": 0.7
     },
     "conservados": 1,
-    "descartados": 4
+    "descartados": 39
    }
   },
   "futbol": {
@@ -834,8 +2959,8 @@
    "date": "2026-12-05",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 3,
-   "message": "3 partidos proyectados",
+   "n": 1,
+   "message": "1 partidos proyectados",
    "picks": [
     {
      "match": "Aston Villa vs Crystal Palace",
@@ -1291,17 +3416,15 @@
      "pick": "O/U 1.5: OVER",
      "prob": 0.7292146435984164,
      "tier": "BUENO",
-     "units": "1.0",
-     "note": ">=70%",
+     "units": null,
+     "note": null,
+     "league_code": "POR",
+     "league_label": "Primeira Liga",
      "odds": null,
-     "line": 1.5,
+     "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-05T22:08:10.086316+00:00",
-     "league_code": "POR",
-     "league_label": "Primeira Liga"
+     "estado": "GANADO"
     },
     {
      "match": "Frosinone vs Inter",
@@ -1359,17 +3482,15 @@
      "pick": "O/U 1.5: OVER",
      "prob": 0.7242926697599787,
      "tier": "BUENO",
-     "units": "1.0",
-     "note": ">=70%",
+     "units": null,
+     "note": null,
+     "league_code": "FAC",
+     "league_label": "FA Cup",
      "odds": null,
-     "line": 1.5,
+     "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "league_code": "FAC",
-     "league_label": "FA Cup"
+     "estado": "GANADO"
     },
     {
      "match": "Villarreal vs Real Sociedad",
@@ -1421,208 +3542,6 @@
     }
    ],
    "predictions": [
-    {
-     "home": "Braga",
-     "away": "Arouca",
-     "home_logo": "data/logos/cdc5f61c0afeb34e.png",
-     "away_logo": "data/logos/6380325fc2edb0f9.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "POR",
-     "league_label": "Primeira Liga",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "Braga",
-       "prob": 0.47224193911986145,
-       "detail": "Local 47% · Empate 28% · Visitante 25%",
-       "strong": false
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "1X",
-       "prob": 0.7490332693265055,
-       "detail": "1X 75% · X2 53% · 12 72%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "OVER",
-       "prob": 0.5142186384070865,
-       "detail": "OVER 2.5 goles · 51%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.7292146435984164,
-       "detail": "OVER 1.5 goles · 73%",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "SÍ",
-       "prob": 0.5184229614715211,
-       "detail": "BTTS Sí 52%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 2.74",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "AWAY +1.5",
-       "prob": 0.9416734026221667,
-       "detail": "Línea +1.5 · AWAY 94%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "LOCAL UNDER",
-       "prob": 0.8315403644913928,
-       "detail": "LOCAL UNDER 1.5 goles 83%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "1-1 12.3% · 1-0 10.4% · 2-1 9.3%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "1-1",
-        "prob": 0.1227,
-        "detail": "12.3%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "1-0",
-        "prob": 0.1041,
-        "detail": "10.4%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "2-1",
-        "prob": 0.0929,
-        "detail": "9.3%",
-        "strong": false
-       }
-      ],
-      "score_pick": "1-1",
-      "score_prob": 0.1227,
-      "league_label": "Primeira Liga"
-     }
-    },
-    {
-     "home": "Barrow",
-     "away": "Kidderminster Harriers",
-     "home_logo": "data/logos/7e98bd75b8ace7c9.png",
-     "away_logo": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "FAC",
-     "league_label": "FA Cup",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "Barrow",
-       "prob": 0.4662773528873404,
-       "detail": "Local 47% · Empate 25% · Visitante 28%",
-       "strong": false
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "12",
-       "prob": 0.7499779265607955,
-       "detail": "1X 72% · X2 53% · 12 75%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "UNDER",
-       "prob": 0.5641982254773535,
-       "detail": "UNDER 2.5 goles · 44%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.7242926697599787,
-       "detail": "OVER 1.5 goles · 72%",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "NO",
-       "prob": 0.5904287264978302,
-       "detail": "BTTS Sí 41%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 2.46",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "AWAY +1.5",
-       "prob": 0.7122877326168261,
-       "detail": "Línea +1.5 · AWAY 71%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "VISITANTE UNDER",
-       "prob": 0.9097959895689501,
-       "detail": "VISITANTE UNDER 1.5 goles 91%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "1-1 13.3% · 1-0 11.9% · 2-1 8.8%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "1-1",
-        "prob": 0.133,
-        "detail": "13.3%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "1-0",
-        "prob": 0.1188,
-        "detail": "11.9%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "2-1",
-        "prob": 0.0882,
-        "detail": "8.8%",
-        "strong": false
-       }
-      ],
-      "score_pick": "1-1",
-      "score_prob": 0.133,
-      "league_label": "FA Cup"
-     }
-    },
     {
      "home": "Cruz Azul",
      "away": "Toluca",
@@ -1725,21 +3644,19 @@
      }
     }
    ],
-   "elapsed_s": 69.5,
+   "elapsed_s": 76.6,
    "sport": "futbol",
    "sport_name": "Fútbol",
    "all_leagues": true,
-   "picks_total_brutos": 3,
+   "picks_total_brutos": 1,
    "picks_policy": {
     "mercados_excluidos": [
      "BTTS"
     ],
     "min_prob": {
-     "FAC": 0.7,
-     "MEX": 0.7,
-     "POR": 0.7
+     "MEX": 0.7
     },
-    "conservados": 3,
+    "conservados": 1,
     "descartados": 0
    }
   },
@@ -1841,7 +3758,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 17.5,
+   "elapsed_s": 14.1,
    "sport": "amfut",
    "sport_name": "NFL/NCAAF",
    "all_leagues": true,
@@ -1863,8 +3780,8 @@
    "date": "2026-12-05",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 28,
-   "message": "28 partidos proyectados",
+   "n": 25,
+   "message": "25 partidos proyectados",
    "picks": [
     {
      "match": "Galatasaray @ Tofas SK Bursa",
@@ -2004,17 +3921,19 @@
      "match": "Elan Chalon @ Gravelines",
      "market": "Moneyline",
      "pick": "ML: AWAY (Elan Chalon)",
-     "prob": 0.8015,
+     "prob": 0.8,
      "tier": "TOP PICK",
-     "units": null,
-     "note": null,
+     "units": "2.0",
+     "note": ">=80% · momio 1.2353 · EV -1.2% · sin historico · favorito del mercado",
      "league_code": "FRA",
      "league_label": "LNB Pro A",
-     "odds": 1.253,
+     "odds": 1.235,
      "line": null,
      "edge": null,
      "ev": null,
-     "estado": "PENDIENTE"
+     "convergence": false,
+     "odds_provider": "",
+     "odds_checked_at": ""
     },
     {
      "match": "Guangzhou @ Qingdao",
@@ -2056,17 +3975,15 @@
      "pick": "ML: AWAY (USC Trojans)",
      "prob": 0.7655,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": ">=77% · momio 1.45872 · EV +11.7%",
+     "units": null,
+     "note": null,
      "league_code": "NCAA",
-     "league_label": "",
-     "odds": 1.459,
+     "league_label": "Todas las ligas",
+     "odds": 1.565,
      "line": null,
      "edge": null,
      "ev": null,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": ""
+     "estado": "GANADO"
     },
     {
      "match": "AS Karditsas @ Peristeri",
@@ -2151,8 +4068,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.6173918457560275,
-       "detail": "Línea 206.5 · OVER 62% / UNDER 38%",
+       "prob": 0.6252800432786861,
+       "detail": "Línea 205.5 · OVER 63% / UNDER 37%",
        "strong": false
       },
       {
@@ -2195,8 +4112,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5364133059767895,
-       "detail": "Línea 223.5 · OVER 54% / UNDER 46%",
+       "prob": 0.5446444939247681,
+       "detail": "Línea 222.5 · OVER 54% / UNDER 46%",
        "strong": false
       },
       {
@@ -2204,138 +4121,6 @@
        "pick": "-",
        "prob": null,
        "detail": "Total 227.9",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Miami Hurricanes",
-     "away": "Stetson Hatters",
-     "home_logo": "data/logos/16a5829eec333729.png",
-     "away_logo": "data/logos/506018663383e446.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAA",
-     "league_label": "Todas las ligas",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Miami Hurricanes",
-       "prob": 0.9086734775273955,
-       "detail": "Local 91% · Visitante 9%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Stetson Hatters",
-       "prob": 0.6802106312085798,
-       "detail": "Stetson Hatters +35.5 · 68%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5284666125147154,
-       "detail": "Línea 155.5 · OVER 47% / UNDER 53%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 152.6",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "BYU Cougars",
-     "away": "Northwestern Wildcats",
-     "home_logo": "data/logos/1c88b230f1facff9.png",
-     "away_logo": "data/logos/a4c4aa551c6ab387.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAA",
-     "league_label": "Todas las ligas",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "BYU Cougars",
-       "prob": 0.9618916189188751,
-       "detail": "Local 96% · Visitante 4%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "BYU Cougars",
-       "prob": 0.500623923300925,
-       "detail": "BYU Cougars -19.7 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.521865172693444,
-       "detail": "Línea 151.5 · OVER 52% / UNDER 48%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 153.7",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Oregon Ducks",
-     "away": "USC Trojans",
-     "home_logo": "data/logos/a39f40dbef9dcbbe.png",
-     "away_logo": "data/logos/d03885289d750575.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAA",
-     "league_label": "Todas las ligas",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "USC Trojans",
-       "prob": 0.7655052605785806,
-       "detail": "Local 23% · Visitante 77%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "USC Trojans",
-       "prob": 0.5007503882599109,
-       "detail": "USC Trojans -13.2 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.500742607342294,
-       "detail": "Línea 153.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 153.4",
        "strong": false
       }
      ],
@@ -2363,16 +4148,16 @@
       },
       {
        "label": "Spread",
-       "pick": "Texas State Bobcats",
-       "prob": 0.6843961992396068,
-       "detail": "Texas State Bobcats +36.5 · 68%",
+       "pick": "Houston Cougars",
+       "prob": 0.6248028597804222,
+       "detail": "Houston Cougars -6.5 · 62%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.9886991619220207,
-       "detail": "Línea 56.5 · OVER 99% / UNDER 1%",
+       "prob": 0.9907349450622176,
+       "detail": "Línea 53.5 · OVER 99% / UNDER 1%",
        "strong": false
       },
       {
@@ -2431,29 +4216,29 @@
      "momentum_ok": false
     },
     {
-     "home": "Obradoiro CAB",
-     "away": "Bilbao Basket",
-     "home_logo": "data/logos/d27b364cfacc2bf0.png",
-     "away_logo": "data/logos/a33c2987a0e97309.png",
+     "home": "Saint Quentin",
+     "away": "Nanterre 92",
+     "home_logo": "data/logos/f7c2b41c4d9a2894.png",
+     "away_logo": "data/logos/84d4252daf0e0c7b.png",
      "home_abbrev": "",
      "away_abbrev": "",
-     "league_code": "ESP",
-     "league_label": "Liga ACB",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
      "context": "Probabilidad implícita del mercado",
      "extra": "Probabilidad implícita del mercado",
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "Bilbao Basket",
-       "prob": 0.5353870553853572,
-       "detail": "Local 46% · Visitante 54%",
-       "strong": false
+       "pick": "Nanterre 92",
+       "prob": 0.7266457119664393,
+       "detail": "Local 27% · Visitante 73%",
+       "strong": true
       },
       {
        "label": "Spread",
-       "pick": "Obradoiro CAB",
+       "pick": "Saint Quentin",
        "prob": 0.5,
-       "detail": "Obradoiro CAB -1.5 · 50%",
+       "detail": "Saint Quentin +6.5 · 50%",
        "strong": false
       },
       {
@@ -2475,43 +4260,43 @@
      "momentum_ok": false
     },
     {
-     "home": "Basket Zaragoza 2002",
-     "away": "CB Breogan",
-     "home_logo": "data/logos/aba6939817084fdd.png",
-     "away_logo": "data/logos/f97c604d6021a94e.png",
+     "home": "Le Mans",
+     "away": "Roanne",
+     "home_logo": "data/logos/85130b7cf428809a.png",
+     "away_logo": "data/logos/3258af878242f895.png",
      "home_abbrev": "",
      "away_abbrev": "",
-     "league_code": "ESP",
-     "league_label": "Liga ACB",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
      "context": "Probabilidad implícita del mercado",
      "extra": "Probabilidad implícita del mercado",
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "CB Breogan",
-       "prob": 0.6011730205278591,
-       "detail": "Local 40% · Visitante 60%",
+       "pick": "Le Mans",
+       "prob": 0.7189039478606412,
+       "detail": "Local 72% · Visitante 28%",
        "strong": true
       },
       {
        "label": "Spread",
-       "pick": "Basket Zaragoza 2002",
+       "pick": "Le Mans",
        "prob": 0.5,
-       "detail": "Basket Zaragoza 2002 +2.5 · 50%",
+       "detail": "Le Mans -6 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
        "prob": 0.5,
-       "detail": "Línea 186.5 · OVER 50% / UNDER 50%",
+       "detail": "Línea 172.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 186.5",
+       "detail": "Total 172.5",
        "strong": false
       }
      ],
@@ -2519,43 +4304,131 @@
      "momentum_ok": false
     },
     {
-     "home": "Bourg-en-Bresse",
-     "away": "Dijon JDA",
-     "home_logo": "",
-     "away_logo": "data/logos/c3d4b64713a5ab34.png",
+     "home": "Boulazac",
+     "away": "Nancy",
+     "home_logo": "data/logos/f21e944d7523f62d.png",
+     "away_logo": "data/logos/c22807ecaddf675b.png",
      "home_abbrev": "",
      "away_abbrev": "",
      "league_code": "FRA",
      "league_label": "LNB Pro A",
-     "context": "Sin histórico de liga · probabilidad base",
-     "extra": "Sin histórico de liga · probabilidad base",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "Bourg-en-Bresse",
-       "prob": 0.6062963362447668,
-       "detail": "Local 61% · Visitante 39%",
-       "strong": true
+       "pick": "Boulazac",
+       "prob": 0.5118756127442605,
+       "detail": "Local 51% · Visitante 49%",
+       "strong": false
       },
       {
        "label": "Spread",
-       "pick": "Dijon JDA",
-       "prob": 0.5010261853358494,
-       "detail": "Dijon JDA +4.5 · 50%",
+       "pick": "Boulazac",
+       "prob": 0.5,
+       "detail": "Boulazac +8.5 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5001130021944945,
-       "detail": "Línea 197.8 · OVER 50% / UNDER 50%",
+       "prob": 0.5,
+       "detail": "Línea 164.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 197.8",
+       "detail": "Total 164.5",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Gravelines",
+     "away": "Elan Chalon",
+     "home_logo": "data/logos/df17dccaf0630bc5.png",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Elan Chalon",
+       "prob": 0.7999796176022828,
+       "detail": "Local 20% · Visitante 80%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Gravelines",
+       "prob": 0.5,
+       "detail": "Gravelines +33.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 174.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 174.5",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Limoges CSP",
+     "away": "Cholet Basket",
+     "home_logo": "data/logos/42fc2aec363ef3b6.png",
+     "away_logo": "data/logos/5be7e79f8f5c6afb.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Cholet Basket",
+       "prob": 0.5118756127441741,
+       "detail": "Local 49% · Visitante 51%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "Limoges CSP",
+       "prob": 0.5,
+       "detail": "Limoges CSP -2 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 169.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 169.5",
        "strong": false
       }
      ],
@@ -2577,7 +4450,7 @@
       {
        "label": "Moneyline",
        "pick": "JL Bourg Basket",
-       "prob": 0.6306841148202428,
+       "prob": 0.6273710237844926,
        "detail": "Local 63% · Visitante 37%",
        "strong": true
       },
@@ -2585,109 +4458,21 @@
        "label": "Spread",
        "pick": "JL Bourg Basket",
        "prob": 0.5,
-       "detail": "JL Bourg Basket -7.5 · 50%",
+       "detail": "JL Bourg Basket -2 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
        "prob": 0.5,
-       "detail": "Línea 175.5 · OVER 50% / UNDER 50%",
+       "detail": "Línea 178.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 175.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "RASTA Vechta",
-     "away": "Hamburg Towers",
-     "home_logo": "data/logos/805635708751be5e.png",
-     "away_logo": "data/logos/1688f9a96932c5d4.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "GER",
-     "league_label": "BBL Alemania",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "RASTA Vechta",
-       "prob": 0.7245343395898525,
-       "detail": "Local 72% · Visitante 28%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "RASTA Vechta",
-       "prob": 0.5,
-       "detail": "RASTA Vechta -7.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 180.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 180.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Reyer Venezia",
-     "away": "Derthona Basket",
-     "home_logo": "data/logos/565fa6651cf52614.png",
-     "away_logo": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ITA",
-     "league_label": "Todas las ligas",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Reyer Venezia",
-       "prob": 0.6568225170029823,
-       "detail": "Local 66% · Visitante 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Reyer Venezia",
-       "prob": 0.5,
-       "detail": "Reyer Venezia -7.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 168.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 168.5",
+       "detail": "Total 178.5",
        "strong": false
       }
      ],
@@ -3355,11 +5140,11 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 126.0,
+   "elapsed_s": 98.3,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 17,
+   "picks_total_brutos": 15,
    "picks_policy": {
     "mercados_excluidos": [
      "Spread",
@@ -3368,17 +5153,13 @@
     "min_prob": {
      "ABA": 0.75,
      "CHN": 0.65,
-     "ESP": 0.75,
      "FRA": 0.75,
-     "GER": 0.75,
      "ISR": 0.75,
-     "ITA": 0.75,
      "KOR": 0.65,
-     "NBA": 0.75,
-     "NCAA": 0.75
+     "NBA": 0.75
     },
     "conservados": 5,
-    "descartados": 12
+    "descartados": 10
    }
   },
   "esports": {
@@ -3386,9 +5167,27 @@
    "date": "2026-12-05",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 3,
-   "message": "3 partidos tier-1",
+   "n": 1,
+   "message": "1 partidos tier-1",
    "picks": [
+    {
+     "match": "Shopify Rebellion Black vs Team Envy",
+     "market": "Total de mapas",
+     "pick": "Más de 4.5 mapas",
+     "prob": 0.6932,
+     "tier": "MUY BUENO",
+     "units": "2.0",
+     "note": "≥69% · línea 4.5 · momio 1.83333 · edge +18.2% · Elo+ML+mercado",
+     "league_code": "VAL",
+     "league_label": "Valorant",
+     "odds": 1.833,
+     "line": 4.5,
+     "edge": 0.1816,
+     "ev": 0.2708666666666668,
+     "convergence": true,
+     "home_team": "Team Envy",
+     "away_team": "Shopify Rebellion Black"
+    },
     {
      "match": "1W vs PARIVISION",
      "market": "Ganador de serie",
@@ -3404,80 +5203,9 @@
      "edge": null,
      "ev": null,
      "estado": "PENDIENTE"
-    },
-    {
-     "match": "Shopify Rebellion Black vs Team Envy",
-     "market": "Total de mapas",
-     "pick": "Más de 4.5 mapas",
-     "prob": 0.6075,
-     "tier": "BUENO",
-     "units": "1.5",
-     "note": "≥61% · línea 4.5 · momio 2.71 · edge +26.5% · Elo+ML+mercado",
-     "league_code": "VAL",
-     "league_label": "Valorant",
-     "odds": 2.71,
-     "line": 4.5,
-     "edge": 0.2653,
-     "ev": 0.646325,
-     "convergence": false,
-     "home_team": "Team Envy",
-     "away_team": "Shopify Rebellion Black"
     }
    ],
    "predictions": [
-    {
-     "home": "DO KONCA",
-     "away": "Inner Circle",
-     "home_logo": "",
-     "away_logo": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "DOTA",
-     "league_label": "Dota 2",
-     "context": "DreamLeague · Bo3",
-     "extra": "Elo 1483 vs 1594 · forma 42%/50%",
-     "markets": [
-      {
-       "label": "Ganador de serie",
-       "pick": "DO KONCA",
-       "prob": 0.5819,
-       "detail": "Bo3 · Local 58% · Visitante 42% · Elo+ML+mercado",
-       "strong": false
-      },
-      {
-       "label": "Total de mapas",
-       "pick": "Menos de 2.5",
-       "prob": 0.5333,
-       "detail": "Over 47% · Under 53% · línea 2.5",
-       "strong": false
-      }
-     ],
-     "convergence": false,
-     "momentum_ok": false
-    },
-    {
-     "home": "PARIVISION",
-     "away": "TheOne",
-     "home_logo": "",
-     "away_logo": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "DOTA",
-     "league_label": "Dota 2",
-     "context": "DreamLeague S30 · Bo3",
-     "extra": "Elo 1586 vs 1500 · forma 58%/50%",
-     "markets": [
-      {
-       "label": "Ganador de serie",
-       "pick": "TheOne",
-       "prob": 0.6006,
-       "detail": "Bo3 · Local 40% · Visitante 60% · Elo+ML+mercado",
-       "strong": true
-      }
-     ],
-     "convergence": false,
-     "momentum_ok": false
-    },
     {
      "home": "Team Envy",
      "away": "Shopify Rebellion Black",
@@ -3492,20 +5220,20 @@
      "markets": [
       {
        "label": "Ganador de serie",
-       "pick": "Shopify Rebellion Black",
-       "prob": 0.5602,
-       "detail": "Bo7 · Local 44% · Visitante 56% · Elo+ML+mercado",
+       "pick": "Team Envy",
+       "prob": 0.5118,
+       "detail": "Bo7 · Local 51% · Visitante 49% · Elo+ML+mercado",
        "strong": false
       },
       {
        "label": "Total de mapas",
        "pick": "Más de 4.5",
-       "prob": 0.6075,
-       "detail": "Over 61% · Under 39% · línea 4.5",
+       "prob": 0.6932,
+       "detail": "Over 69% · Under 31% · línea 4.5",
        "strong": true
       }
      ],
-     "convergence": true,
+     "convergence": false,
      "momentum_ok": false
     }
    ],
