@@ -1,7 +1,7 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T20:13:34",
- "sports_total": "63 partidos",
+ "generated_at": "2026-12-06T22:13:59",
+ "sports_total": "52 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -2416,7 +2416,7 @@
      "momentum_ok": true
     }
    ],
-   "elapsed_s": 21.9,
+   "elapsed_s": 20.0,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true,
@@ -2963,7 +2963,7 @@
      }
     }
    ],
-   "elapsed_s": 82.8,
+   "elapsed_s": 75.4,
    "sport": "futbol",
    "sport_name": "Fútbol",
    "all_leagues": true,
@@ -2984,8 +2984,8 @@
    "date": "2026-12-06",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 1,
-   "message": "1 partidos proyectados",
+   "n": 0,
+   "message": "Sin partidos pendientes para esa liga y fecha.",
    "picks": [
     {
      "match": "Detroit Lions @ Atlanta Falcons",
@@ -3036,76 +3036,19 @@
      "estado": "PENDIENTE"
     }
    ],
-   "predictions": [
-    {
-     "home": "Pittsburgh Steelers",
-     "away": "Houston Texans",
-     "home_logo": "data/logos/06f89573725b768a.png",
-     "away_logo": "data/logos/b4c9011c4a56706d.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NFL",
-     "league_label": "NFL",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Pittsburgh Steelers",
-       "prob": 0.5524296694043969,
-       "detail": "Local 55% · Visitante 45%",
-       "strong": false
-      },
-      {
-       "label": "Spread",
-       "pick": "Pittsburgh Steelers",
-       "prob": 0.5885739240322333,
-       "detail": "Pittsburgh Steelers +6.5 · 59%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.776559345115587,
-       "detail": "Línea 24.5 · OVER 78% / UNDER 22%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 46.1",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    }
-   ],
-   "elapsed_s": 16.5,
+   "predictions": [],
+   "elapsed_s": 0.0,
    "sport": "amfut",
    "sport_name": "NFL/NCAAF",
-   "all_leagues": true,
-   "picks_total_brutos": 1,
-   "picks_policy": {
-    "mercados_excluidos": [
-     "Spread",
-     "Totales"
-    ],
-    "min_prob": {
-     "NFL": 0.7
-    },
-    "conservados": 0,
-    "descartados": 1
-   }
+   "all_leagues": true
   },
   "basquet": {
    "ok": true,
    "date": "2026-12-06",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 22,
-   "message": "22 partidos proyectados",
+   "n": 13,
+   "message": "13 partidos proyectados",
    "picks": [
     {
      "match": "NC State Wolfpack @ Tennessee Volunteers",
@@ -3113,17 +3056,15 @@
      "pick": "ML: HOME (Tennessee Volunteers)",
      "prob": 0.9439,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": ">=94% · momio 1.45872 · EV +37.7%",
+     "units": null,
+     "note": null,
      "league_code": "NCAA",
-     "league_label": "",
-     "odds": 1.459,
+     "league_label": "Todas las ligas",
+     "odds": 1.488,
      "line": null,
      "edge": null,
      "ev": null,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": ""
+     "estado": "PENDIENTE"
     },
     {
      "match": "Telekom Baskets Bonn @ FC Bayern Munich",
@@ -3179,17 +3120,15 @@
      "pick": "ML: HOME (Minnesota Timberwolves)",
      "prob": 0.8447,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": ">=84% · momio 1.46296 · EV +23.6%",
+     "units": null,
+     "note": null,
      "league_code": "NBA",
      "league_label": "NBA",
-     "odds": 1.463,
+     "odds": 1.361,
      "line": null,
      "edge": null,
      "ev": null,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": ""
+     "estado": "PENDIENTE"
     },
     {
      "match": "Nanjing Tongxi @ Zhejiang Guangsha",
@@ -3514,94 +3453,6 @@
    ],
    "predictions": [
     {
-     "home": "Minnesota Timberwolves",
-     "away": "LA Clippers",
-     "home_logo": "data/logos/25d5de214a06301e.png",
-     "away_logo": "data/logos/6b5c1a1e16575564.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NBA",
-     "league_label": "NBA",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Minnesota Timberwolves",
-       "prob": 0.8447418349015103,
-       "detail": "Local 84% · Visitante 16%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "LA Clippers",
-       "prob": 0.5004033548000325,
-       "detail": "LA Clippers +13.8 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5390205418127336,
-       "detail": "Línea 219.5 · OVER 54% / UNDER 46%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 224.2",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Oklahoma City Thunder",
-     "away": "Los Angeles Lakers",
-     "home_logo": "data/logos/1e6beb962760cb41.png",
-     "away_logo": "data/logos/7b1221f5b1849373.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NBA",
-     "league_label": "NBA",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Los Angeles Lakers",
-       "prob": 0.5822728744551449,
-       "detail": "Local 42% · Visitante 58%",
-       "strong": false
-      },
-      {
-       "label": "Spread",
-       "pick": "Los Angeles Lakers",
-       "prob": 0.5009667412136579,
-       "detail": "Los Angeles Lakers -1.9 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5365332996360671,
-       "detail": "Línea 222.5 · OVER 54% / UNDER 46%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 226.9",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
      "home": "Denver Nuggets",
      "away": "Sacramento Kings",
      "home_logo": "data/logos/e3639bc90146d1fc.png",
@@ -3622,9 +3473,9 @@
       },
       {
        "label": "Spread",
-       "pick": "Denver Nuggets",
-       "prob": 0.5008269108701646,
-       "detail": "Denver Nuggets -13.5 · 50%",
+       "pick": "Sacramento Kings",
+       "prob": 0.5119948070589532,
+       "detail": "Sacramento Kings +14.5 · 51%",
        "strong": false
       },
       {
@@ -3639,314 +3490,6 @@
        "pick": "-",
        "prob": null,
        "detail": "Total 231.6",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Tennessee Volunteers",
-     "away": "NC State Wolfpack",
-     "home_logo": "data/logos/e5a026524ff030b6.png",
-     "away_logo": "data/logos/c6d889603fe3d692.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAA",
-     "league_label": "Todas las ligas",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Tennessee Volunteers",
-       "prob": 0.9438971546307917,
-       "detail": "Local 94% · Visitante 6%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Tennessee Volunteers",
-       "prob": 0.5005297658775973,
-       "detail": "Tennessee Volunteers -17.9 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5342389670530742,
-       "detail": "Línea 147.5 · OVER 53% / UNDER 47%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 150.9",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "California Golden Bears",
-     "away": "Vanderbilt Commodores",
-     "home_logo": "data/logos/bdd9b2ea60702914.png",
-     "away_logo": "data/logos/ad8a3974442bb05c.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAA",
-     "league_label": "Todas las ligas",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Vanderbilt Commodores",
-       "prob": 0.8072154176128429,
-       "detail": "Local 19% · Visitante 81%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Vanderbilt Commodores",
-       "prob": 0.5001101807199271,
-       "detail": "Vanderbilt Commodores -15.4 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5036788071387379,
-       "detail": "Línea 151.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 151.9",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Cantu",
-     "away": "Varese",
-     "home_logo": "data/logos/ec9e4661a007c7b2.png",
-     "away_logo": "data/logos/8cca3e746f5b851b.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ITA",
-     "league_label": "Todas las ligas",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Varese",
-       "prob": 0.6510225070210847,
-       "detail": "Local 35% · Visitante 65%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Cantu",
-       "prob": 0.5,
-       "detail": "Cantu +12 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 169.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 169.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Pallacanestro Reggiana",
-     "away": "Maxima Roma",
-     "home_logo": "data/logos/05d6e43560d89308.png",
-     "away_logo": "https://media.api-sports.io/basketball/teams/7904.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ITA",
-     "league_label": "Todas las ligas",
-     "context": "Sin histórico de liga · probabilidad base",
-     "extra": "Sin histórico de liga · probabilidad base",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Pallacanestro Reggiana",
-       "prob": 0.6062963362447668,
-       "detail": "Local 61% · Visitante 39%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Maxima Roma",
-       "prob": 0.5010261853358494,
-       "detail": "Maxima Roma +4.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 85.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 85.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Olimpia Milano",
-     "away": "Basket Scafati 1969",
-     "home_logo": "data/logos/96bc244e1edda8bf.png",
-     "away_logo": "data/logos/bfc88c8ca5edc9f5.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ITA",
-     "league_label": "Todas las ligas",
-     "context": "Sin histórico de liga · probabilidad base",
-     "extra": "Sin histórico de liga · probabilidad base",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Olimpia Milano",
-       "prob": 0.6062963362447668,
-       "detail": "Local 61% · Visitante 39%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Olimpia Milano",
-       "prob": 0.5,
-       "detail": "Olimpia Milano -35.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 178.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 178.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "BC Roma SPQR",
-     "away": "Aquila Basket Trento",
-     "home_logo": "https://media.api-sports.io/basketball/teams/7903.png",
-     "away_logo": "data/logos/aa4b5f2ad623f115.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ITA",
-     "league_label": "Todas las ligas",
-     "context": "Sin histórico de liga · probabilidad base",
-     "extra": "Sin histórico de liga · probabilidad base",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "BC Roma SPQR",
-       "prob": 0.6062963362447668,
-       "detail": "Local 61% · Visitante 39%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "BC Roma SPQR",
-       "prob": 0.5,
-       "detail": "BC Roma SPQR -31.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 207.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 207.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "APU Udine",
-     "away": "Trieste 2004",
-     "home_logo": "data/logos/47b297b47926b365.png",
-     "away_logo": "data/logos/365f4ac9e5d4e47c.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ITA",
-     "league_label": "Todas las ligas",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Trieste 2004",
-       "prob": 0.5118756127441741,
-       "detail": "Local 49% · Visitante 51%",
-       "strong": false
-      },
-      {
-       "label": "Spread",
-       "pick": "APU Udine",
-       "prob": 0.5,
-       "detail": "APU Udine +20.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 173.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 173.5",
        "strong": false
       }
      ],
@@ -3974,9 +3517,9 @@
       },
       {
        "label": "Spread",
-       "pick": "Wonju DB",
-       "prob": 0.5,
-       "detail": "Wonju DB -6.5 · 50%",
+       "pick": "Mobis Phoebus",
+       "prob": 0.5010261853358494,
+       "detail": "Mobis Phoebus +4.5 · 50%",
        "strong": false
       },
       {
@@ -4018,9 +3561,9 @@
       },
       {
        "label": "Spread",
-       "pick": "Jiangsu Dragons",
-       "prob": 0.5,
-       "detail": "Jiangsu Dragons -7.5 · 50%",
+       "pick": "Ningbo Rockets",
+       "prob": 0.5010261853358494,
+       "detail": "Ningbo Rockets +4.5 · 50%",
        "strong": false
       },
       {
@@ -4062,9 +3605,9 @@
       },
       {
        "label": "Spread",
-       "pick": "Liaoning",
-       "prob": 0.5,
-       "detail": "Liaoning -5.5 · 50%",
+       "pick": "Guangdong",
+       "prob": 0.5010261853358494,
+       "detail": "Guangdong +4.5 · 50%",
        "strong": false
       },
       {
@@ -4106,9 +3649,9 @@
       },
       {
        "label": "Spread",
-       "pick": "Shandong",
-       "prob": 0.5,
-       "detail": "Shandong -3.5 · 50%",
+       "pick": "Jilin",
+       "prob": 0.5010261853358494,
+       "detail": "Jilin +4.5 · 50%",
        "strong": false
       },
       {
@@ -4150,9 +3693,9 @@
       },
       {
        "label": "Spread",
-       "pick": "Zhejiang Guangsha",
-       "prob": 0.5,
-       "detail": "Zhejiang Guangsha -10.5 · 50%",
+       "pick": "Nanjing Tongxi",
+       "prob": 0.5010261853358494,
+       "detail": "Nanjing Tongxi +4.5 · 50%",
        "strong": false
       },
       {
@@ -4194,9 +3737,9 @@
       },
       {
        "label": "Spread",
-       "pick": "Zalgiris Kaunas",
-       "prob": 0.5,
-       "detail": "Zalgiris Kaunas -11.5 · 50%",
+       "pick": "Rytas",
+       "prob": 0.5010261853358494,
+       "detail": "Rytas +4.5 · 50%",
        "strong": false
       },
       {
@@ -4238,9 +3781,9 @@
       },
       {
        "label": "Spread",
-       "pick": "Cedevita Olimpija",
-       "prob": 0.5,
-       "detail": "Cedevita Olimpija +5.5 · 50%",
+       "pick": "Crvena Zvezda Meridianbet",
+       "prob": 0.5010261853358494,
+       "detail": "Crvena Zvezda Meridianbet +4.5 · 50%",
        "strong": false
       },
       {
@@ -4282,9 +3825,9 @@
       },
       {
        "label": "Spread",
-       "pick": "Galil Elyon",
-       "prob": 0.5,
-       "detail": "Galil Elyon -2.5 · 50%",
+       "pick": "Hapoel HaEmek",
+       "prob": 0.5010261853358494,
+       "detail": "Hapoel HaEmek +4.5 · 50%",
        "strong": false
       },
       {
@@ -4326,9 +3869,9 @@
       },
       {
        "label": "Spread",
-       "pick": "Gargzdai",
-       "prob": 0.5,
-       "detail": "Gargzdai -2.5 · 50%",
+       "pick": "Nevezis",
+       "prob": 0.5010261853358494,
+       "detail": "Nevezis +4.5 · 50%",
        "strong": false
       },
       {
@@ -4370,9 +3913,9 @@
       },
       {
        "label": "Spread",
-       "pick": "Spartak Subotica",
-       "prob": 0.5,
-       "detail": "Spartak Subotica +7.5 · 50%",
+       "pick": "Dubai",
+       "prob": 0.5010261853358494,
+       "detail": "Dubai +4.5 · 50%",
        "strong": false
       },
       {
@@ -4482,11 +4025,11 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 107.7,
+   "elapsed_s": 72.5,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 13,
+   "picks_total_brutos": 9,
    "picks_policy": {
     "mercados_excluidos": [
      "Spread",
@@ -4496,13 +4039,10 @@
      "ABA": 0.75,
      "CHN": 0.65,
      "ISR": 0.75,
-     "ITA": 0.75,
-     "KOR": 0.65,
-     "NBA": 0.75,
-     "NCAA": 0.75
+     "KOR": 0.65
     },
-    "conservados": 7,
-    "descartados": 6
+    "conservados": 5,
+    "descartados": 4
    }
   },
   "esports": {
@@ -4510,8 +4050,8 @@
    "date": "2026-12-06",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 1,
-   "message": "1 partidos tier-1 Sin cuotas disponibles de las fuentes actuales; no se generaron picks.",
+   "n": 0,
+   "message": "Sin partidos tier-1 con cuotas para esa fecha. Prueba otro dia o revisa ESPORTS_TIER1_ESTRICTO.",
    "picks": [
     {
      "match": "9z Team vs EL LEGADO",
@@ -4562,42 +4102,12 @@
      "estado": "PENDIENTE"
     }
    ],
-   "predictions": [
-    {
-     "home": "YFP Gaming",
-     "away": "Shopify Rebellion Black",
-     "home_logo": "",
-     "away_logo": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "VAL",
-     "league_label": "Valorant",
-     "context": "Valorant VCT · Bo7",
-     "extra": "Elo 1593 vs 1579 · forma 88%/78%",
-     "markets": [
-      {
-       "label": "Ganador de serie",
-       "pick": "Shopify Rebellion Black",
-       "prob": 0.6576,
-       "detail": "Bo7 · Local 34% · Visitante 66% · Elo+ML+mercado",
-       "strong": true
-      },
-      {
-       "label": "Total de mapas",
-       "pick": "Menos de 4.5",
-       "prob": 0.5062,
-       "detail": "Over 49% · Under 51% · línea 4.5",
-       "strong": false
-      }
-     ],
-     "convergence": false,
-     "momentum_ok": false
-    }
-   ],
-   "elapsed_s": 7.0,
+   "predictions": [],
+   "elapsed_s": 0.0,
    "sport": "esports",
    "sport_name": "Esports",
    "all_leagues": true
   }
- }
+ },
+ "historico": true
 }
