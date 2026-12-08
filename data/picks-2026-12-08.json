@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T16:09:02",
- "sports_total": "26 partidos",
+ "generated_at": "2026-12-08T17:14:18",
+ "sports_total": "21 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -310,8 +310,8 @@
    "date": "2026-12-08",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 10,
-   "message": "10 partidos proyectados",
+   "n": 6,
+   "message": "6 partidos proyectados",
    "picks": [
     {
      "match": "Leonardo Storck Franca vs Pedro Boscardin Dias",
@@ -399,14 +399,15 @@
      "pick": "Nicolas Jarry -1.5",
      "prob": 0.8835999999999999,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": "EV +47.3% · momio 1.6667",
-     "edge": 0.31699999999999995,
-     "ev": 0.47269611999999994,
-     "odds": 1.6667,
-     "line": -1.5,
+     "units": null,
+     "note": null,
      "league_code": "CHALLENGER",
-     "league_label": "ATP Challenger Tour"
+     "league_label": "ATP Challenger Tour",
+     "odds": 1.625,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "John Sperle vs Petr Brunclik",
@@ -606,14 +607,15 @@
      "pick": "Noah Zamora -1.5",
      "prob": 0.8113,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": "EV +86.6% · momio 2.3",
-     "edge": 0.4427,
-     "ev": 0.8659899999999999,
-     "odds": 2.3,
-     "line": -1.5,
+     "units": null,
+     "note": null,
      "league_code": "CHALLENGER",
-     "league_label": "ATP Challenger Tour"
+     "league_label": "ATP Challenger Tour",
+     "odds": 2.3,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Gray Voelzke vs Nicolas Hollender",
@@ -762,59 +764,6 @@
    ],
    "predictions": [
     {
-     "home": "Lorenzo Claverie",
-     "away": "Nicolas Jarry",
-     "home_logo": "",
-     "away_logo": "",
-     "home_flag": "",
-     "away_flag": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "CHALLENGER",
-     "league_label": "ATP Challenger Tour",
-     "context": "La Paz challenger, Hard, BO3",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Ganador del partido",
-       "pick": "Nicolas Jarry",
-       "prob": 0.8372999999999999,
-       "detail": "Lorenzo Claverie 16% · Nicolas Jarry 84%",
-       "strong": true
-      },
-      {
-       "label": "Total Juegos O/U",
-       "pick": "UNDER",
-       "prob": 0.5659000000000001,
-       "detail": "UNDER 23.0 · 57% · Proyectado 21.9",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Juegos",
-       "pick": "Nicolas Jarry",
-       "prob": 0.5177,
-       "detail": "Nicolas Jarry -3.5 (mercado) · 52%",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Sets",
-       "pick": "Nicolas Jarry",
-       "prob": 0.8835999999999999,
-       "detail": "Hándicap Sets -1.5 · 12% · (+759)",
-       "strong": false
-      },
-      {
-       "label": "Juegos 1er Set O/U",
-       "pick": "OVER",
-       "prob": 0.5717,
-       "detail": "OVER 9.5 · 57% · Proyectado 9.6",
-       "strong": false
-      }
-     ],
-     "convergence": true,
-     "momentum_ok": false
-    },
-    {
      "home": "Lorenzo Gagliardo",
      "away": "Tomas Martinez",
      "home_logo": "",
@@ -838,8 +787,8 @@
       {
        "label": "Total Juegos O/U",
        "pick": "OVER",
-       "prob": 0.5455,
-       "detail": "OVER 19.5 · 55% · Proyectado 23.8",
+       "prob": 0.6154,
+       "detail": "OVER 18.5 · 62% · Proyectado 23.8",
        "strong": false
       },
       {
@@ -865,112 +814,6 @@
       }
      ],
      "convergence": true,
-     "momentum_ok": true
-    },
-    {
-     "home": "Dinko Dinev",
-     "away": "Noah Zamora",
-     "home_logo": "",
-     "away_logo": "",
-     "home_flag": "",
-     "away_flag": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "CHALLENGER",
-     "league_label": "ATP Challenger Tour",
-     "context": "La Paz challenger, Hard, BO3",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Ganador del partido",
-       "pick": "Noah Zamora",
-       "prob": 0.6582,
-       "detail": "Dinko Dinev 34% · Noah Zamora 66%",
-       "strong": true
-      },
-      {
-       "label": "Total Juegos O/U",
-       "pick": "UNDER",
-       "prob": 0.5657,
-       "detail": "UNDER 23.5 · 57% · Proyectado 22.6",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Juegos",
-       "pick": "Noah Zamora",
-       "prob": 0.5091,
-       "detail": "Noah Zamora -2.5 (mercado) · 51%",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Sets",
-       "pick": "Noah Zamora",
-       "prob": 0.8113,
-       "detail": "Hándicap Sets -1.5 · 19% · (+430)",
-       "strong": false
-      },
-      {
-       "label": "Juegos 1er Set O/U",
-       "pick": "UNDER",
-       "prob": 0.5028,
-       "detail": "UNDER 9.5 · 50% · Proyectado 9.6",
-       "strong": false
-      }
-     ],
-     "convergence": true,
-     "momentum_ok": true
-    },
-    {
-     "home": "Alejandro Hayen",
-     "away": "Vincent Marysko",
-     "home_logo": "",
-     "away_logo": "",
-     "home_flag": "",
-     "away_flag": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "CHALLENGER",
-     "league_label": "ATP Challenger Tour",
-     "context": "La Paz challenger, Hard, BO3",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Ganador del partido",
-       "pick": "Alejandro Hayen",
-       "prob": 0.5082,
-       "detail": "Alejandro Hayen 51% · Vincent Marysko 49%",
-       "strong": false
-      },
-      {
-       "label": "Total Juegos O/U",
-       "pick": "OVER",
-       "prob": 0.6326,
-       "detail": "OVER 17.5 · 63% · Proyectado 23.2",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Juegos",
-       "pick": "Alejandro Hayen",
-       "prob": 0.7303,
-       "detail": "Alejandro Hayen +5.5 (mercado) · 73%",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Sets",
-       "pick": "Vincent Marysko",
-       "prob": 0.6847,
-       "detail": "Hándicap Sets -1.5 · 32% · (+217)",
-       "strong": false
-      },
-      {
-       "label": "Juegos 1er Set O/U",
-       "pick": "OVER",
-       "prob": 0.5292,
-       "detail": "OVER 9.5 · 53% · Proyectado 9.8",
-       "strong": false
-      }
-     ],
-     "convergence": false,
      "momentum_ok": true
     },
     {
@@ -1202,59 +1045,13 @@
      ],
      "convergence": false,
      "momentum_ok": false
-    },
-    {
-     "home": "Dominique Rolland",
-     "away": "Elijah Strode",
-     "home_logo": "",
-     "away_logo": "",
-     "home_flag": "",
-     "away_flag": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "CHALLENGER",
-     "league_label": "ATP Challenger Tour",
-     "context": "La Paz challenger, Hard, BO3",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Ganador del partido",
-       "pick": "Dominique Rolland",
-       "prob": 0.6481,
-       "detail": "Dominique Rolland 65% · Elijah Strode 35%",
-       "strong": true
-      },
-      {
-       "label": "Total Juegos O/U",
-       "pick": "UNDER",
-       "prob": 0.5009,
-       "detail": "UNDER 22.5 · 50% · Proyectado 23.3",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Sets",
-       "pick": "Elijah Strode",
-       "prob": 0.6205,
-       "detail": "Hándicap Sets -1.5 · 38% · (+164)",
-       "strong": false
-      },
-      {
-       "label": "Juegos 1er Set O/U",
-       "pick": "OVER",
-       "prob": 0.5354,
-       "detail": "OVER 9.5 · 54% · Proyectado 9.7",
-       "strong": false
-      }
-     ],
-     "convergence": true,
-     "momentum_ok": true
     }
    ],
-   "elapsed_s": 18.0,
+   "elapsed_s": 22.4,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true,
-   "picks_total_brutos": 9,
+   "picks_total_brutos": 3,
    "picks_policy": {
     "mercados_excluidos": [
      "HANDICAP JUEGOS",
@@ -1263,8 +1060,8 @@
     "min_prob": {
      "CHALLENGER": 0.7
     },
-    "conservados": 2,
-    "descartados": 7
+    "conservados": 0,
+    "descartados": 3
    }
   },
   "futbol": {
@@ -1525,8 +1322,8 @@
    "date": "2026-12-08",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 16,
-   "message": "16 partidos proyectados",
+   "n": 15,
+   "message": "15 partidos proyectados",
    "picks": [
     {
      "match": "Real Madrid @ CB Coruna",
@@ -1725,8 +1522,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5512375844912983,
-       "detail": "Línea 216.5 · OVER 55% / UNDER 45%",
+       "prob": 0.5430137225746466,
+       "detail": "Línea 217.5 · OVER 54% / UNDER 46%",
        "strong": false
       },
       {
@@ -1813,8 +1610,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5008752876794331,
-       "detail": "Línea 157.5 · OVER 50% / UNDER 50%",
+       "prob": 0.5108283462057688,
+       "detail": "Línea 156.5 · OVER 51% / UNDER 49%",
        "strong": false
       },
       {
@@ -1850,15 +1647,15 @@
       {
        "label": "Spread",
        "pick": "Wagner Seahawks",
-       "prob": 0.5820696008810108,
-       "detail": "Wagner Seahawks +28.5 · 58%",
+       "prob": 0.5716778203429533,
+       "detail": "Wagner Seahawks +27.5 · 57%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.674363183570863,
-       "detail": "Línea 132.5 · OVER 67% / UNDER 33%",
+       "prob": 0.9877289179599059,
+       "detail": "Línea 60.5 · OVER 99% / UNDER 1%",
        "strong": false
       },
       {
@@ -2033,8 +1830,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5566745326397189,
-       "detail": "Línea 142.5 · OVER 56% / UNDER 44%",
+       "prob": 0.5369049518613418,
+       "detail": "Línea 144.5 · OVER 54% / UNDER 46%",
        "strong": false
       },
       {
@@ -2077,8 +1874,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.6037859332966282,
-       "detail": "Línea 155.5 · OVER 60% / UNDER 40%",
+       "prob": 0.5941396936406318,
+       "detail": "Línea 156.5 · OVER 59% / UNDER 41%",
        "strong": false
       },
       {
@@ -2225,50 +2022,6 @@
      "momentum_ok": false
     },
     {
-     "home": "Leyma Coruna",
-     "away": "Real Madrid",
-     "home_logo": "data/logos/1e16474e5a86d244.png",
-     "away_logo": "data/logos/15764bcadfd6d42c.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ESP",
-     "league_label": "Liga ACB",
-     "context": "Sin histórico de liga · probabilidad base",
-     "extra": "Sin histórico de liga · probabilidad base",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Leyma Coruna",
-       "prob": 0.6282629265200232,
-       "detail": "Local 63% · Visitante 37%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Leyma Coruna",
-       "prob": 0.5003174020265427,
-       "detail": "Leyma Coruna -5.8 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5000474207472837,
-       "detail": "Línea 197.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 197.5",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
      "home": "Anyang JungKwanJang",
      "away": "Mobis Phoebus",
      "home_logo": "data/logos/0282cbb99afcd896.png",
@@ -2401,11 +2154,11 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 78.8,
+   "elapsed_s": 79.4,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 9,
+   "picks_total_brutos": 7,
    "picks_policy": {
     "mercados_excluidos": [
      "Spread",
@@ -2414,12 +2167,11 @@
     "min_prob": {
      "ABA": 0.75,
      "CHN": 0.65,
-     "ESP": 0.75,
      "KOR": 0.65,
      "NCAA": 0.75
     },
     "conservados": 1,
-    "descartados": 8
+    "descartados": 6
    }
   },
   "esports": {
