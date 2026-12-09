@@ -516,8 +516,13 @@
     if (!d) return;
     const tbody = $("registroRows");
     const empty = $("registroEmpty");
-    const rows = _picksPorDeporte(d).filter(
+    const todas = _picksPorDeporte(d).filter(
       (p) => registroState.estado === "ALL" || p.estado === registroState.estado);
+    // Sin tope diario el registro puede traer miles de filas: se muestran las
+    // más recientes y el resto queda a un filtro de fecha/deporte.
+    const REGISTRO_MAX_ROWS = 150;
+    const rows = todas.slice(0, REGISTRO_MAX_ROWS);
+    const extra = todas.length - rows.length;
     tbody.innerHTML = rows.map((p) => `
       <tr class="hover:bg-surface-bright transition-colors">
         <td class="py-3 px-4 font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">${esc(p.fecha)}</td>
@@ -528,7 +533,10 @@
         <td class="py-3 px-4 font-label-md text-label-md text-right text-primary">${fmtOdds(p.cuota)}</td>
         <td class="py-3 px-4 font-label-md text-label-md text-right text-primary font-medium">${fmtProb(p.prob)}</td>
         <td class="py-3 px-4 text-center whitespace-nowrap">${estadoBadge(p.estado)}</td>
-      </tr>`).join("");
+      </tr>`).join("") + (extra > 0 ? `
+      <tr><td colspan="8" class="py-3 px-4 text-center font-label-sm text-label-sm text-on-surface-variant">
+        … ${extra} picks más con estos filtros · afina por fecha, deporte o estado
+      </td></tr>` : "");
     empty.classList.toggle("hidden", rows.length > 0);
     const msg = empty.querySelector("p");
     if (msg) msg.textContent = "No hay picks con ese filtro en el período.";
