@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T21:47:52",
+ "generated_at": "2026-12-08T22:10:34",
  "sports_total": "43 partidos",
  "sports": [
   {
@@ -640,10 +640,10 @@
      "prob": 0.7952,
      "tier": "TOP PICK",
      "units": "2.0",
-     "note": "EV +146.5% · momio 3.1",
-     "edge": 0.5548000000000001,
-     "ev": 1.4651,
-     "odds": 3.1,
+     "note": "EV +202.2% · momio 3.8",
+     "edge": 0.6186,
+     "ev": 2.0218,
+     "odds": 3.8,
      "line": 1.5,
      "league_code": "CHA",
      "league_label": "ATP Challenger Tour",
@@ -767,15 +767,15 @@
      "pick": "Yasutaka Uchiyama +1.5",
      "prob": 0.7047,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": "EV +8.6% · momio 1.5405",
-     "edge": 0.09730000000000005,
-     "ev": 0.0856,
-     "odds": 1.5405,
-     "line": 1.5,
+     "units": null,
+     "note": null,
      "league_code": "CHA",
      "league_label": "ATP Challenger Tour",
-     "ev_alto": true
+     "odds": 1.5,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Franco Ribero vs Vladyslav Orlov",
@@ -800,11 +800,27 @@
      "prob": 0.6347,
      "tier": "BUENO",
      "units": "1.0",
-     "note": "EV +597.5% · momio 10.99",
+     "note": "EV +1049.4% · momio 18.11",
      "edge": null,
-     "ev": 5.9754,
-     "odds": 10.99,
+     "ev": 10.4944,
+     "odds": 18.11,
      "line": null,
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "ev_alto": true
+    },
+    {
+     "match": "Matthew Dellavedova vs Pierre Delage",
+     "market": "TOTAL JUEGOS",
+     "pick": "OVER 17.5",
+     "prob": 0.6311,
+     "tier": "BUENO",
+     "units": "1.0",
+     "note": "EV +5.2% · momio 1.6667",
+     "edge": 0.0645,
+     "ev": 0.0519,
+     "odds": 1.6667,
+     "line": 17.5,
      "league_code": "CHA",
      "league_label": "ATP Challenger Tour",
      "ev_alto": true
@@ -1065,15 +1081,15 @@
       {
        "label": "Total Juegos O/U",
        "pick": "OVER",
-       "prob": 0.5027,
-       "detail": "OVER 20.5 · 50% · Proyectado 23.0",
+       "prob": 0.6311,
+       "detail": "OVER 17.5 · 63% · Proyectado 23.0",
        "strong": false
       },
       {
        "label": "Hándicap Juegos",
        "pick": "Pierre Delage",
-       "prob": 0.7091,
-       "detail": "Pierre Delage +4.5 (mercado) · 71%",
+       "prob": 0.7886,
+       "detail": "Pierre Delage +6.5 (mercado) · 79%",
        "strong": false
       },
       {
@@ -1126,7 +1142,7 @@
        "label": "Hándicap Juegos",
        "pick": "Yasutaka Uchiyama",
        "prob": 0.6266,
-       "detail": "Yasutaka Uchiyama +2.0 (mercado) · 63%",
+       "detail": "Yasutaka Uchiyama +2.5 (mercado) · 63%",
        "strong": false
       },
       {
@@ -1179,7 +1195,7 @@
        "label": "Hándicap Juegos",
        "pick": "Moerani Bouzige",
        "prob": 0.5779,
-       "detail": "Moerani Bouzige +3.5 (mercado) · 58%",
+       "detail": "Moerani Bouzige +4.0 (mercado) · 58%",
        "strong": false
       },
       {
@@ -2535,7 +2551,7 @@
      "momentum_ok": true
     }
    ],
-   "elapsed_s": 19.5,
+   "elapsed_s": 19.6,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true,
@@ -3415,7 +3431,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 75.7,
+   "elapsed_s": 83.3,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
@@ -3448,5 +3464,6 @@
    "sport_name": "Esports",
    "all_leagues": true
   }
- }
+ },
+ "historico": true
 }

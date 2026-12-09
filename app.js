@@ -243,6 +243,7 @@
         <div class="text-right">
           <span class="block font-label-sm text-[11px] text-on-surface-variant">Unidades: <strong class="font-semibold text-primary">${fmtUnits(p.units)}</strong></span>
           ${p.odds != null ? `<span class="block font-label-sm text-[11px] text-on-surface-variant mt-1">Cuota: <strong class="font-semibold text-primary">${fmtOdds(p.odds)}</strong></span>` : ""}
+          ${p.kelly_pct != null ? `<span class="block font-label-sm text-[11px] text-on-surface-variant mt-1">Kelly: <strong class="font-semibold text-primary">${p.kelly_pct}%</strong></span>` : ""}
         </div>
       </div>
       ${p.note ? `<p class="font-label-sm text-[10px] text-on-surface-variant mt-3">${esc(p.note)}</p>` : ""}`;
