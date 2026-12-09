@@ -234,6 +234,15 @@
 .market-row .m-detail { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: #6B7280; }
 .market-row.strong .m-pick { color: #047857; }
 
+/* Distintivo de pick con EV alto: tier menor pero valor medido. */
+.ev-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; color: #92400e;
+  background: #fef3c7; border: 1px solid #fcd34d;
+  border-radius: 9999px; padding: 0.1rem 0.45rem;
+}
+
 /* Marcador exacto: sub-bloque dentro del desplegable del partido. */
 .scoreboard-block {
   margin: 0.35rem 1rem 0.6rem;

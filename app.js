@@ -209,14 +209,21 @@
     return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded border font-label-sm text-[10px] font-semibold uppercase tracking-wider ${cls}"><span class="w-1.5 h-1.5 rounded-full" style="background:${dot}"></span>${esc(tier)}</span>`;
   }
   function pickCardHTML(p, estado) {
-    let equipo = teamFromPick(p.pick);
-    const partes = String(p.match || "").split(/\s+@\s+|\s+vs\s+/).map((x) => x.trim()).filter(Boolean);
-    if (!LOGO_MAP[equipo] && !FLAG_MAP[equipo]) {
-      const mencion = partes.find((n) => p.pick && p.pick.toLowerCase().includes(n.toLowerCase()));
-      equipo = mencion || partes[partes.length - 1] || partes[0] || equipo;
+    let equipo, logo, bandera;
+    if (p.crest_team) {
+      equipo = p.crest_team;
+      logo = p.crest_logo || (equipo === p.home_team ? (p.home_logo || "") : (p.away_logo || "")) || LOGO_MAP[equipo] || "";
+      bandera = FLAG_MAP[equipo] || flagFor(p.league_code) || "";
+    } else {
+      equipo = teamFromPick(p.pick);
+      const partes = String(p.match || "").split(/\s+@\s+|\s+vs\s+/).map((x) => x.trim()).filter(Boolean);
+      if (!LOGO_MAP[equipo] && !FLAG_MAP[equipo]) {
+        const mencion = partes.find((n) => p.pick && p.pick.toLowerCase().includes(n.toLowerCase()));
+        equipo = mencion || partes[partes.length - 1] || partes[0] || equipo;
+      }
+      logo = LOGO_MAP[equipo] || "";
+      bandera = FLAG_MAP[equipo] || flagFor(p.league_code) || "";
     }
-    const logo = LOGO_MAP[equipo] || "";
-    const bandera = FLAG_MAP[equipo] || flagFor(p.league_code) || "";
     return `
       <div class="pick-crest">
         ${crestHTML(equipo, logo, "lg", bandera)}
@@ -224,7 +231,7 @@
       </div>
       <div class="flex items-center justify-between gap-2 mb-4">
         <span class="font-label-sm text-[11px] text-on-surface-variant tracking-wider uppercase">${esc(p.market)}${p.league_label ? ` · ${esc(p.league_label)}` : ""}</span>
-        <span class="flex items-center gap-1.5">${tierBadge(p.tier)}${estado ? estadoBadge(estado) : ""}</span>
+        <span class="flex items-center gap-1.5">${tierBadge(p.tier)}${p.ev_alto ? '<span class="ev-badge" title="EV positivo medido contra el momio">EV ALTO</span>' : ""}${estado ? estadoBadge(estado) : ""}</span>
       </div>
       <h3 class="font-headline-md text-[17px] leading-snug font-bold text-primary mb-2">${esc(p.match)}</h3>
       <p class="font-body-md text-[14px] text-on-surface-variant font-medium mb-5">Pick: <span class="text-primary font-semibold">${esc(p.pick)}</span></p>
