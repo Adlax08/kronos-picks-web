@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T16:12:31",
- "sports_total": "40 partidos",
+ "generated_at": "2026-12-10T17:19:46",
+ "sports_total": "38 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -507,7 +507,7 @@
     }
    ],
    "predictions": [],
-   "elapsed_s": 10.0,
+   "elapsed_s": 9.9,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true
@@ -517,8 +517,8 @@
    "date": "2026-12-10",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 2,
-   "message": "2 partidos proyectados",
+   "n": 1,
+   "message": "1 partidos proyectados",
    "picks": [
     {
      "match": "Benfica vs OFI Crete",
@@ -886,25 +886,15 @@
      "pick": "1X2: HOME (1)",
      "prob": 0.7353141696993618,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": "EV +3.1% · >=70%",
-     "odds": 1.402,
-     "line": null,
-     "edge": null,
-     "ev": 0.0309,
-     "convergence": true,
-     "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-10T22:07:50.892270+00:00",
+     "units": null,
+     "note": null,
      "league_code": "UEL",
      "league_label": "Europa League",
-     "home_team": "Bayer Leverkusen",
-     "away_team": "Besiktas",
-     "home_logo": "data/logos/fa6ee60e22d25424.png",
-     "away_logo": "data/logos/9d5828624d006a80.png",
-     "crest_team": "Bayer Leverkusen",
-     "crest_logo": "data/logos/fa6ee60e22d25424.png",
-     "ev_alto": false,
-     "kelly_pct": 1.92
+     "odds": 1.465,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "estado": "GANADO"
     },
     {
      "match": "Stade Rennais vs Dinamo Zagreb",
@@ -1101,85 +1091,6 @@
    ],
    "predictions": [
     {
-     "home": "Bayer Leverkusen",
-     "away": "Besiktas",
-     "home_logo": "data/logos/fa6ee60e22d25424.png",
-     "away_logo": "data/logos/9d5828624d006a80.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "UEL",
-     "league_label": "Europa League",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "Bayer Leverkusen",
-       "prob": 0.7353141696993618,
-       "detail": "Local 74% · Empate 15% · Visitante 11%",
-       "strong": true
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "1X",
-       "prob": 0.8902881989381917,
-       "detail": "1X 89% · X2 26% · 12 85%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "OVER",
-       "prob": 0.7583824713053324,
-       "detail": "OVER 2.5 goles · 76%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.9118771138950161,
-       "detail": "OVER 1.5 goles · 91%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under casa",
-       "pick": "-",
-       "prob": null,
-       "detail": "Línea 4.5 · OVER 22.00 · UNDER 1.09",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "SÍ",
-       "prob": 0.5967004749184257,
-       "detail": "BTTS Sí 60%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 4.36",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "HOME -0.5",
-       "prob": 0.8801590149730688,
-       "detail": "Línea -0.5 · HOME 88%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "LOCAL OVER",
-       "prob": 0.9454949085565931,
-       "detail": "LOCAL OVER 1.5 goles 95%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
      "home": "Cruz Azul",
      "away": "Guadalajara",
      "home_logo": "data/logos/b648007d00ae6d75.png",
@@ -1285,15 +1196,14 @@
    "sport": "futbol",
    "sport_name": "Fútbol",
    "all_leagues": true,
-   "picks_total_brutos": 6,
+   "picks_total_brutos": 3,
    "picks_policy": {
     "mercados_excluidos": [],
     "min_prob": {
-     "MEX": 0.7,
-     "UEL": 0.6
+     "MEX": 0.7
     },
-    "conservados": 2,
-    "descartados": 4,
+    "conservados": 1,
+    "descartados": 2,
     "descartados_ev_extremo": 0
    }
   },
@@ -1351,7 +1261,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 17.4,
+   "elapsed_s": 22.0,
    "sport": "amfut",
    "sport_name": "NFL/NCAAF",
    "all_leagues": true
@@ -1361,8 +1271,8 @@
    "date": "2026-12-10",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 37,
-   "message": "37 partidos proyectados",
+   "n": 36,
+   "message": "36 partidos proyectados",
    "picks": [
     {
      "match": "Minnesota Timberwolves @ Sacramento Kings",
@@ -1406,19 +1316,15 @@
      "pick": "ML: HOME (UCAM Murcia)",
      "prob": 0.8213,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": ">=82% · momio 1.7407 · EV +43.0%",
+     "units": null,
+     "note": null,
      "league_code": "ESP",
      "league_label": "Liga ACB",
      "odds": 1.741,
      "line": null,
      "edge": null,
-     "ev": 0.4299,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "ev_alto": true,
-     "kelly_pct": 5.0
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Houston Rockets @ LA Clippers",
@@ -1463,13 +1369,13 @@
      "prob": 0.7726,
      "tier": "TOP PICK",
      "units": "2.0",
-     "note": ">=77% · momio 1.83333 · EV +41.6%",
+     "note": ">=77% · momio 1.80645 · EV +39.6%",
      "league_code": "NBA",
      "league_label": "NBA",
-     "odds": 1.833,
+     "odds": 1.806,
      "line": null,
      "edge": null,
-     "ev": 0.4162,
+     "ev": 0.3953,
      "convergence": false,
      "odds_provider": "",
      "odds_checked_at": "",
@@ -1538,15 +1444,19 @@
      "pick": "ML: AWAY (New York Knicks)",
      "prob": 0.6949,
      "tier": "MUY BUENO",
-     "units": null,
-     "note": null,
+     "units": "1.5",
+     "note": ">=69% · momio 1.55556 · EV +8.1%",
      "league_code": "NBA",
      "league_label": "NBA",
-     "odds": 1.543,
+     "odds": 1.556,
      "line": null,
      "edge": null,
-     "ev": null,
-     "estado": "PENDIENTE"
+     "ev": 0.0813,
+     "convergence": false,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "ev_alto": true,
+     "kelly_pct": 3.65
     }
    ],
    "predictions": [
@@ -1658,15 +1568,15 @@
       {
        "label": "Spread",
        "pick": "Chicago Bulls",
-       "prob": 0.5597293255072865,
-       "detail": "Chicago Bulls +8.5 · 56%",
+       "prob": 0.5719905395192972,
+       "detail": "Chicago Bulls +9.5 · 57%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5383434151740927,
-       "detail": "Línea 222.5 · OVER 54% / UNDER 46%",
+       "prob": 0.5465845354843674,
+       "detail": "Línea 221.5 · OVER 55% / UNDER 45%",
        "strong": false
       },
       {
@@ -1677,45 +1587,45 @@
        "strong": false
       },
       {
-       "label": "Total 214.5",
+       "label": "Total 213.5",
        "pick": "OVER",
-       "prob": 0.7002,
-       "detail": "OVER 70% · UNDER 30%",
+       "prob": 0.7145,
+       "detail": "OVER 71% · UNDER 29%",
        "strong": true
       },
       {
-       "label": "Total 216.5",
+       "label": "Total 215.5",
        "pick": "OVER",
-       "prob": 0.6707,
-       "detail": "OVER 67% · UNDER 33%",
+       "prob": 0.6856,
+       "detail": "OVER 69% · UNDER 31%",
        "strong": true
       },
       {
-       "label": "Total 218.5",
+       "label": "Total 217.5",
        "pick": "OVER",
-       "prob": 0.6401,
-       "detail": "OVER 64% · UNDER 36%",
-       "strong": false
-      },
-      {
-       "label": "Spread +16.5",
-       "pick": "VISITANTE",
-       "prob": 0.7879,
-       "detail": "Local 21% · Visitante 79%",
+       "prob": 0.6555,
+       "detail": "OVER 66% · UNDER 34%",
        "strong": true
       },
       {
-       "label": "Spread +14.5",
+       "label": "Spread +17.5",
        "pick": "VISITANTE",
-       "prob": 0.75,
-       "detail": "Local 25% · Visitante 75%",
+       "prob": 0.8055,
+       "detail": "Local 19% · Visitante 81%",
        "strong": true
       },
       {
-       "label": "Spread +12.5",
+       "label": "Spread +15.5",
        "pick": "VISITANTE",
-       "prob": 0.7088,
-       "detail": "Local 29% · Visitante 71%",
+       "prob": 0.7694,
+       "detail": "Local 23% · Visitante 77%",
+       "strong": true
+      },
+      {
+       "label": "Spread +13.5",
+       "pick": "VISITANTE",
+       "prob": 0.7298,
+       "detail": "Local 27% · Visitante 73%",
        "strong": true
       }
      ],
@@ -2095,8 +2005,8 @@
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5066839763512296,
-       "detail": "Línea 227.5 · OVER 49% / UNDER 51%",
+       "prob": 0.5149690433354317,
+       "detail": "Línea 228.5 · OVER 49% / UNDER 51%",
        "strong": false
       },
       {
@@ -2107,24 +2017,24 @@
        "strong": false
       },
       {
-       "label": "Total 235.5",
+       "label": "Total 236.5",
        "pick": "UNDER",
-       "prob": 0.6428,
-       "detail": "OVER 36% · UNDER 64%",
+       "prob": 0.6582,
+       "detail": "OVER 34% · UNDER 66%",
+       "strong": true
+      },
+      {
+       "label": "Total 234.5",
+       "pick": "UNDER",
+       "prob": 0.6272,
+       "detail": "OVER 37% · UNDER 63%",
        "strong": false
       },
       {
-       "label": "Total 219.5",
+       "label": "Total 220.5",
        "pick": "OVER",
-       "prob": 0.6175,
-       "detail": "OVER 62% · UNDER 38%",
-       "strong": false
-      },
-      {
-       "label": "Total 233.5",
-       "pick": "UNDER",
-       "prob": 0.6113,
-       "detail": "OVER 39% · UNDER 61%",
+       "prob": 0.6015,
+       "detail": "OVER 60% · UNDER 40%",
        "strong": false
       },
       {
@@ -2267,8 +2177,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5588312920960582,
-       "detail": "Línea 222.5 · OVER 56% / UNDER 44%",
+       "prob": 0.5506212837643656,
+       "detail": "Línea 223.5 · OVER 55% / UNDER 45%",
        "strong": false
       },
       {
@@ -2279,24 +2189,24 @@
        "strong": false
       },
       {
-       "label": "Total 214.5",
+       "label": "Total 215.5",
        "pick": "OVER",
-       "prob": 0.7351,
-       "detail": "OVER 74% · UNDER 26%",
+       "prob": 0.7214,
+       "detail": "OVER 72% · UNDER 28%",
        "strong": true
       },
       {
-       "label": "Total 216.5",
+       "label": "Total 217.5",
        "pick": "OVER",
-       "prob": 0.7072,
-       "detail": "OVER 71% · UNDER 29%",
+       "prob": 0.6928,
+       "detail": "OVER 69% · UNDER 31%",
        "strong": true
       },
       {
-       "label": "Total 218.5",
+       "label": "Total 219.5",
        "pick": "OVER",
-       "prob": 0.678,
-       "detail": "OVER 68% · UNDER 32%",
+       "prob": 0.663,
+       "detail": "OVER 66% · UNDER 34%",
        "strong": true
       },
       {
@@ -2611,8 +2521,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5804846972275879,
-       "detail": "Línea 219.5 · OVER 58% / UNDER 42%",
+       "prob": 0.5723491070555345,
+       "detail": "Línea 220.5 · OVER 57% / UNDER 43%",
        "strong": false
       },
       {
@@ -2623,24 +2533,24 @@
        "strong": false
       },
       {
-       "label": "Total 211.5",
+       "label": "Total 212.5",
        "pick": "OVER",
-       "prob": 0.7699,
-       "detail": "OVER 77% · UNDER 23%",
+       "prob": 0.7571,
+       "detail": "OVER 76% · UNDER 24%",
        "strong": true
       },
       {
-       "label": "Total 213.5",
+       "label": "Total 214.5",
        "pick": "OVER",
-       "prob": 0.744,
-       "detail": "OVER 74% · UNDER 26%",
+       "prob": 0.7304,
+       "detail": "OVER 73% · UNDER 27%",
        "strong": true
       },
       {
-       "label": "Total 215.5",
+       "label": "Total 216.5",
        "pick": "OVER",
-       "prob": 0.7165,
-       "detail": "OVER 72% · UNDER 28%",
+       "prob": 0.7023,
+       "detail": "OVER 70% · UNDER 30%",
        "strong": true
       },
       {
@@ -2869,8 +2779,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5534271283903259,
-       "detail": "Línea 139.5 · OVER 55% / UNDER 45%",
+       "prob": 0.5731245579748802,
+       "detail": "Línea 137.5 · OVER 57% / UNDER 43%",
        "strong": false
       },
       {
@@ -2879,6 +2789,13 @@
        "prob": null,
        "detail": "Total 144.9",
        "strong": false
+      },
+      {
+       "label": "Total 129.5",
+       "pick": "OVER",
+       "prob": 0.779,
+       "detail": "OVER 78% · UNDER 22%",
+       "strong": true
       },
       {
        "label": "Total 131.5",
@@ -2892,13 +2809,6 @@
        "pick": "OVER",
        "prob": 0.7152,
        "detail": "OVER 72% · UNDER 28%",
-       "strong": true
-      },
-      {
-       "label": "Total 135.5",
-       "pick": "OVER",
-       "prob": 0.6804,
-       "detail": "OVER 68% · UNDER 32%",
        "strong": true
       },
       {
@@ -3808,8 +3718,8 @@
       {
        "label": "Spread",
        "pick": "Nicholls Colonels",
-       "prob": 0.5116533271020043,
-       "detail": "Nicholls Colonels +11.5 · 51%",
+       "prob": 0.5222362537235958,
+       "detail": "Nicholls Colonels +12.5 · 52%",
        "strong": false
       },
       {
@@ -3848,24 +3758,24 @@
        "strong": true
       },
       {
-       "label": "Spread +19.5",
+       "label": "Spread +20.5",
        "pick": "VISITANTE",
-       "prob": 0.6855,
-       "detail": "Local 31% · Visitante 69%",
+       "prob": 0.7041,
+       "detail": "Local 30% · Visitante 70%",
        "strong": true
       },
       {
-       "label": "Spread +17.5",
+       "label": "Spread +18.5",
        "pick": "VISITANTE",
-       "prob": 0.6469,
-       "detail": "Local 35% · Visitante 65%",
-       "strong": false
+       "prob": 0.6665,
+       "detail": "Local 33% · Visitante 67%",
+       "strong": true
       },
       {
-       "label": "Spread -3.5",
-       "pick": "LOCAL",
-       "prob": 0.643,
-       "detail": "Local 64% · Visitante 36%",
+       "label": "Spread +16.5",
+       "pick": "VISITANTE",
+       "prob": 0.627,
+       "detail": "Local 37% · Visitante 63%",
        "strong": false
       }
      ],
@@ -4238,8 +4148,8 @@
       {
        "label": "Spread",
        "pick": "SE Louisiana Lions",
-       "prob": 0.7254932578058603,
-       "detail": "SE Louisiana Lions +19.5 · 73%",
+       "prob": 0.716571629428738,
+       "detail": "SE Louisiana Lions +18.5 · 72%",
        "strong": false
       },
       {
@@ -4278,110 +4188,24 @@
        "strong": false
       },
       {
-       "label": "Spread +27.5",
+       "label": "Spread +26.5",
        "pick": "VISITANTE",
-       "prob": 0.9477,
-       "detail": "Local 5% · Visitante 95%",
-       "strong": true
-      },
-      {
-       "label": "Spread +25.5",
-       "pick": "VISITANTE",
-       "prob": 0.9354,
+       "prob": 0.9418,
        "detail": "Local 6% · Visitante 94%",
        "strong": true
       },
       {
-       "label": "Spread +23.5",
+       "label": "Spread +24.5",
        "pick": "VISITANTE",
-       "prob": 0.9209,
-       "detail": "Local 8% · Visitante 92%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "CB Breogan",
-     "away": "Bilbao Basket",
-     "home_logo": "data/logos/f97c604d6021a94e.png",
-     "away_logo": "data/logos/a33c2987a0e97309.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ESP",
-     "league_label": "Liga ACB",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "CB Breogan",
-       "prob": 0.597922391016275,
-       "detail": "Local 60% · Visitante 40%",
-       "strong": false
-      },
-      {
-       "label": "Spread",
-       "pick": "CB Breogan",
-       "prob": 0.5,
-       "detail": "CB Breogan -5.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 200.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 200.5",
-       "strong": false
-      },
-      {
-       "label": "Total 208.5",
-       "pick": "UNDER",
-       "prob": 0.7031,
-       "detail": "OVER 30% · UNDER 70%",
+       "prob": 0.9284,
+       "detail": "Local 7% · Visitante 93%",
        "strong": true
       },
       {
-       "label": "Total 192.5",
-       "pick": "OVER",
-       "prob": 0.7031,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 194.5",
-       "pick": "OVER",
-       "prob": 0.6554,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +2.5",
-       "pick": "LOCAL",
-       "prob": 0.7475,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +13.5",
+       "label": "Spread +22.5",
        "pick": "VISITANTE",
-       "prob": 0.7475,
-       "detail": "Local 25% · Visitante 75%",
-       "strong": true
-      },
-      {
-       "label": "Spread +11.5",
-       "pick": "VISITANTE",
-       "prob": 0.6915,
-       "detail": "Local 31% · Visitante 69%",
+       "prob": 0.9127,
+       "detail": "Local 9% · Visitante 91%",
        "strong": true
       }
      ],
@@ -4403,68 +4227,68 @@
       {
        "label": "Moneyline",
        "pick": "UCAM Murcia",
-       "prob": 0.8212962107446077,
-       "detail": "Local 82% · Visitante 18%",
-       "strong": true
+       "prob": 0.5568479378683093,
+       "detail": "Local 56% · Visitante 44%",
+       "strong": false
       },
       {
        "label": "Spread",
        "pick": "UCAM Murcia",
        "prob": 0.5,
-       "detail": "UCAM Murcia +1.5 · 50%",
+       "detail": "UCAM Murcia -5.5 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
        "prob": 0.5,
-       "detail": "Línea 169.5 · OVER 50% / UNDER 50%",
+       "detail": "Línea 167.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 169.5",
+       "detail": "Total 167.5",
        "strong": false
       },
       {
-       "label": "Total 177.5",
+       "label": "Total 175.5",
        "pick": "UNDER",
        "prob": 0.7031,
        "detail": "OVER 30% · UNDER 70%",
        "strong": true
       },
       {
-       "label": "Total 161.5",
+       "label": "Total 159.5",
        "pick": "OVER",
        "prob": 0.7031,
        "detail": "OVER 70% · UNDER 30%",
        "strong": true
       },
       {
-       "label": "Total 163.5",
+       "label": "Total 161.5",
        "pick": "OVER",
        "prob": 0.6554,
        "detail": "OVER 66% · UNDER 34%",
        "strong": true
       },
       {
-       "label": "Spread +9.5",
+       "label": "Spread +2.5",
        "pick": "LOCAL",
        "prob": 0.7475,
        "detail": "Local 75% · Visitante 25%",
        "strong": true
       },
       {
-       "label": "Spread +6.5",
+       "label": "Spread +13.5",
        "pick": "VISITANTE",
        "prob": 0.7475,
        "detail": "Local 25% · Visitante 75%",
        "strong": true
       },
       {
-       "label": "Spread +4.5",
+       "label": "Spread +11.5",
        "pick": "VISITANTE",
        "prob": 0.6915,
        "detail": "Local 31% · Visitante 69%",
@@ -4733,11 +4557,11 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 138.1,
+   "elapsed_s": 121.8,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 24,
+   "picks_total_brutos": 23,
    "picks_policy": {
     "mercados_excluidos": [
      "Spread",
@@ -4745,13 +4569,12 @@
     ],
     "min_prob": {
      "CHN": 0.65,
-     "ESP": 0.75,
      "KOR": 0.65,
      "NBA": 0.75,
      "NCAA": 0.75
     },
     "conservados": 6,
-    "descartados": 18,
+    "descartados": 17,
     "descartados_ev_extremo": 0
    }
   },
