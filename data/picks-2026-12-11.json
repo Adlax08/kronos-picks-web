@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T16:10:36",
- "sports_total": "21 partidos",
+ "generated_at": "2026-12-11T17:17:03",
+ "sports_total": "16 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -311,7 +311,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 22,
-   "message": "3 partidos proyectados",
+   "message": "2 partidos proyectados",
    "picks": [
     {
      "match": "Leonardo Storck Franca vs Lorenzo Joaquin Rodriguez",
@@ -658,59 +658,6 @@
    ],
    "predictions": [
     {
-     "home": "Leonardo Storck Franca",
-     "away": "Lorenzo Joaquin Rodriguez",
-     "home_logo": "",
-     "away_logo": "",
-     "home_flag": "",
-     "away_flag": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "CHA",
-     "league_label": "ATP Challenger Tour",
-     "context": "ATP Challenger Rio de Janeiro, Brazil Men Singles, Clay, BO3",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Ganador del partido",
-       "pick": "Lorenzo Joaquin Rodriguez",
-       "prob": 0.9108,
-       "detail": "Leonardo Storck Franca 9% · Lorenzo Joaquin Rodriguez 91%",
-       "strong": true
-      },
-      {
-       "label": "Total Juegos O/U",
-       "pick": "UNDER",
-       "prob": 0.7758,
-       "detail": "UNDER 25.5 · 78% · Proyectado 19.0",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Juegos",
-       "pick": "Lorenzo Joaquin Rodriguez",
-       "prob": 0.8562,
-       "detail": "Lorenzo Joaquin Rodriguez +2.5 (mercado) · 86%",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Sets",
-       "pick": "Lorenzo Joaquin Rodriguez",
-       "prob": 0.9407,
-       "detail": "Hándicap Sets -1.5 · 6% · (+1588)",
-       "strong": false
-      },
-      {
-       "label": "Juegos 1er Set O/U",
-       "pick": "OVER",
-       "prob": 0.5625,
-       "detail": "OVER 8.5 · 56% · Proyectado 9.1",
-       "strong": false
-      }
-     ],
-     "convergence": true,
-     "momentum_ok": true
-    },
-    {
      "home": "Casey Hoole",
      "away": "Matthew Dellavedova",
      "home_logo": "",
@@ -815,6 +762,59 @@
      ],
      "convergence": true,
      "momentum_ok": false
+    },
+    {
+     "home": "Leonardo Storck Franca",
+     "away": "Lorenzo Joaquin Rodriguez",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "context": "ATP Challenger Rio de Janeiro, Brazil Men Singles, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Lorenzo Joaquin Rodriguez",
+       "prob": 0.9108,
+       "detail": "Leonardo Storck Franca 9% · Lorenzo Joaquin Rodriguez 91%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.7758,
+       "detail": "UNDER 25.5 · 78% · Proyectado 19.0",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Juegos",
+       "pick": "Lorenzo Joaquin Rodriguez",
+       "prob": 0.8562,
+       "detail": "Lorenzo Joaquin Rodriguez +2.5 (mercado) · 86%",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Lorenzo Joaquin Rodriguez",
+       "prob": 0.9407,
+       "detail": "Hándicap Sets -1.5 · 6% · (+1588)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5625,
+       "detail": "OVER 8.5 · 56% · Proyectado 9.1",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
     },
     {
      "home": "Mateus Alves",
@@ -1810,11 +1810,11 @@
      "momentum_ok": true
     }
    ],
-   "elapsed_s": 25.6,
+   "elapsed_s": 16.2,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true,
-   "picks_total_brutos": 7,
+   "picks_total_brutos": 4,
    "picks_policy": {
     "mercados_excluidos": [
      "HANDICAP JUEGOS",
@@ -1824,8 +1824,8 @@
      "CHA": 0.7
     },
     "conservados": 4,
-    "descartados": 3,
-    "descartados_ev_extremo": 2
+    "descartados": 0,
+    "descartados_ev_extremo": 0
    }
   },
   "futbol": {
@@ -1834,7 +1834,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 12,
-   "message": "2 partidos proyectados",
+   "message": "1 partidos proyectados",
    "picks": [
     {
      "match": "Al Qadsiah vs Al Fateh",
@@ -2018,23 +2018,15 @@
      "pick": "O/U 1.5: OVER",
      "prob": 0.7457275848965781,
      "tier": "BUENO",
-     "units": "1.0",
-     "note": ">=70%",
-     "odds": null,
-     "line": 1.5,
-     "edge": null,
-     "ev": null,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
+     "units": null,
+     "note": null,
      "league_code": "POR",
      "league_label": "Primeira Liga",
-     "home_team": "Académico de Viseu",
-     "away_team": "Arouca",
-     "home_logo": "data/logos/5ed8f604b5d44523.png",
-     "away_logo": "data/logos/6380325fc2edb0f9.png",
-     "crest_team": "Académico de Viseu",
-     "crest_logo": "data/logos/5ed8f604b5d44523.png"
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "estado": "GANADO"
     },
     {
      "match": "Udinese vs Frosinone",
@@ -2058,127 +2050,18 @@
      "pick": "DO: 12",
      "prob": 0.72014194992545,
      "tier": "BUENO",
-     "units": "1.0",
-     "note": ">=70%",
+     "units": null,
+     "note": null,
+     "league_code": "POR",
+     "league_label": "Primeira Liga",
      "odds": null,
      "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "league_code": "POR",
-     "league_label": "Primeira Liga",
-     "home_team": "Académico de Viseu",
-     "away_team": "Arouca",
-     "home_logo": "data/logos/5ed8f604b5d44523.png",
-     "away_logo": "data/logos/6380325fc2edb0f9.png",
-     "crest_team": "Académico de Viseu",
-     "crest_logo": "data/logos/5ed8f604b5d44523.png"
+     "estado": "PERDIDO"
     }
    ],
    "predictions": [
-    {
-     "home": "Académico de Viseu",
-     "away": "Arouca",
-     "home_logo": "data/logos/5ed8f604b5d44523.png",
-     "away_logo": "data/logos/6380325fc2edb0f9.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "POR",
-     "league_label": "Primeira Liga",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "Académico de Viseu",
-       "prob": 0.3877738206145459,
-       "detail": "Local 39% · Empate 28% · Visitante 33%",
-       "strong": false
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "12",
-       "prob": 0.72014194992545,
-       "detail": "1X 67% · X2 61% · 12 72%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "UNDER",
-       "prob": 0.5173199663706478,
-       "detail": "UNDER 2.5 goles · 48%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.7457275848965781,
-       "detail": "OVER 1.5 goles · 75%",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "SÍ",
-       "prob": 0.5148700065999248,
-       "detail": "BTTS Sí 51%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 2.68",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "AWAY +1.5",
-       "prob": 0.8685526053518,
-       "detail": "Línea +1.5 · AWAY 87%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "LOCAL UNDER",
-       "prob": 0.6693390157786652,
-       "detail": "LOCAL UNDER 1.5 goles 67%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "1-1 12.6% · 1-0 9.5% · 2-1 8.6%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "1-1",
-        "prob": 0.1263,
-        "detail": "12.6%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "1-0",
-        "prob": 0.0952,
-        "detail": "9.5%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "2-1",
-        "prob": 0.0859,
-        "detail": "8.6%",
-        "strong": false
-       }
-      ],
-      "score_pick": "1-1",
-      "score_prob": 0.12635,
-      "league_label": "Primeira Liga"
-     }
-    },
     {
      "home": "Pumas UNAM (W)",
      "away": "América (W)",
@@ -2278,6 +2161,107 @@
       "score_pick": "1-2",
       "score_prob": 0.08285,
       "league_label": "Todas las ligas"
+     }
+    },
+    {
+     "home": "Académico de Viseu",
+     "away": "Arouca",
+     "home_logo": "data/logos/5ed8f604b5d44523.png",
+     "away_logo": "data/logos/6380325fc2edb0f9.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "POR",
+     "league_label": "Primeira Liga",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "1X2",
+       "pick": "Académico de Viseu",
+       "prob": 0.3877738206145459,
+       "detail": "Local 39% · Empate 28% · Visitante 33%",
+       "strong": false
+      },
+      {
+       "label": "Doble Oportunidad",
+       "pick": "12",
+       "prob": 0.72014194992545,
+       "detail": "1X 67% · X2 61% · 12 72%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 2.5",
+       "pick": "UNDER",
+       "prob": 0.5173199663706478,
+       "detail": "UNDER 2.5 goles · 48%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 1.5",
+       "pick": "OVER",
+       "prob": 0.7457275848965781,
+       "detail": "OVER 1.5 goles · 75%",
+       "strong": false
+      },
+      {
+       "label": "BTTS (Ambos marcan)",
+       "pick": "SÍ",
+       "prob": 0.5148700065999248,
+       "detail": "BTTS Sí 51%",
+       "strong": false
+      },
+      {
+       "label": "Total Goles",
+       "pick": "-",
+       "prob": null,
+       "detail": "Goles esperados 2.68",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Asiático",
+       "pick": "AWAY +1.5",
+       "prob": 0.8685526053518,
+       "detail": "Línea +1.5 · AWAY 87%",
+       "strong": true
+      },
+      {
+       "label": "Equipo O/U 1.5",
+       "pick": "LOCAL UNDER",
+       "prob": 0.6693390157786652,
+       "detail": "LOCAL UNDER 1.5 goles 67%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false,
+     "scoreboard": {
+      "context": "1-1 12.6% · 1-0 9.5% · 2-1 8.6%",
+      "markets": [
+       {
+        "label": "Marcador",
+        "pick": "1-1",
+        "prob": 0.1263,
+        "detail": "12.6%",
+        "strong": true
+       },
+       {
+        "label": "Marcador",
+        "pick": "1-0",
+        "prob": 0.0952,
+        "detail": "9.5%",
+        "strong": false
+       },
+       {
+        "label": "Marcador",
+        "pick": "2-1",
+        "prob": 0.0859,
+        "detail": "8.6%",
+        "strong": false
+       }
+      ],
+      "score_pick": "1-1",
+      "score_prob": 0.12635,
+      "league_label": "Primeira Liga"
      }
     },
     {
@@ -3319,19 +3303,18 @@
      }
     }
    ],
-   "elapsed_s": 68.8,
+   "elapsed_s": 69.1,
    "sport": "futbol",
    "sport_name": "Fútbol",
    "all_leagues": true,
-   "picks_total_brutos": 5,
+   "picks_total_brutos": 2,
    "picks_policy": {
     "mercados_excluidos": [],
     "min_prob": {
-     "MXF": 0.6,
-     "POR": 0.7
+     "MXF": 0.6
     },
-    "conservados": 4,
-    "descartados": 1,
+    "conservados": 2,
+    "descartados": 0,
     "descartados_ev_extremo": 0
    }
   },
@@ -3355,7 +3338,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 22,
-   "message": "16 partidos proyectados",
+   "message": "13 partidos proyectados",
    "picks": [
     {
      "match": "Assignia Manresa @ La Laguna Tenerife",
@@ -3368,22 +3351,6 @@
      "league_code": "ESP",
      "league_label": "Liga ACB",
      "odds": 1.165,
-     "line": null,
-     "edge": null,
-     "ev": null,
-     "estado": "PENDIENTE"
-    },
-    {
-     "match": "Basquet Manresa @ La Laguna Tenerife",
-     "market": "Moneyline",
-     "pick": "ML: HOME (La Laguna Tenerife)",
-     "prob": 0.8307,
-     "tier": "TOP PICK",
-     "units": null,
-     "note": null,
-     "league_code": "ESP",
-     "league_label": "Liga ACB",
-     "odds": 1.182,
      "line": null,
      "edge": null,
      "ev": null,
@@ -3403,6 +3370,26 @@
      "line": null,
      "edge": null,
      "ev": -0.0166,
+     "convergence": false,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "ev_alto": false,
+     "kelly_pct": 0.0
+    },
+    {
+     "match": "Basquet Manresa @ La Laguna Tenerife",
+     "market": "Moneyline",
+     "pick": "ML: HOME (La Laguna Tenerife)",
+     "prob": 0.8116,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=81% · momio 1.2222 · EV -0.8% · sin historico · favorito del mercado",
+     "league_code": "ESP",
+     "league_label": "Liga ACB",
+     "odds": 1.222,
+     "line": null,
+     "edge": null,
+     "ev": -0.0082,
      "convergence": false,
      "odds_provider": "",
      "odds_checked_at": "",
@@ -3435,19 +3422,15 @@
      "pick": "ML: HOME (Roanne)",
      "prob": 0.753,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": ">=75% · momio 1.3226 · EV -0.4% · sin historico · favorito del mercado",
+     "units": null,
+     "note": null,
      "league_code": "FRA",
      "league_label": "LNB Pro A",
      "odds": 1.323,
      "line": null,
      "edge": null,
-     "ev": -0.0038,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "ev_alto": false,
-     "kelly_pct": 0.0
+     "ev": null,
+     "estado": "PENDIENTE"
     }
    ],
    "predictions": [
@@ -3559,15 +3542,15 @@
       {
        "label": "Spread",
        "pick": "Purdue Boilermakers",
-       "prob": 0.5466854286433734,
-       "detail": "Purdue Boilermakers +2.5 · 55%",
+       "prob": 0.5571896898944753,
+       "detail": "Purdue Boilermakers +3.5 · 56%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.6261829349861733,
-       "detail": "Línea 136.5 · OVER 63% / UNDER 37%",
+       "prob": 0.6166709891964681,
+       "detail": "Línea 137.5 · OVER 62% / UNDER 38%",
        "strong": false
       },
       {
@@ -3578,131 +3561,45 @@
        "strong": false
       },
       {
-       "label": "Total 128.5",
+       "label": "Total 129.5",
        "pick": "OVER",
-       "prob": 0.8517,
-       "detail": "OVER 85% · UNDER 15%",
+       "prob": 0.8398,
+       "detail": "OVER 84% · UNDER 16%",
        "strong": true
       },
       {
-       "label": "Total 130.5",
+       "label": "Total 131.5",
        "pick": "OVER",
-       "prob": 0.8273,
-       "detail": "OVER 83% · UNDER 17%",
+       "prob": 0.8142,
+       "detail": "OVER 81% · UNDER 19%",
        "strong": true
       },
       {
-       "label": "Total 132.5",
+       "label": "Total 133.5",
        "pick": "OVER",
-       "prob": 0.8006,
-       "detail": "OVER 80% · UNDER 20%",
-       "strong": true
-      },
-      {
-       "label": "Spread +10.5",
-       "pick": "LOCAL",
-       "prob": 0.7452,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +8.5",
-       "pick": "LOCAL",
-       "prob": 0.71,
-       "detail": "Local 71% · Visitante 29%",
-       "strong": true
-      },
-      {
-       "label": "Spread +6.5",
-       "pick": "LOCAL",
-       "prob": 0.6726,
-       "detail": "Local 67% · Visitante 33%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Basquet Girona",
-     "away": "CB San Pablo Burgos",
-     "home_logo": "data/logos/ecf54e24c0acaf8b.png",
-     "away_logo": "data/logos/541c2bfb52086ae4.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ESP",
-     "league_label": "Liga ACB",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "CB San Pablo Burgos",
-       "prob": 0.5862646566164154,
-       "detail": "Local 41% · Visitante 59%",
-       "strong": false
-      },
-      {
-       "label": "Spread",
-       "pick": "Basquet Girona",
-       "prob": 0.5,
-       "detail": "Basquet Girona +3.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 197.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 197.5",
-       "strong": false
-      },
-      {
-       "label": "Total 205.5",
-       "pick": "UNDER",
-       "prob": 0.7031,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 189.5",
-       "pick": "OVER",
-       "prob": 0.7031,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 191.5",
-       "pick": "OVER",
-       "prob": 0.6554,
-       "detail": "OVER 66% · UNDER 34%",
+       "prob": 0.7863,
+       "detail": "OVER 79% · UNDER 21%",
        "strong": true
       },
       {
        "label": "Spread +11.5",
        "pick": "LOCAL",
-       "prob": 0.7475,
-       "detail": "Local 75% · Visitante 25%",
+       "prob": 0.762,
+       "detail": "Local 76% · Visitante 24%",
        "strong": true
       },
       {
-       "label": "Spread +4.5",
-       "pick": "VISITANTE",
-       "prob": 0.7475,
-       "detail": "Local 25% · Visitante 75%",
+       "label": "Spread +9.5",
+       "pick": "LOCAL",
+       "prob": 0.7279,
+       "detail": "Local 73% · Visitante 27%",
        "strong": true
       },
       {
-       "label": "Spread +2.5",
-       "pick": "VISITANTE",
+       "label": "Spread +7.5",
+       "pick": "LOCAL",
        "prob": 0.6915,
-       "detail": "Local 31% · Visitante 69%",
+       "detail": "Local 69% · Visitante 31%",
        "strong": true
       }
      ],
@@ -3723,241 +3620,69 @@
      "markets": [
       {
        "label": "Moneyline",
-       "pick": "Basquet Manresa",
-       "prob": 0.617283950617284,
-       "detail": "Local 38% · Visitante 62%",
+       "pick": "La Laguna Tenerife",
+       "prob": 0.8115988548483413,
+       "detail": "Local 81% · Visitante 19%",
        "strong": true
       },
       {
        "label": "Spread",
        "pick": "La Laguna Tenerife",
        "prob": 0.5,
-       "detail": "La Laguna Tenerife +5.5 · 50%",
+       "detail": "La Laguna Tenerife -7.5 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
        "prob": 0.5,
-       "detail": "Línea 184.5 · OVER 50% / UNDER 50%",
+       "detail": "Línea 175.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 184.5",
+       "detail": "Total 175.5",
        "strong": false
       },
       {
-       "label": "Total 192.5",
+       "label": "Total 183.5",
        "pick": "UNDER",
        "prob": 0.7031,
        "detail": "OVER 30% · UNDER 70%",
        "strong": true
       },
       {
-       "label": "Total 176.5",
+       "label": "Total 167.5",
        "pick": "OVER",
        "prob": 0.7031,
        "detail": "OVER 70% · UNDER 30%",
        "strong": true
       },
       {
-       "label": "Total 178.5",
+       "label": "Total 169.5",
        "pick": "OVER",
        "prob": 0.6554,
        "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +13.5",
-       "pick": "LOCAL",
-       "prob": 0.7475,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +2.5",
-       "pick": "VISITANTE",
-       "prob": 0.7475,
-       "detail": "Local 25% · Visitante 75%",
        "strong": true
       },
       {
        "label": "Spread +0.5",
-       "pick": "VISITANTE",
-       "prob": 0.6915,
-       "detail": "Local 31% · Visitante 69%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "La Laguna Tenerife",
-     "away": "Assignia Manresa",
-     "home_logo": "data/logos/d61d8832c7641fd2.png",
-     "away_logo": "data/logos/0aee9edae09bcf1e.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ESP",
-     "league_label": "Liga ACB",
-     "context": "Sin histórico de liga · probabilidad base",
-     "extra": "Sin histórico de liga · probabilidad base",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "La Laguna Tenerife",
-       "prob": 0.6062963362447668,
-       "detail": "Local 61% · Visitante 39%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Assignia Manresa",
-       "prob": 0.5010261853358494,
-       "detail": "Assignia Manresa +4.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5001130021944945,
-       "detail": "Línea 197.8 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 197.8",
-       "strong": false
-      },
-      {
-       "label": "Total 189.8",
-       "pick": "OVER",
-       "prob": 0.7032,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 205.8",
-       "pick": "UNDER",
-       "prob": 0.703,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 191.8",
-       "pick": "OVER",
-       "prob": 0.6555,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +12.5",
-       "pick": "VISITANTE",
-       "prob": 0.7483,
-       "detail": "Local 25% · Visitante 75%",
-       "strong": true
-      },
-      {
-       "label": "Spread +3.5",
-       "pick": "LOCAL",
-       "prob": 0.7467,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +10.5",
-       "pick": "VISITANTE",
-       "prob": 0.6924,
-       "detail": "Local 31% · Visitante 69%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Roanne",
-     "away": "Pau-Lacq-Orthez",
-     "home_logo": "data/logos/3258af878242f895.png",
-     "away_logo": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "FRA",
-     "league_label": "LNB Pro A",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Roanne",
-       "prob": 0.7529602851437703,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Roanne",
-       "prob": 0.5,
-       "detail": "Roanne -8.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 166.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 166.5",
-       "strong": false
-      },
-      {
-       "label": "Total 174.5",
-       "pick": "UNDER",
-       "prob": 0.7031,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 158.5",
-       "pick": "OVER",
-       "prob": 0.7031,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 160.5",
-       "pick": "OVER",
-       "prob": 0.6554,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread -0.5",
        "pick": "LOCAL",
        "prob": 0.7475,
        "detail": "Local 75% · Visitante 25%",
        "strong": true
       },
       {
-       "label": "Spread +16.5",
+       "label": "Spread +15.5",
        "pick": "VISITANTE",
        "prob": 0.7475,
        "detail": "Local 25% · Visitante 75%",
        "strong": true
       },
       {
-       "label": "Spread +14.5",
+       "label": "Spread +13.5",
        "pick": "VISITANTE",
        "prob": 0.6915,
        "detail": "Local 31% · Visitante 69%",
@@ -4828,6 +4553,264 @@
      "momentum_ok": false
     },
     {
+     "home": "Basquet Girona",
+     "away": "CB San Pablo Burgos",
+     "home_logo": "data/logos/ecf54e24c0acaf8b.png",
+     "away_logo": "data/logos/541c2bfb52086ae4.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "ESP",
+     "league_label": "Liga ACB",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "CB San Pablo Burgos",
+       "prob": 0.5862646566164154,
+       "detail": "Local 41% · Visitante 59%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "Basquet Girona",
+       "prob": 0.5,
+       "detail": "Basquet Girona +3.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 197.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 197.5",
+       "strong": false
+      },
+      {
+       "label": "Total 205.5",
+       "pick": "UNDER",
+       "prob": 0.7031,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 189.5",
+       "pick": "OVER",
+       "prob": 0.7031,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 191.5",
+       "pick": "OVER",
+       "prob": 0.6554,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +11.5",
+       "pick": "LOCAL",
+       "prob": 0.7475,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +4.5",
+       "pick": "VISITANTE",
+       "prob": 0.7475,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +2.5",
+       "pick": "VISITANTE",
+       "prob": 0.6915,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "La Laguna Tenerife",
+     "away": "Assignia Manresa",
+     "home_logo": "data/logos/d61d8832c7641fd2.png",
+     "away_logo": "data/logos/0aee9edae09bcf1e.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "ESP",
+     "league_label": "Liga ACB",
+     "context": "Sin histórico de liga · probabilidad base",
+     "extra": "Sin histórico de liga · probabilidad base",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "La Laguna Tenerife",
+       "prob": 0.6062963362447668,
+       "detail": "Local 61% · Visitante 39%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Assignia Manresa",
+       "prob": 0.5010261853358494,
+       "detail": "Assignia Manresa +4.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5001130021944945,
+       "detail": "Línea 197.8 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 197.8",
+       "strong": false
+      },
+      {
+       "label": "Total 189.8",
+       "pick": "OVER",
+       "prob": 0.7032,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 205.8",
+       "pick": "UNDER",
+       "prob": 0.703,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 191.8",
+       "pick": "OVER",
+       "prob": 0.6555,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "VISITANTE",
+       "prob": 0.7483,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "LOCAL",
+       "prob": 0.7467,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "VISITANTE",
+       "prob": 0.6924,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Roanne",
+     "away": "Pau-Lacq-Orthez",
+     "home_logo": "data/logos/3258af878242f895.png",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Roanne",
+       "prob": 0.7529602851437703,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Roanne",
+       "prob": 0.5,
+       "detail": "Roanne -8.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 166.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 166.5",
+       "strong": false
+      },
+      {
+       "label": "Total 174.5",
+       "pick": "UNDER",
+       "prob": 0.7031,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 158.5",
+       "pick": "OVER",
+       "prob": 0.7031,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 160.5",
+       "pick": "OVER",
+       "prob": 0.6554,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread -0.5",
+       "pick": "LOCAL",
+       "prob": 0.7475,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +16.5",
+       "pick": "VISITANTE",
+       "prob": 0.7475,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +14.5",
+       "pick": "VISITANTE",
+       "prob": 0.6915,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
      "home": "VIRTUS BOLOGNA",
      "away": "MACCABI RAPYD TEL AVIV",
      "home_logo": "",
@@ -5344,11 +5327,11 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 63.8,
+   "elapsed_s": 71.0,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 9,
+   "picks_total_brutos": 7,
    "picks_policy": {
     "mercados_excluidos": [
      "Spread",
@@ -5357,11 +5340,10 @@
     "min_prob": {
      "CHN": 0.65,
      "ESP": 0.75,
-     "FRA": 0.75,
      "KOR": 0.65
     },
     "conservados": 3,
-    "descartados": 6,
+    "descartados": 4,
     "descartados_ev_extremo": 0
    }
   },
