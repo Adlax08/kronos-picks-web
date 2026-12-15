@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-14T22:57:13",
- "sports_total": "28 partidos",
+ "generated_at": "2026-12-14T23:09:20",
+ "sports_total": "71 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -310,8 +310,8 @@
    "date": "2026-12-15",
    "league": "ALL",
    "league_label": "Todas las ligas",
-   "n": 37,
-   "message": "ATP: sin partidos pendientes · WTA: DataFrame index must be unique for orient='index'. · CHALLENGER: DataFrame index must be unique for orient='index'.",
+   "n": 43,
+   "message": "43 partidos proyectados",
    "picks": [
     {
      "match": "Nicolas Oliveira vs Oriol Roca Batalla",
@@ -319,15 +319,22 @@
      "pick": "Oriol Roca Batalla",
      "prob": 0.9123,
      "tier": "TOP PICK",
-     "units": null,
-     "note": null,
+     "units": "2.0",
+     "note": "EV +8.6% · momio 1.1905",
+     "edge": null,
+     "ev": 0.0861,
+     "odds": 1.1905,
+     "line": null,
      "league_code": "CHA",
      "league_label": "ATP Challenger Tour",
-     "odds": 1.1538,
-     "line": null,
-     "edge": null,
-     "ev": null,
-     "estado": "PENDIENTE"
+     "home_team": "Nicolas Oliveira",
+     "away_team": "Oriol Roca Batalla",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Oriol Roca Batalla",
+     "crest_logo": "",
+     "ev_alto": true,
+     "kelly_pct": 5.0
     },
     {
      "match": "Federico Aguilar Cardozo vs Juan Estevez",
@@ -335,15 +342,43 @@
      "pick": "Juan Estevez",
      "prob": 0.8567,
      "tier": "TOP PICK",
-     "units": null,
-     "note": null,
-     "league_code": "CHA",
-     "league_label": "ATP Challenger Tour",
+     "units": "2.0",
+     "note": "EV +17.1% · momio 1.3663",
+     "edge": null,
+     "ev": 0.1705,
      "odds": 1.3663,
      "line": null,
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "home_team": "Federico Aguilar Cardozo",
+     "away_team": "Juan Estevez",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Juan Estevez",
+     "crest_logo": "",
+     "ev_alto": true,
+     "kelly_pct": 5.0
+    },
+    {
+     "match": "Bruno Malacarne vs Eduardo Ribeiro",
+     "market": "ML",
+     "pick": "Eduardo Ribeiro",
+     "prob": 0.8567,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": "sin cuota",
      "edge": null,
      "ev": null,
-     "estado": "PENDIENTE"
+     "odds": null,
+     "line": null,
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "home_team": "Bruno Malacarne",
+     "away_team": "Eduardo Ribeiro",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Eduardo Ribeiro",
+     "crest_logo": ""
     },
     {
      "match": "Mia Ristic vs Polina Iatcenko",
@@ -351,15 +386,22 @@
      "pick": "Polina Iatcenko",
      "prob": 0.8428,
      "tier": "TOP PICK",
-     "units": null,
-     "note": null,
-     "league_code": "WTA",
-     "league_label": "WTA Tour",
+     "units": "2.0",
+     "note": "EV +35.7% · momio 1.6098",
+     "edge": null,
+     "ev": 0.3567,
      "odds": 1.6098,
      "line": null,
-     "edge": null,
-     "ev": null,
-     "estado": "PENDIENTE"
+     "league_code": "WTA",
+     "league_label": "WTA Tour",
+     "home_team": "Mia Ristic",
+     "away_team": "Polina Iatcenko",
+     "home_logo": "https://a.espncdn.com/i/headshots/tennis/players/full/13219.png",
+     "away_logo": "https://a.espncdn.com/i/headshots/tennis/players/full/17104.png",
+     "crest_team": "Polina Iatcenko",
+     "crest_logo": "https://a.espncdn.com/i/headshots/tennis/players/full/17104.png",
+     "ev_alto": true,
+     "kelly_pct": 5.0
     },
     {
      "match": "Billy Harris vs Josip Simundza",
@@ -367,15 +409,45 @@
      "pick": "Billy Harris",
      "prob": 0.8343,
      "tier": "TOP PICK",
-     "units": null,
-     "note": null,
+     "units": "2.0",
+     "note": "EV +15.6% · momio 1.3861",
+     "edge": null,
+     "ev": 0.1564,
+     "odds": 1.3861,
+     "line": null,
      "league_code": "CHA",
      "league_label": "ATP Challenger Tour",
-     "odds": 1.303,
-     "line": null,
-     "edge": null,
-     "ev": null,
-     "estado": "PENDIENTE"
+     "home_team": "Billy Harris",
+     "away_team": "Josip Simundza",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Billy Harris",
+     "crest_logo": "",
+     "ev_alto": true,
+     "kelly_pct": 5.0
+    },
+    {
+     "match": "Brandon Perez vs Manuel Mouilleron Salvo",
+     "market": "HANDICAP SETS",
+     "pick": "Manuel Mouilleron Salvo +1.5",
+     "prob": 0.8206,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": "EV +31.8% · momio 1.6061",
+     "edge": 0.23009999999999997,
+     "ev": 0.318,
+     "odds": 1.6061,
+     "line": 1.5,
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "home_team": "Brandon Perez",
+     "away_team": "Manuel Mouilleron Salvo",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Manuel Mouilleron Salvo",
+     "crest_logo": "",
+     "ev_alto": true,
+     "kelly_pct": 5.0
     },
     {
      "match": "Mitsuki Wei Kang Leong vs Pawit Sornlaksup",
@@ -383,15 +455,22 @@
      "pick": "Mitsuki Wei Kang Leong",
      "prob": 0.7884,
      "tier": "TOP PICK",
-     "units": null,
-     "note": null,
+     "units": "2.0",
+     "note": "EV +22.6% · momio 1.5556",
+     "edge": null,
+     "ev": 0.2264,
+     "odds": 1.5556,
+     "line": null,
      "league_code": "CHA",
      "league_label": "ATP Challenger Tour",
-     "odds": 1.5495,
-     "line": null,
-     "edge": null,
-     "ev": null,
-     "estado": "PENDIENTE"
+     "home_team": "Mitsuki Wei Kang Leong",
+     "away_team": "Pawit Sornlaksup",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Mitsuki Wei Kang Leong",
+     "crest_logo": "",
+     "ev_alto": true,
+     "kelly_pct": 5.0
     },
     {
      "match": "Jie Cui vs Kasidit Samrej",
@@ -399,15 +478,43 @@
      "pick": "Kasidit Samrej +1.5",
      "prob": 0.7561,
      "tier": "TOP PICK",
-     "units": null,
-     "note": null,
+     "units": "2.0",
+     "note": "EV +13.4% · momio 1.5",
+     "edge": 0.12070000000000003,
+     "ev": 0.1341,
+     "odds": 1.5,
+     "line": 1.5,
      "league_code": "CHA",
      "league_label": "ATP Challenger Tour",
-     "odds": 1.5,
-     "line": null,
+     "home_team": "Jie Cui",
+     "away_team": "Kasidit Samrej",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Kasidit Samrej",
+     "crest_logo": "",
+     "ev_alto": true,
+     "kelly_pct": 5.0
+    },
+    {
+     "match": "Alejandro Hernandez vs Franco Agamenone",
+     "market": "ML",
+     "pick": "Franco Agamenone",
+     "prob": 0.7443,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": "sin cuota",
      "edge": null,
      "ev": null,
-     "estado": "PENDIENTE"
+     "odds": null,
+     "line": null,
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "home_team": "Alejandro Hernandez",
+     "away_team": "Franco Agamenone",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Franco Agamenone",
+     "crest_logo": ""
     },
     {
      "match": "Federico Iannaccone vs Hugo Grenier",
@@ -431,15 +538,22 @@
      "pick": "Pedro Boscardin Dias -1.5",
      "prob": 0.7283,
      "tier": "TOP PICK",
-     "units": null,
-     "note": null,
+     "units": "2.0",
+     "note": "EV +12.2% · momio 1.5405",
+     "edge": 0.10809999999999997,
+     "ev": 0.1219,
+     "odds": 1.5405,
+     "line": -1.5,
      "league_code": "CHA",
      "league_label": "ATP Challenger Tour",
-     "odds": 1.5405,
-     "line": null,
-     "edge": null,
-     "ev": null,
-     "estado": "PENDIENTE"
+     "home_team": "Pedro Boscardin Dias",
+     "away_team": "Rafael Tosetto",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Pedro Boscardin Dias",
+     "crest_logo": "",
+     "ev_alto": true,
+     "kelly_pct": 5.0
     },
     {
      "match": "Billy Harris vs Josip Simundza",
@@ -447,15 +561,22 @@
      "pick": "Billy Harris -1.5",
      "prob": 0.6751,
      "tier": "MUY BUENO",
-     "units": null,
-     "note": null,
+     "units": "1.5",
+     "note": "EV +26.2% · momio 1.8696",
+     "edge": 0.18080000000000002,
+     "ev": 0.2622,
+     "odds": 1.8696,
+     "line": -1.5,
      "league_code": "CHA",
      "league_label": "ATP Challenger Tour",
-     "odds": 1.8,
-     "line": null,
-     "edge": null,
-     "ev": null,
-     "estado": "PENDIENTE"
+     "home_team": "Billy Harris",
+     "away_team": "Josip Simundza",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Billy Harris",
+     "crest_logo": "",
+     "ev_alto": true,
+     "kelly_pct": 5.0
     },
     {
      "match": "Alejo Sanchez Quilez vs Izan Almazan Valiente",
@@ -463,15 +584,45 @@
      "pick": "Izan Almazan Valiente +1.5",
      "prob": 0.6708000000000001,
      "tier": "MUY BUENO",
-     "units": null,
-     "note": null,
+     "units": "1.5",
+     "note": "EV +18.7% · momio 1.7692",
+     "edge": 0.1422000000000001,
+     "ev": 0.1868,
+     "odds": 1.7692,
+     "line": 1.5,
      "league_code": "CHA",
      "league_label": "ATP Challenger Tour",
-     "odds": 1.7692,
-     "line": null,
-     "edge": null,
-     "ev": null,
-     "estado": "PENDIENTE"
+     "home_team": "Alejo Sanchez Quilez",
+     "away_team": "Izan Almazan Valiente",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Izan Almazan Valiente",
+     "crest_logo": "",
+     "ev_alto": true,
+     "kelly_pct": 5.0
+    },
+    {
+     "match": "Alan Magadan vs Radu David Turcanu",
+     "market": "TOTALES SETS",
+     "pick": "UNDER 2.5",
+     "prob": 0.6613,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": "EV +5.0% · momio 1.5882",
+     "edge": 0.04849999999999999,
+     "ev": 0.0503,
+     "odds": 1.5882,
+     "line": 2.5,
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "home_team": "Alan Magadan",
+     "away_team": "Radu David Turcanu",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Alan Magadan",
+     "crest_logo": "",
+     "ev_alto": true,
+     "kelly_pct": 2.14
     },
     {
      "match": "Daniel Rincon vs Oleksii Krutykh",
@@ -495,15 +646,45 @@
      "pick": "Loann Massard +1.5",
      "prob": 0.6429,
      "tier": "BUENO",
-     "units": null,
-     "note": null,
+     "units": "1.0",
+     "note": "EV +7.2% · momio 1.6667",
+     "edge": 0.07630000000000003,
+     "ev": 0.0715,
+     "odds": 1.6667,
+     "line": 1.5,
      "league_code": "CHA",
      "league_label": "ATP Challenger Tour",
-     "odds": 1.6667,
-     "line": null,
-     "edge": null,
-     "ev": null,
-     "estado": "PENDIENTE"
+     "home_team": "Georgii Kravchenko",
+     "away_team": "Loann Massard",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Loann Massard",
+     "crest_logo": "",
+     "ev_alto": true,
+     "kelly_pct": 2.68
+    },
+    {
+     "match": "Thiago Cigarran vs Tsz Fu Wong",
+     "market": "TOTAL JUEGOS",
+     "pick": "OVER 17",
+     "prob": 0.6254,
+     "tier": "BUENO",
+     "units": "1.0",
+     "note": "EV +14.2% · momio 1.8264",
+     "edge": 0.09799999999999998,
+     "ev": 0.1422,
+     "odds": 1.8264,
+     "line": 17.0,
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "home_team": "Thiago Cigarran",
+     "away_team": "Tsz Fu Wong",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Thiago Cigarran",
+     "crest_logo": "",
+     "ev_alto": true,
+     "kelly_pct": 4.3
     }
    ],
    "predictions": [
@@ -720,8 +901,8 @@
      "momentum_ok": false
     },
     {
-     "home": "Max Purcell",
-     "away": "Oleg Prihodko",
+     "home": "Jake Delaney",
+     "away": "S D Prajwal Dev",
      "home_logo": "",
      "away_logo": "",
      "home_flag": "",
@@ -735,37 +916,37 @@
      "markets": [
       {
        "label": "Ganador del partido",
-       "pick": "Max Purcell",
-       "prob": 0.7847,
-       "detail": "Max Purcell 78% · Oleg Prihodko 22%",
+       "pick": "Jake Delaney",
+       "prob": 0.7124,
+       "detail": "Jake Delaney 71% · S D Prajwal Dev 29%",
        "strong": true
       },
       {
        "label": "Total Juegos O/U",
-       "pick": "OVER",
-       "prob": 0.5053,
-       "detail": "OVER 20.0 · 51% · Proyectado 22.5",
+       "pick": "UNDER",
+       "prob": 0.5364,
+       "detail": "UNDER 22.0 · 54% · Proyectado 22.6",
        "strong": false
       },
       {
        "label": "Hándicap Juegos",
-       "pick": "Oleg Prihodko",
-       "prob": 0.6055,
-       "detail": "Oleg Prihodko +5.0 (mercado) · 61%",
+       "pick": "S D Prajwal Dev",
+       "prob": 0.5402,
+       "detail": "S D Prajwal Dev +4.0 (mercado) · 54%",
        "strong": false
       },
       {
        "label": "Hándicap Sets",
-       "pick": "Max Purcell",
-       "prob": 0.645,
-       "detail": "Hándicap Sets -1.5 · 64% · (-182)",
+       "pick": "Jake Delaney",
+       "prob": 0.5284,
+       "detail": "Hándicap Sets -1.5 · 53% · (-112)",
        "strong": false
       },
       {
        "label": "Juegos 1er Set O/U",
        "pick": "OVER",
-       "prob": 0.5937,
-       "detail": "OVER 9.5 · 59% · Proyectado 9.8",
+       "prob": 0.5181,
+       "detail": "OVER 9.5 · 52% · Proyectado 9.7",
        "strong": false
       }
      ],
@@ -826,6 +1007,59 @@
      "momentum_ok": true
     },
     {
+     "home": "Max Purcell",
+     "away": "Oleg Prihodko",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "context": "ATP Challenger Nonthaburi 4, Thailand Men Singles, Hard, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Max Purcell",
+       "prob": 0.7847,
+       "detail": "Max Purcell 78% · Oleg Prihodko 22%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5053,
+       "detail": "OVER 20.0 · 51% · Proyectado 22.5",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Juegos",
+       "pick": "Oleg Prihodko",
+       "prob": 0.6055,
+       "detail": "Oleg Prihodko +5.0 (mercado) · 61%",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Max Purcell",
+       "prob": 0.645,
+       "detail": "Hándicap Sets -1.5 · 64% · (-182)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5937,
+       "detail": "OVER 9.5 · 59% · Proyectado 9.8",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
      "home": "Hayato Matsuoka",
      "away": "Jake Delaney",
      "home_logo": "",
@@ -869,59 +1103,6 @@
       }
      ],
      "convergence": false,
-     "momentum_ok": true
-    },
-    {
-     "home": "Moerani Bouzige",
-     "away": "Ognjen Milic",
-     "home_logo": "",
-     "away_logo": "",
-     "home_flag": "",
-     "away_flag": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "CHA",
-     "league_label": "ATP Challenger Tour",
-     "context": "ATP Challenger Nonthaburi 4, Thailand Men Singles, Hard, BO3",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Ganador del partido",
-       "pick": "Ognjen Milic",
-       "prob": 0.6975,
-       "detail": "Moerani Bouzige 30% · Ognjen Milic 70%",
-       "strong": true
-      },
-      {
-       "label": "Total Juegos O/U",
-       "pick": "OVER",
-       "prob": 0.5031,
-       "detail": "OVER 21.5 · 50% · Proyectado 22.9",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Juegos",
-       "pick": "Moerani Bouzige",
-       "prob": 0.6578,
-       "detail": "Moerani Bouzige +4.5 (mercado) · 66%",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Sets",
-       "pick": "Ognjen Milic",
-       "prob": 0.8036,
-       "detail": "Hándicap Sets -1.5 · 20% · (+409)",
-       "strong": false
-      },
-      {
-       "label": "Juegos 1er Set O/U",
-       "pick": "OVER",
-       "prob": 0.5638,
-       "detail": "OVER 9.5 · 56% · Proyectado 9.7",
-       "strong": false
-      }
-     ],
-     "convergence": true,
      "momentum_ok": true
     },
     {
@@ -978,6 +1159,59 @@
      "momentum_ok": false
     },
     {
+     "home": "Moerani Bouzige",
+     "away": "Ognjen Milic",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "context": "ATP Challenger Nonthaburi 4, Thailand Men Singles, Hard, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Ognjen Milic",
+       "prob": 0.6975,
+       "detail": "Moerani Bouzige 30% · Ognjen Milic 70%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5031,
+       "detail": "OVER 21.5 · 50% · Proyectado 22.9",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Juegos",
+       "pick": "Moerani Bouzige",
+       "prob": 0.6578,
+       "detail": "Moerani Bouzige +4.5 (mercado) · 66%",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Ognjen Milic",
+       "prob": 0.8036,
+       "detail": "Hándicap Sets -1.5 · 20% · (+409)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5638,
+       "detail": "OVER 9.5 · 56% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
+    },
+    {
      "home": "Billy Harris",
      "away": "Josip Simundza",
      "home_logo": "",
@@ -1002,7 +1236,7 @@
        "label": "Total Juegos O/U",
        "pick": "UNDER",
        "prob": 0.5553,
-       "detail": "UNDER 21.5 · 56% · Proyectado 21.7",
+       "detail": "UNDER 22.0 · 56% · Proyectado 21.7",
        "strong": false
       },
       {
@@ -1056,13 +1290,6 @@
        "pick": "OVER",
        "prob": 0.5291,
        "detail": "OVER 17.5 · 53% · Proyectado 20.8",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Juegos",
-       "pick": "Juan Cruz Martin Manzano",
-       "prob": 0.5247,
-       "detail": "Juan Cruz Martin Manzano +6.5 (mercado) · 52%",
        "strong": false
       },
       {
@@ -1221,7 +1448,7 @@
        "label": "Hándicap Juegos",
        "pick": "Loann Massard",
        "prob": 0.57,
-       "detail": "Loann Massard +3.0 (mercado) · 57%",
+       "detail": "Loann Massard +3.5 (mercado) · 57%",
        "strong": false
       },
       {
@@ -1265,9 +1492,16 @@
       },
       {
        "label": "Total Juegos O/U",
-       "pick": "UNDER",
-       "prob": 0.5053000000000001,
-       "detail": "UNDER 22.5 · 51% · Proyectado 22.8",
+       "pick": "OVER",
+       "prob": 0.5148,
+       "detail": "OVER 21.0 · 51% · Proyectado 22.8",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Juegos",
+       "pick": "Yanaki Milev",
+       "prob": 0.5189,
+       "detail": "Yanaki Milev +4.0 (mercado) · 52%",
        "strong": false
       },
       {
@@ -1426,7 +1660,7 @@
        "label": "Hándicap Juegos",
        "pick": "Kai Wehnelt",
        "prob": 0.6,
-       "detail": "Kai Wehnelt +1.0 (mercado) · 60%",
+       "detail": "Kai Wehnelt +1.5 (mercado) · 60%",
        "strong": false
       },
       {
@@ -1684,7 +1918,7 @@
        "label": "Total Juegos O/U",
        "pick": "OVER",
        "prob": 0.5163,
-       "detail": "OVER 22.5 · 52% · Proyectado 23.4",
+       "detail": "OVER 23.0 · 52% · Proyectado 23.4",
        "strong": false
       },
       {
@@ -1940,16 +2174,16 @@
       },
       {
        "label": "Total Juegos O/U",
-       "pick": "UNDER",
-       "prob": 0.5472,
-       "detail": "UNDER 19.5 · 55% · Proyectado 21.0",
+       "pick": "OVER",
+       "prob": 0.5112,
+       "detail": "OVER 19.0 · 51% · Proyectado 21.0",
        "strong": false
       },
       {
        "label": "Hándicap Juegos",
        "pick": "Nicolas Hollender",
        "prob": 0.5453,
-       "detail": "Nicolas Hollender +5.5 (mercado) · 55%",
+       "detail": "Nicolas Hollender +6.0 (mercado) · 55%",
        "strong": false
       },
       {
@@ -2077,6 +2311,59 @@
      "momentum_ok": true
     },
     {
+     "home": "Gabriel Schenekenberg",
+     "away": "Joao Victor Couto Loureiro",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "context": "ATP Challenger Blumenau, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Joao Victor Couto Loureiro",
+       "prob": 0.5378000000000001,
+       "detail": "Gabriel Schenekenberg 46% · Joao Victor Couto Loureiro 54%",
+       "strong": false
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5005,
+       "detail": "OVER 20.5 · 50% · Proyectado 22.5",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Juegos",
+       "pick": "Gabriel Schenekenberg",
+       "prob": 0.6494,
+       "detail": "Gabriel Schenekenberg +4.5 (mercado) · 65%",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Joao Victor Couto Loureiro",
+       "prob": 0.7708,
+       "detail": "Hándicap Sets -1.5 · 23% · (+336)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5024,
+       "detail": "OVER 9.5 · 50% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
      "home": "Keshav Chopra",
      "away": "Luis Carlos Alvarez Valdes",
      "home_logo": "",
@@ -2183,6 +2470,59 @@
      "momentum_ok": false
     },
     {
+     "home": "Joao Vitor Goncalves Ceolin",
+     "away": "Santiago De La Fuente",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "context": "ATP Challenger Blumenau, Brazil Men Singles, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Santiago De La Fuente",
+       "prob": 0.64,
+       "detail": "Joao Vitor Goncalves Ceolin 36% · Santiago De La Fuente 64%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5539,
+       "detail": "OVER 20.5 · 55% · Proyectado 23.3",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Juegos",
+       "pick": "Joao Vitor Goncalves Ceolin",
+       "prob": 0.5606,
+       "detail": "Joao Vitor Goncalves Ceolin +3.5 (mercado) · 56%",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Santiago De La Fuente",
+       "prob": 0.7411,
+       "detail": "Hándicap Sets -1.5 · 26% · (+286)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5122,
+       "detail": "OVER 9.5 · 51% · Proyectado 9.7",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": true
+    },
+    {
      "home": "Alan Magadan",
      "away": "Radu David Turcanu",
      "home_logo": "",
@@ -2214,7 +2554,7 @@
        "label": "Hándicap Juegos",
        "pick": "Alan Magadan",
        "prob": 0.6335,
-       "detail": "Alan Magadan -0.5 (mercado) · 63%",
+       "detail": "Alan Magadan +0.5 (mercado) · 63%",
        "strong": false
       },
       {
@@ -2287,6 +2627,112 @@
      ],
      "convergence": true,
      "momentum_ok": false
+    },
+    {
+     "home": "Thiago Cigarran",
+     "away": "Tsz Fu Wong",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "context": "ATP Challenger Blumenau, Brazil Men Singles, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Thiago Cigarran",
+       "prob": 0.6507,
+       "detail": "Thiago Cigarran 65% · Tsz Fu Wong 35%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.6254,
+       "detail": "OVER 17.0 · 63% · Proyectado 22.6",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Juegos",
+       "pick": "Tsz Fu Wong",
+       "prob": 0.708,
+       "detail": "Tsz Fu Wong +7.0 (mercado) · 71%",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Tsz Fu Wong",
+       "prob": 0.6482,
+       "detail": "Hándicap Sets -1.5 · 35% · (+184)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5149,
+       "detail": "OVER 9.5 · 51% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": true
+    },
+    {
+     "home": "Franco Ribero",
+     "away": "Tomas Martinez",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "context": "ATP Challenger Blumenau, Brazil Men Singles, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Franco Ribero",
+       "prob": 0.758,
+       "detail": "Franco Ribero 76% · Tomas Martinez 24%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.507,
+       "detail": "OVER 21.0 · 51% · Proyectado 22.8",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Juegos",
+       "pick": "Franco Ribero",
+       "prob": 0.7047,
+       "detail": "Franco Ribero +2.0 (mercado) · 70%",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Tomas Martinez",
+       "prob": 0.5413,
+       "detail": "Hándicap Sets -1.5 · 46% · (+118)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5085,
+       "detail": "OVER 9.5 · 51% · Proyectado 9.6",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
     },
     {
      "home": "Boris Arias",
@@ -2365,15 +2811,15 @@
       {
        "label": "Total Juegos O/U",
        "pick": "UNDER",
-       "prob": 0.571,
-       "detail": "UNDER 22.5 · 57% · Proyectado 22.7",
+       "prob": 0.525,
+       "detail": "UNDER 22.0 · 52% · Proyectado 22.7",
        "strong": false
       },
       {
        "label": "Hándicap Juegos",
        "pick": "Matteo Covato",
        "prob": 0.7265,
-       "detail": "Matteo Covato +2.5 (mercado) · 73%",
+       "detail": "Matteo Covato +1.5 (mercado) · 73%",
        "strong": false
       },
       {
@@ -2417,16 +2863,16 @@
       },
       {
        "label": "Total Juegos O/U",
-       "pick": "UNDER",
-       "prob": 0.5048,
-       "detail": "UNDER 22.5 · 50% · Proyectado 22.6",
+       "pick": "OVER",
+       "prob": 0.5175,
+       "detail": "OVER 21.5 · 52% · Proyectado 22.6",
        "strong": false
       },
       {
        "label": "Hándicap Juegos",
        "pick": "Manuel Mouilleron Salvo",
-       "prob": 0.6227,
-       "detail": "Manuel Mouilleron Salvo +1.5 (mercado) · 62%",
+       "prob": 0.7004,
+       "detail": "Manuel Mouilleron Salvo +3.0 (mercado) · 70%",
        "strong": false
       },
       {
@@ -2446,12 +2892,72 @@
      ],
      "convergence": true,
      "momentum_ok": true
+    },
+    {
+     "home": "Bruno Malacarne",
+     "away": "Eduardo Ribeiro",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHA",
+     "league_label": "ATP Challenger Tour",
+     "context": "ATP Challenger Blumenau, Brazil Men Singles, Clay, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Eduardo Ribeiro",
+       "prob": 0.8567,
+       "detail": "Bruno Malacarne 14% · Eduardo Ribeiro 86%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "OVER",
+       "prob": 0.5223,
+       "detail": "OVER 19.5 · 52% · Proyectado 20.6",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Eduardo Ribeiro",
+       "prob": 0.895,
+       "detail": "Hándicap Sets -1.5 · 10% · (+852)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.6126,
+       "detail": "OVER 8.5 · 61% · Proyectado 9.3",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": true
     }
    ],
-   "elapsed_s": 19.2,
+   "elapsed_s": 20.5,
    "sport": "tenis",
    "sport_name": "Tenis",
-   "all_leagues": true
+   "all_leagues": true,
+   "picks_total_brutos": 41,
+   "picks_policy": {
+    "mercados_excluidos": [
+     "HANDICAP JUEGOS",
+     "SET1 JUEGOS"
+    ],
+    "min_prob": {
+     "CHA": 0.7,
+     "WTA": 0.7
+    },
+    "conservados": 15,
+    "descartados": 26,
+    "descartados_ev_extremo": 6
+   }
   },
   "futbol": {
    "ok": true,
@@ -2465,17 +2971,17 @@
      "match": "FC Cartagena vs Sevilla",
      "market": "O/U 1.5",
      "pick": "O/U 1.5: OVER",
-     "prob": 0.8473879126088205,
+     "prob": 0.8474335941639211,
      "tier": "MUY BUENO",
      "units": "1.5",
      "note": "EV +2.1% · >=75%",
      "odds": 1.205,
      "line": 1.5,
      "edge": null,
-     "ev": 0.0211,
+     "ev": 0.0212,
      "convergence": true,
      "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-15T04:53:48.456700+00:00",
+     "odds_checked_at": "2026-12-15T05:06:14.663365+00:00",
      "league_code": "CDR",
      "league_label": "Copa del Rey",
      "home_team": "FC Cartagena",
@@ -2485,23 +2991,23 @@
      "crest_team": "FC Cartagena",
      "crest_logo": "data/logos/682ea625b1b10661.png",
      "ev_alto": false,
-     "kelly_pct": 2.57
+     "kelly_pct": 2.58
     },
     {
      "match": "Bologna vs Palermo",
      "market": "O/U 1.5",
      "pick": "O/U 1.5: OVER",
-     "prob": 0.8273985446284294,
+     "prob": 0.8276526657893388,
      "tier": "MUY BUENO",
      "units": "1.5",
      "note": "EV +5.1% · >=75%",
      "odds": 1.27,
      "line": 1.5,
      "edge": null,
-     "ev": 0.0508,
+     "ev": 0.0511,
      "convergence": true,
      "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-15T04:53:48.456700+00:00",
+     "odds_checked_at": "2026-12-15T05:06:14.663365+00:00",
      "league_code": "CI",
      "league_label": "Coppa Italia",
      "home_team": "Bologna",
@@ -2511,7 +3017,79 @@
      "crest_team": "Bologna",
      "crest_logo": "data/logos/23ab054732e12060.png",
      "ev_alto": true,
-     "kelly_pct": 4.7
+     "kelly_pct": 4.73
+    },
+    {
+     "match": "Antequera CF vs Villarreal",
+     "market": "O/U 1.5",
+     "pick": "O/U 1.5: OVER",
+     "prob": 0.8110791201681449,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": ">=75% · sin cuota",
+     "odds": null,
+     "line": 1.5,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "league_code": "CDR",
+     "league_label": "Copa del Rey",
+     "home_team": "Antequera CF",
+     "away_team": "Villarreal",
+     "home_logo": "",
+     "away_logo": "data/logos/bb5707c00c2d9e29.png",
+     "crest_team": "Antequera CF",
+     "crest_logo": ""
+    },
+    {
+     "match": "Real Zaragoza vs Barcelona",
+     "market": "Doble Oportunidad",
+     "pick": "DO: 12",
+     "prob": 0.7898324178875794,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": ">=75% · sin cuota",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "league_code": "CDR",
+     "league_label": "Copa del Rey",
+     "home_team": "Real Zaragoza",
+     "away_team": "Barcelona",
+     "home_logo": "data/logos/b66c19c5828d2e38.png",
+     "away_logo": "data/logos/e58133c51d00cf54.png",
+     "crest_team": "Real Zaragoza",
+     "crest_logo": "data/logos/b66c19c5828d2e38.png"
+    },
+    {
+     "match": "Al Hazem vs Al Qadsiah",
+     "market": "1X2",
+     "pick": "1X2: AWAY (2)",
+     "prob": 0.7632878520420673,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=70% · sin cuota",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "league_code": "KSA",
+     "league_label": "Saudi Pro League",
+     "home_team": "Al Hazem",
+     "away_team": "Al Qadsiah",
+     "home_logo": "data/logos/cefd3829bf50cb06.png",
+     "away_logo": "data/logos/7d2b3a6a9f546084.png",
+     "crest_team": "Al Qadsiah",
+     "crest_logo": "data/logos/7d2b3a6a9f546084.png"
     },
     {
      "match": "Al Ahli vs Al Ettifaq",
@@ -2527,7 +3105,7 @@
      "ev": 0.051,
      "convergence": true,
      "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-15T04:53:48.456700+00:00",
+     "odds_checked_at": "2026-12-15T05:06:14.663365+00:00",
      "league_code": "KSA",
      "league_label": "Saudi Pro League",
      "home_team": "Al Ahli",
@@ -2540,20 +3118,92 @@
      "kelly_pct": 3.19
     },
     {
+     "match": "Real Zaragoza vs Barcelona",
+     "market": "O/U 2.5",
+     "pick": "O/U 2.5: OVER",
+     "prob": 0.7299735976383575,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=70% · sin cuota",
+     "odds": null,
+     "line": 2.5,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "league_code": "CDR",
+     "league_label": "Copa del Rey",
+     "home_team": "Real Zaragoza",
+     "away_team": "Barcelona",
+     "home_logo": "data/logos/b66c19c5828d2e38.png",
+     "away_logo": "data/logos/e58133c51d00cf54.png",
+     "crest_team": "Real Zaragoza",
+     "crest_logo": "data/logos/b66c19c5828d2e38.png"
+    },
+    {
+     "match": "Real Zaragoza vs Barcelona",
+     "market": "BTTS",
+     "pick": "BTTS: YES",
+     "prob": 0.7193069271414401,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=70% · sin cuota",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "league_code": "CDR",
+     "league_label": "Copa del Rey",
+     "home_team": "Real Zaragoza",
+     "away_team": "Barcelona",
+     "home_logo": "data/logos/b66c19c5828d2e38.png",
+     "away_logo": "data/logos/e58133c51d00cf54.png",
+     "crest_team": "Real Zaragoza",
+     "crest_logo": "data/logos/b66c19c5828d2e38.png"
+    },
+    {
+     "match": "Al Hazem vs Al Qadsiah",
+     "market": "O/U 2.5",
+     "pick": "O/U 2.5: OVER",
+     "prob": 0.7126770387894525,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=70% · sin cuota",
+     "odds": null,
+     "line": 2.5,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "league_code": "KSA",
+     "league_label": "Saudi Pro League",
+     "home_team": "Al Hazem",
+     "away_team": "Al Qadsiah",
+     "home_logo": "data/logos/cefd3829bf50cb06.png",
+     "away_logo": "data/logos/7d2b3a6a9f546084.png",
+     "crest_team": "Al Hazem",
+     "crest_logo": "data/logos/cefd3829bf50cb06.png"
+    },
+    {
      "match": "CE Europa vs Málaga",
      "market": "O/U 2.5",
      "pick": "O/U 2.5: OVER",
-     "prob": 0.698366622100832,
+     "prob": 0.6984087620492068,
      "tier": "MUY BUENO",
      "units": "1.5",
      "note": "EV +22.8% · >=65%",
      "odds": 1.758,
      "line": 2.5,
      "edge": null,
-     "ev": 0.2277,
+     "ev": 0.2278,
      "convergence": true,
      "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-15T04:53:48.456700+00:00",
+     "odds_checked_at": "2026-12-15T05:06:14.663365+00:00",
      "league_code": "CDR",
      "league_label": "Copa del Rey",
      "home_team": "CE Europa",
@@ -2569,17 +3219,17 @@
      "match": "Bologna vs Palermo",
      "market": "1X2",
      "pick": "1X2: HOME (1)",
-     "prob": 0.6955546768384726,
+     "prob": 0.6956891339213949,
      "tier": "MUY BUENO",
      "units": "1.5",
      "note": "EV +14.7% · >=65%",
      "odds": 1.649,
      "line": null,
      "edge": null,
-     "ev": 0.147,
+     "ev": 0.1472,
      "convergence": true,
      "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-15T04:53:48.456700+00:00",
+     "odds_checked_at": "2026-12-15T05:06:14.663365+00:00",
      "league_code": "CI",
      "league_label": "Coppa Italia",
      "home_team": "Bologna",
@@ -2590,6 +3240,54 @@
      "crest_logo": "data/logos/23ab054732e12060.png",
      "ev_alto": true,
      "kelly_pct": 5.0
+    },
+    {
+     "match": "Manchester City vs Bradford City",
+     "market": "O/U 2.5",
+     "pick": "O/U 2.5: OVER",
+     "prob": 0.6620151232710891,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": ">=65% · sin cuota",
+     "odds": null,
+     "line": 2.5,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "PropLine",
+     "odds_checked_at": "2026-12-15T05:06:14.663365+00:00",
+     "league_code": "CAR",
+     "league_label": "Carabao Cup",
+     "home_team": "Manchester City",
+     "away_team": "Bradford City",
+     "home_logo": "data/logos/8b06f10d6baaeabb.png",
+     "away_logo": "data/logos/7078b684971b0ed5.png",
+     "crest_team": "Manchester City",
+     "crest_logo": "data/logos/8b06f10d6baaeabb.png"
+    },
+    {
+     "match": "Al Hazem vs Al Qadsiah",
+     "market": "BTTS",
+     "pick": "BTTS: YES",
+     "prob": 0.6305584750947881,
+     "tier": "BUENO",
+     "units": "1.0",
+     "note": ">=60% · sin cuota",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "league_code": "KSA",
+     "league_label": "Saudi Pro League",
+     "home_team": "Al Hazem",
+     "away_team": "Al Qadsiah",
+     "home_logo": "data/logos/cefd3829bf50cb06.png",
+     "away_logo": "data/logos/7d2b3a6a9f546084.png",
+     "crest_team": "Al Hazem",
+     "crest_logo": "data/logos/cefd3829bf50cb06.png"
     }
    ],
    "predictions": [
@@ -2817,28 +3515,28 @@
       {
        "label": "1X2",
        "pick": "Manchester City",
-       "prob": 0.45998061636486054,
+       "prob": 0.45996897238990325,
        "detail": "Local 46% · Empate 11% · Visitante 43%",
        "strong": false
       },
       {
        "label": "Doble Oportunidad",
        "pick": "12",
-       "prob": 0.8871308595074401,
+       "prob": 0.8871950045661358,
        "detail": "1X 57% · X2 54% · 12 89%",
        "strong": false
       },
       {
        "label": "Over/Under 2.5",
        "pick": "OVER",
-       "prob": 0.6617980326839078,
+       "prob": 0.6620151232710891,
        "detail": "OVER 2.5 goles · 66%",
        "strong": false
       },
       {
        "label": "Over/Under 1.5",
        "pick": "OVER",
-       "prob": 0.8743416335226506,
+       "prob": 0.8744842755267157,
        "detail": "OVER 1.5 goles · 87%",
        "strong": false
       },
@@ -2852,7 +3550,7 @@
       {
        "label": "BTTS (Ambos marcan)",
        "pick": "SÍ",
-       "prob": 0.5186797734308222,
+       "prob": 0.5188136982668636,
        "detail": "BTTS Sí 52%",
        "strong": false
       },
@@ -2866,14 +3564,14 @@
       {
        "label": "Hándicap Asiático",
        "pick": "AWAY +1.5",
-       "prob": 0.9758878626660832,
+       "prob": 0.9758851488636869,
        "detail": "Línea +1.5 · AWAY 98%",
        "strong": true
       },
       {
        "label": "Equipo O/U 1.5",
        "pick": "LOCAL UNDER",
-       "prob": 0.8502400040326198,
+       "prob": 0.8500497655357808,
        "detail": "LOCAL UNDER 1.5 goles 85%",
        "strong": false
       }
@@ -2925,28 +3623,28 @@
       {
        "label": "1X2",
        "pick": "CE Europa",
-       "prob": 0.6609393608961294,
+       "prob": 0.6609616311680222,
        "detail": "Local 66% · Empate 16% · Visitante 18%",
        "strong": true
       },
       {
        "label": "Doble Oportunidad",
        "pick": "12",
-       "prob": 0.8405435315751557,
+       "prob": 0.8405595543666816,
        "detail": "1X 82% · X2 34% · 12 84%",
        "strong": false
       },
       {
        "label": "Over/Under 2.5",
        "pick": "OVER",
-       "prob": 0.698366622100832,
+       "prob": 0.6984087620492068,
        "detail": "OVER 2.5 goles · 70%",
        "strong": false
       },
       {
        "label": "Over/Under 1.5",
        "pick": "OVER",
-       "prob": 0.8870172274309045,
+       "prob": 0.8870316012217583,
        "detail": "OVER 1.5 goles · 89%",
        "strong": false
       },
@@ -2960,7 +3658,7 @@
       {
        "label": "BTTS (Ambos marcan)",
        "pick": "SÍ",
-       "prob": 0.5904781748863537,
+       "prob": 0.5905241940875923,
        "detail": "BTTS Sí 59%",
        "strong": false
       },
@@ -2974,14 +3672,14 @@
       {
        "label": "Hándicap Asiático",
        "pick": "HOME -0.5",
-       "prob": 0.8416707823273514,
+       "prob": 0.841726458007084,
        "detail": "Línea -0.5 · HOME 84%",
        "strong": true
       },
       {
        "label": "Equipo O/U 1.5",
        "pick": "LOCAL OVER",
-       "prob": 0.9156563095331524,
+       "prob": 0.9157389260442343,
        "detail": "LOCAL OVER 1.5 goles 92%",
        "strong": false
       }
@@ -3033,28 +3731,28 @@
       {
        "label": "1X2",
        "pick": "Real Betis",
-       "prob": 0.3803491363779106,
+       "prob": 0.3803464870212232,
        "detail": "Local 37% · Empate 25% · Visitante 38%",
        "strong": false
       },
       {
        "label": "Doble Oportunidad",
        "pick": "12",
-       "prob": 0.7487743817068062,
+       "prob": 0.748801695618623,
        "detail": "1X 62% · X2 63% · 12 75%",
        "strong": false
       },
       {
        "label": "Over/Under 2.5",
        "pick": "UNDER",
-       "prob": 0.5147625682553765,
+       "prob": 0.5146958699447607,
        "detail": "UNDER 2.5 goles · 49%",
        "strong": false
       },
       {
        "label": "Over/Under 1.5",
        "pick": "OVER",
-       "prob": 0.7688674626731248,
+       "prob": 0.7689315797325227,
        "detail": "OVER 1.5 goles · 77%",
        "strong": false
       },
@@ -3068,7 +3766,7 @@
       {
        "label": "BTTS (Ambos marcan)",
        "pick": "SÍ",
-       "prob": 0.5116520153749179,
+       "prob": 0.511693649199627,
        "detail": "BTTS Sí 51%",
        "strong": false
       },
@@ -3082,14 +3780,14 @@
       {
        "label": "Hándicap Asiático",
        "pick": "HOME -0.5",
-       "prob": 0.6486959742937306,
+       "prob": 0.6487708824649905,
        "detail": "Línea -0.5 · HOME 65%",
        "strong": true
       },
       {
        "label": "Equipo O/U 1.5",
        "pick": "VISITANTE UNDER",
-       "prob": 0.9215434994165698,
+       "prob": 0.9215037514301353,
        "detail": "VISITANTE UNDER 1.5 goles 92%",
        "strong": false
       }
@@ -3141,35 +3839,35 @@
       {
        "label": "1X2",
        "pick": "Villarreal",
-       "prob": 0.44544295629960773,
+       "prob": 0.4454392622847988,
        "detail": "Local 36% · Empate 20% · Visitante 45%",
        "strong": false
       },
       {
        "label": "Doble Oportunidad",
        "pick": "12",
-       "prob": 0.8035687441166841,
+       "prob": 0.8035924396748317,
        "detail": "1X 55% · X2 64% · 12 80%",
        "strong": false
       },
       {
        "label": "Over/Under 2.5",
        "pick": "OVER",
-       "prob": 0.5463180205826728,
+       "prob": 0.5463974454938068,
        "detail": "OVER 2.5 goles · 55%",
        "strong": false
       },
       {
        "label": "Over/Under 1.5",
        "pick": "OVER",
-       "prob": 0.8110240095935939,
+       "prob": 0.8110791201681449,
        "detail": "OVER 1.5 goles · 81%",
        "strong": false
       },
       {
        "label": "BTTS (Ambos marcan)",
        "pick": "SÍ",
-       "prob": 0.5221066838362903,
+       "prob": 0.5221579166398946,
        "detail": "BTTS Sí 52%",
        "strong": false
       },
@@ -3183,14 +3881,14 @@
       {
        "label": "Hándicap Asiático",
        "pick": "HOME -0.5",
-       "prob": 0.6805758865237418,
+       "prob": 0.6806443604561337,
        "detail": "Línea -0.5 · HOME 68%",
        "strong": true
       },
       {
        "label": "Equipo O/U 1.5",
        "pick": "VISITANTE UNDER",
-       "prob": 0.8353867450295402,
+       "prob": 0.8353110833496611,
        "detail": "VISITANTE UNDER 1.5 goles 84%",
        "strong": false
       }
@@ -3242,28 +3940,28 @@
       {
        "label": "1X2",
        "pick": "Sevilla",
-       "prob": 0.4309978271078523,
+       "prob": 0.43100803156904927,
        "detail": "Local 33% · Empate 24% · Visitante 43%",
        "strong": false
       },
       {
        "label": "Doble Oportunidad",
        "pick": "12",
-       "prob": 0.7622619470050436,
+       "prob": 0.7622813329769317,
        "detail": "1X 57% · X2 67% · 12 76%",
        "strong": false
       },
       {
        "label": "Over/Under 2.5",
        "pick": "OVER",
-       "prob": 0.5987324724790727,
+       "prob": 0.5988112068294691,
        "detail": "OVER 2.5 goles · 60%",
        "strong": false
       },
       {
        "label": "Over/Under 1.5",
        "pick": "OVER",
-       "prob": 0.8473879126088205,
+       "prob": 0.8474335941639211,
        "detail": "OVER 1.5 goles · 85%",
        "strong": false
       },
@@ -3277,7 +3975,7 @@
       {
        "label": "BTTS (Ambos marcan)",
        "pick": "SÍ",
-       "prob": 0.5799227092563596,
+       "prob": 0.5799815233903709,
        "detail": "BTTS Sí 58%",
        "strong": false
       },
@@ -3291,14 +3989,14 @@
       {
        "label": "Hándicap Asiático",
        "pick": "AWAY +1.5",
-       "prob": 0.8118526246945225,
+       "prob": 0.8118165329723065,
        "detail": "Línea +1.5 · AWAY 81%",
        "strong": true
       },
       {
        "label": "Equipo O/U 1.5",
        "pick": "LOCAL UNDER",
-       "prob": 0.5147460935932395,
+       "prob": 0.5145913936714943,
        "detail": "LOCAL UNDER 1.5 goles 51%",
        "strong": false
       }
@@ -3350,35 +4048,35 @@
       {
        "label": "1X2",
        "pick": "Barcelona",
-       "prob": 0.49590769443094235,
+       "prob": 0.4959087222686821,
        "detail": "Local 29% · Empate 21% · Visitante 50%",
        "strong": false
       },
       {
        "label": "Doble Oportunidad",
        "pick": "12",
-       "prob": 0.7898167266932815,
+       "prob": 0.7898324178875794,
        "detail": "1X 50% · X2 71% · 12 79%",
        "strong": false
       },
       {
        "label": "Over/Under 2.5",
        "pick": "OVER",
-       "prob": 0.7299252250969392,
+       "prob": 0.7299735976383575,
        "detail": "OVER 2.5 goles · 73%",
        "strong": false
       },
       {
        "label": "Over/Under 1.5",
        "pick": "OVER",
-       "prob": 0.8941398858889325,
+       "prob": 0.8941570473358769,
        "detail": "OVER 1.5 goles · 89%",
        "strong": false
       },
       {
        "label": "BTTS (Ambos marcan)",
        "pick": "SÍ",
-       "prob": 0.7192644518179527,
+       "prob": 0.7193069271414401,
        "detail": "BTTS Sí 72%",
        "strong": false
       },
@@ -3392,14 +4090,14 @@
       {
        "label": "Hándicap Asiático",
        "pick": "AWAY +1.5",
-       "prob": 0.6533249855218353,
+       "prob": 0.653269386442674,
        "detail": "Línea +1.5 · AWAY 65%",
        "strong": true
       },
       {
        "label": "Equipo O/U 1.5",
        "pick": "LOCAL OVER",
-       "prob": 0.7808719163847556,
+       "prob": 0.781010548603191,
        "detail": "LOCAL OVER 1.5 goles 78%",
        "strong": false
       }
@@ -3451,28 +4149,28 @@
       {
        "label": "1X2",
        "pick": "Bologna",
-       "prob": 0.6955546768384726,
+       "prob": 0.6956891339213949,
        "detail": "Local 70% · Empate 20% · Visitante 11%",
        "strong": true
       },
       {
        "label": "Doble Oportunidad",
        "pick": "1X",
-       "prob": 0.8929782803838267,
+       "prob": 0.8929988227243093,
        "detail": "1X 89% · X2 30% · 12 80%",
        "strong": false
       },
       {
        "label": "Over/Under 2.5",
        "pick": "OVER",
-       "prob": 0.5947280936869995,
-       "detail": "OVER 2.5 goles · 59%",
+       "prob": 0.5951080157422179,
+       "detail": "OVER 2.5 goles · 60%",
        "strong": false
       },
       {
        "label": "Over/Under 1.5",
        "pick": "OVER",
-       "prob": 0.8273985446284294,
+       "prob": 0.8276526657893388,
        "detail": "OVER 1.5 goles · 83%",
        "strong": false
       },
@@ -3486,7 +4184,7 @@
       {
        "label": "BTTS (Ambos marcan)",
        "pick": "NO",
-       "prob": 0.5277962213540299,
+       "prob": 0.5275728213558404,
        "detail": "BTTS Sí 47%",
        "strong": false
       },
@@ -3500,14 +4198,14 @@
       {
        "label": "Hándicap Asiático",
        "pick": "HOME -0.5",
-       "prob": 0.7479452301477576,
+       "prob": 0.7482813728550628,
        "detail": "Línea -0.5 · HOME 75%",
        "strong": true
       },
       {
        "label": "Equipo O/U 1.5",
        "pick": "VISITANTE UNDER",
-       "prob": 0.8739237742663438,
+       "prob": 0.8736357936609425,
        "detail": "VISITANTE UNDER 1.5 goles 87%",
        "strong": false
       }
@@ -3545,7 +4243,7 @@
      }
     }
    ],
-   "elapsed_s": 70.8,
+   "elapsed_s": 67.2,
    "sport": "futbol",
    "sport_name": "Fútbol",
    "all_leagues": true,
@@ -3558,8 +4256,8 @@
      "CI": 0.6,
      "KSA": 0.6
     },
-    "conservados": 5,
-    "descartados": 13,
+    "conservados": 13,
+    "descartados": 5,
     "descartados_ev_extremo": 1
    }
   },
@@ -3661,16 +4359,13 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 37.0,
+   "elapsed_s": 15.4,
    "sport": "amfut",
    "sport_name": "NFL/NCAAF",
    "all_leagues": true,
    "picks_total_brutos": 1,
    "picks_policy": {
-    "mercados_excluidos": [
-     "Spread",
-     "Totales"
-    ],
+    "mercados_excluidos": [],
     "min_prob": {
      "NCAAF": 0.7
     },
@@ -3687,6 +4382,31 @@
    "n": 17,
    "message": "17 partidos proyectados",
    "picks": [
+    {
+     "match": "Campbell Fighting Camels @ Duke Blue Devils",
+     "market": "Moneyline",
+     "pick": "ML: HOME (Duke Blue Devils)",
+     "prob": 0.9184,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=92% · sin cuota",
+     "league_code": "NCAA",
+     "league_label": "",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Duke Blue Devils",
+     "away_team": "Campbell Fighting Camels",
+     "home_logo": "data/logos/5f3cf207b7a680c8.png",
+     "away_logo": "data/logos/1ae18dcf995a2ea0.png",
+     "pick_side": "HOME",
+     "crest_team": "Duke Blue Devils",
+     "crest_logo": "data/logos/5f3cf207b7a680c8.png"
+    },
     {
      "match": "FC BAYERN MUNICH @ REAL MADRID",
      "market": "Moneyline",
@@ -3713,6 +4433,108 @@
      "crest_logo": "",
      "ev_alto": false,
      "kelly_pct": 2.4
+    },
+    {
+     "match": "Incarnate Word Cardinals @ Texas Tech Red Raiders",
+     "market": "Moneyline",
+     "pick": "ML: HOME (Texas Tech Red Raiders)",
+     "prob": 0.9085,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=91% · sin cuota",
+     "league_code": "NCAA",
+     "league_label": "",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Texas Tech Red Raiders",
+     "away_team": "Incarnate Word Cardinals",
+     "home_logo": "data/logos/a315165dcb14ec05.png",
+     "away_logo": "data/logos/3b9f5aba010fc18c.png",
+     "pick_side": "HOME",
+     "crest_team": "Texas Tech Red Raiders",
+     "crest_logo": "data/logos/a315165dcb14ec05.png"
+    },
+    {
+     "match": "Weber State Wildcats @ BYU Cougars",
+     "market": "Moneyline",
+     "pick": "ML: HOME (BYU Cougars)",
+     "prob": 0.8901,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=89% · sin cuota",
+     "league_code": "NCAA",
+     "league_label": "",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "BYU Cougars",
+     "away_team": "Weber State Wildcats",
+     "home_logo": "data/logos/1c88b230f1facff9.png",
+     "away_logo": "data/logos/8bea81e613c31bb7.png",
+     "pick_side": "HOME",
+     "crest_team": "BYU Cougars",
+     "crest_logo": "data/logos/1c88b230f1facff9.png"
+    },
+    {
+     "match": "Delaware State Hornets @ UConn Huskies",
+     "market": "Moneyline",
+     "pick": "ML: HOME (UConn Huskies)",
+     "prob": 0.8513,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=85% · sin cuota",
+     "league_code": "NCAA",
+     "league_label": "",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "UConn Huskies",
+     "away_team": "Delaware State Hornets",
+     "home_logo": "data/logos/172f5445d7ee4222.png",
+     "away_logo": "data/logos/cffd82f57c76fba2.png",
+     "pick_side": "HOME",
+     "crest_team": "UConn Huskies",
+     "crest_logo": "data/logos/172f5445d7ee4222.png"
+    },
+    {
+     "match": "Youngstown State Penguins @ Ole Miss Rebels",
+     "market": "Spread",
+     "pick": "SPREAD: Youngstown State Penguins +27.5",
+     "prob": 0.7368,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=74% · Youngstown State Penguins +27.5 · momio 1.88496 · EV +38.9%",
+     "league_code": "NCAA",
+     "league_label": "",
+     "odds": 1.885,
+     "line": 27.5,
+     "edge": null,
+     "ev": 0.3888,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Ole Miss Rebels",
+     "away_team": "Youngstown State Penguins",
+     "home_logo": "data/logos/72d186c5ed2d6d9a.png",
+     "away_logo": "data/logos/67f5181704f415e8.png",
+     "pick_side": "AWAY",
+     "crest_team": "Youngstown State Penguins",
+     "crest_logo": "data/logos/67f5181704f415e8.png",
+     "ev_alto": true,
+     "kelly_pct": 5.0
     },
     {
      "match": "Denver Nuggets @ Portland Trail Blazers",
@@ -3944,8 +4766,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.576026318892756,
-       "detail": "Línea 150.5 · OVER 58% / UNDER 42%",
+       "prob": 0.5857789423660249,
+       "detail": "Línea 149.5 · OVER 59% / UNDER 41%",
        "strong": false
       },
       {
@@ -3956,24 +4778,24 @@
        "strong": false
       },
       {
-       "label": "Total 142.5",
+       "label": "Total 141.5",
        "pick": "OVER",
-       "prob": 0.7831,
-       "detail": "OVER 78% · UNDER 22%",
+       "prob": 0.7975,
+       "detail": "OVER 80% · UNDER 20%",
        "strong": true
       },
       {
-       "label": "Total 144.5",
+       "label": "Total 143.5",
        "pick": "OVER",
-       "prob": 0.7527,
-       "detail": "OVER 75% · UNDER 25%",
+       "prob": 0.7682,
+       "detail": "OVER 77% · UNDER 23%",
        "strong": true
       },
       {
-       "label": "Total 146.5",
+       "label": "Total 145.5",
        "pick": "OVER",
-       "prob": 0.7201,
-       "detail": "OVER 72% · UNDER 28%",
+       "prob": 0.7367,
+       "detail": "OVER 74% · UNDER 26%",
        "strong": true
       },
       {
@@ -5206,24 +6028,21 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 80.4,
+   "elapsed_s": 67.5,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
    "picks_total_brutos": 13,
    "picks_policy": {
-    "mercados_excluidos": [
-     "Spread",
-     "Totales"
-    ],
+    "mercados_excluidos": [],
     "min_prob": {
      "EUR": 0.75,
      "KOR": 0.65,
      "NBA": 0.75,
      "NCAA": 0.75
     },
-    "conservados": 2,
-    "descartados": 11,
+    "conservados": 7,
+    "descartados": 6,
     "descartados_ev_extremo": 0
    }
   },
