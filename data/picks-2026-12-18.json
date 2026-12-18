@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T16:11:44",
- "sports_total": "54 partidos",
+ "generated_at": "2026-12-18T17:20:26",
+ "sports_total": "38 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -1277,7 +1277,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 4.6,
+   "elapsed_s": 9.6,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true
@@ -3528,7 +3528,7 @@
      }
     }
    ],
-   "elapsed_s": 70.3,
+   "elapsed_s": 67.3,
    "sport": "futbol",
    "sport_name": "Fútbol",
    "all_leagues": true,
@@ -3549,7 +3549,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 3,
-   "message": "2 partidos proyectados",
+   "message": "1 partidos proyectados",
    "picks": [
     {
      "match": "Indiana Hoosiers @ BYU Cougars",
@@ -3582,71 +3582,18 @@
      "pick": "ML: HOME (Alabama Crimson Tide)",
      "prob": 0.7762,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": ">=78% · sin cuota",
+     "units": null,
+     "note": null,
      "league_code": "NCAAF",
      "league_label": "NCAAF (College)",
      "odds": null,
      "line": null,
      "edge": null,
      "ev": null,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Alabama Crimson Tide",
-     "away_team": "Cincinnati Bearcats",
-     "home_logo": "data/logos/7003f4c41d839a69.png",
-     "away_logo": "data/logos/d8f094710c808d19.png",
-     "pick_side": "HOME",
-     "crest_team": "Alabama Crimson Tide",
-     "crest_logo": "data/logos/7003f4c41d839a69.png"
+     "estado": "PENDIENTE"
     }
    ],
    "predictions": [
-    {
-     "home": "Alabama Crimson Tide",
-     "away": "Cincinnati Bearcats",
-     "home_logo": "data/logos/7003f4c41d839a69.png",
-     "away_logo": "data/logos/d8f094710c808d19.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAAF",
-     "league_label": "NCAAF (College)",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Alabama Crimson Tide",
-       "prob": 0.7761689196494719,
-       "detail": "Local 78% · Visitante 22%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Cincinnati Bearcats",
-       "prob": 0.5002974182524832,
-       "detail": "Cincinnati Bearcats +11.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.500894061169085,
-       "detail": "Línea 53.1 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 53.1",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
     {
      "home": "BYU Cougars",
      "away": "Indiana Hoosiers",
@@ -3685,6 +3632,50 @@
        "pick": "-",
        "prob": null,
        "detail": "Total 49.8",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Alabama Crimson Tide",
+     "away": "Cincinnati Bearcats",
+     "home_logo": "data/logos/7003f4c41d839a69.png",
+     "away_logo": "data/logos/d8f094710c808d19.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAAF",
+     "league_label": "NCAAF (College)",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Alabama Crimson Tide",
+       "prob": 0.7761689196494719,
+       "detail": "Local 78% · Visitante 22%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Cincinnati Bearcats",
+       "prob": 0.5002974182524832,
+       "detail": "Cincinnati Bearcats +11.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.500894061169085,
+       "detail": "Línea 53.1 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 53.1",
        "strong": false
       }
      ],
@@ -3736,17 +3727,17 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 16.0,
+   "elapsed_s": 14.7,
    "sport": "amfut",
    "sport_name": "NFL/NCAAF",
    "all_leagues": true,
-   "picks_total_brutos": 2,
+   "picks_total_brutos": 1,
    "picks_policy": {
     "mercados_excluidos": [],
     "min_prob": {
      "NCAAF": 0.7
     },
-    "conservados": 2,
+    "conservados": 1,
     "descartados": 0,
     "descartados_ev_extremo": 0
    }
@@ -3757,7 +3748,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 39,
-   "message": "31 partidos proyectados",
+   "message": "29 partidos proyectados",
    "picks": [
     {
      "match": "Grand Canyon Lopes @ Florida Gators",
@@ -4016,8 +4007,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.6201434958086893,
-       "detail": "Línea 212.5 · OVER 62% / UNDER 38%",
+       "prob": 0.6280429373636082,
+       "detail": "Línea 211.5 · OVER 63% / UNDER 37%",
        "strong": false
       },
       {
@@ -4028,24 +4019,24 @@
        "strong": false
       },
       {
-       "label": "Total 204.5",
+       "label": "Total 203.5",
        "pick": "OVER",
-       "prob": 0.8276,
-       "detail": "OVER 83% · UNDER 17%",
+       "prob": 0.838,
+       "detail": "OVER 84% · UNDER 16%",
        "strong": true
       },
       {
-       "label": "Total 206.5",
+       "label": "Total 205.5",
        "pick": "OVER",
-       "prob": 0.8055,
-       "detail": "OVER 81% · UNDER 19%",
+       "prob": 0.8168,
+       "detail": "OVER 82% · UNDER 18%",
        "strong": true
       },
       {
-       "label": "Total 208.5",
+       "label": "Total 207.5",
        "pick": "OVER",
-       "prob": 0.7818,
-       "detail": "OVER 78% · UNDER 22%",
+       "prob": 0.7939,
+       "detail": "OVER 79% · UNDER 21%",
        "strong": true
       },
       {
@@ -4095,8 +4086,8 @@
       {
        "label": "Spread",
        "pick": "Washington Wizards",
-       "prob": 0.5392713154561375,
-       "detail": "Washington Wizards +7.5 · 54%",
+       "prob": 0.5639131579475603,
+       "detail": "Washington Wizards +9.5 · 56%",
        "strong": false
       },
       {
@@ -4135,6 +4126,13 @@
        "strong": true
       },
       {
+       "label": "Spread +17.5",
+       "pick": "LOCAL",
+       "prob": 0.7939,
+       "detail": "Local 79% · Visitante 21%",
+       "strong": true
+      },
+      {
        "label": "Spread +15.5",
        "pick": "LOCAL",
        "prob": 0.7567,
@@ -4146,13 +4144,6 @@
        "pick": "LOCAL",
        "prob": 0.716,
        "detail": "Local 72% · Visitante 28%",
-       "strong": true
-      },
-      {
-       "label": "Spread +11.5",
-       "pick": "LOCAL",
-       "prob": 0.6723,
-       "detail": "Local 67% · Visitante 33%",
        "strong": true
       }
      ],
@@ -4188,8 +4179,8 @@
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5204438610442322,
-       "detail": "Línea 225.5 · OVER 48% / UNDER 52%",
+       "prob": 0.5287326218607724,
+       "detail": "Línea 226.5 · OVER 47% / UNDER 53%",
        "strong": false
       },
       {
@@ -4200,24 +4191,24 @@
        "strong": false
       },
       {
-       "label": "Total 233.5",
+       "label": "Total 234.5",
        "pick": "UNDER",
-       "prob": 0.6684,
-       "detail": "OVER 33% · UNDER 67%",
+       "prob": 0.6834,
+       "detail": "OVER 32% · UNDER 68%",
        "strong": true
       },
       {
-       "label": "Total 231.5",
+       "label": "Total 232.5",
        "pick": "UNDER",
-       "prob": 0.6377,
-       "detail": "OVER 36% · UNDER 64%",
-       "strong": false
+       "prob": 0.6532,
+       "detail": "OVER 35% · UNDER 65%",
+       "strong": true
       },
       {
-       "label": "Total 229.5",
+       "label": "Total 230.5",
        "pick": "UNDER",
-       "prob": 0.6061,
-       "detail": "OVER 39% · UNDER 61%",
+       "prob": 0.622,
+       "detail": "OVER 38% · UNDER 62%",
        "strong": false
       },
       {
@@ -4274,8 +4265,8 @@
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5406804436304959,
-       "detail": "Línea 223.5 · OVER 46% / UNDER 54%",
+       "prob": 0.5489325469884822,
+       "detail": "Línea 224.5 · OVER 45% / UNDER 55%",
        "strong": false
       },
       {
@@ -4286,25 +4277,25 @@
        "strong": false
       },
       {
-       "label": "Total 231.5",
+       "label": "Total 232.5",
        "pick": "UNDER",
-       "prob": 0.7045,
-       "detail": "OVER 30% · UNDER 70%",
+       "prob": 0.7187,
+       "detail": "OVER 28% · UNDER 72%",
        "strong": true
       },
       {
-       "label": "Total 229.5",
+       "label": "Total 230.5",
        "pick": "UNDER",
-       "prob": 0.6751,
-       "detail": "OVER 32% · UNDER 68%",
+       "prob": 0.69,
+       "detail": "OVER 31% · UNDER 69%",
        "strong": true
       },
       {
-       "label": "Total 227.5",
+       "label": "Total 228.5",
        "pick": "UNDER",
-       "prob": 0.6446,
-       "detail": "OVER 36% · UNDER 64%",
-       "strong": false
+       "prob": 0.66,
+       "detail": "OVER 34% · UNDER 66%",
+       "strong": true
       },
       {
        "label": "Spread +20.5",
@@ -4783,15 +4774,15 @@
       {
        "label": "Spread",
        "pick": "Minnesota Timberwolves",
-       "prob": 0.5375653151099442,
-       "detail": "Minnesota Timberwolves -1.5 · 54%",
+       "prob": 0.5251772209427545,
+       "detail": "Minnesota Timberwolves -2.5 · 53%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5320680737248508,
-       "detail": "Línea 224.5 · OVER 47% / UNDER 53%",
+       "prob": 0.5403383931114913,
+       "detail": "Línea 225.5 · OVER 46% / UNDER 54%",
        "strong": false
       },
       {
@@ -4802,46 +4793,46 @@
        "strong": false
       },
       {
-       "label": "Total 232.5",
+       "label": "Total 233.5",
        "pick": "UNDER",
-       "prob": 0.6893,
-       "detail": "OVER 31% · UNDER 69%",
+       "prob": 0.7039,
+       "detail": "OVER 30% · UNDER 70%",
        "strong": true
       },
       {
-       "label": "Total 230.5",
+       "label": "Total 231.5",
        "pick": "UNDER",
-       "prob": 0.6594,
-       "detail": "OVER 34% · UNDER 66%",
+       "prob": 0.6745,
+       "detail": "OVER 33% · UNDER 67%",
        "strong": true
       },
       {
-       "label": "Total 228.5",
+       "label": "Total 229.5",
        "pick": "UNDER",
-       "prob": 0.6283,
-       "detail": "OVER 37% · UNDER 63%",
+       "prob": 0.644,
+       "detail": "OVER 36% · UNDER 64%",
        "strong": false
       },
       {
-       "label": "Spread +6.5",
+       "label": "Spread +5.5",
        "pick": "LOCAL",
-       "prob": 0.754,
-       "detail": "Local 75% · Visitante 25%",
+       "prob": 0.7339,
+       "detail": "Local 73% · Visitante 27%",
        "strong": true
       },
       {
-       "label": "Spread +4.5",
+       "label": "Spread +3.5",
        "pick": "LOCAL",
-       "prob": 0.7131,
-       "detail": "Local 71% · Visitante 29%",
+       "prob": 0.6915,
+       "detail": "Local 69% · Visitante 31%",
        "strong": true
       },
       {
-       "label": "Spread +2.5",
+       "label": "Spread +1.5",
        "pick": "LOCAL",
-       "prob": 0.6692,
-       "detail": "Local 67% · Visitante 33%",
-       "strong": true
+       "prob": 0.6464,
+       "detail": "Local 65% · Visitante 35%",
+       "strong": false
       }
      ],
      "convergence": null,
@@ -4962,8 +4953,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5664550827625039,
-       "detail": "Línea 223.5 · OVER 57% / UNDER 43%",
+       "prob": 0.5582521928520557,
+       "detail": "Línea 224.5 · OVER 56% / UNDER 44%",
        "strong": false
       },
       {
@@ -4974,24 +4965,24 @@
        "strong": false
       },
       {
-       "label": "Total 215.5",
+       "label": "Total 216.5",
        "pick": "OVER",
-       "prob": 0.7479,
-       "detail": "OVER 75% · UNDER 25%",
+       "prob": 0.7344,
+       "detail": "OVER 73% · UNDER 27%",
        "strong": true
       },
       {
-       "label": "Total 217.5",
+       "label": "Total 218.5",
        "pick": "OVER",
-       "prob": 0.7206,
-       "detail": "OVER 72% · UNDER 28%",
+       "prob": 0.7064,
+       "detail": "OVER 71% · UNDER 29%",
        "strong": true
       },
       {
-       "label": "Total 219.5",
+       "label": "Total 220.5",
        "pick": "OVER",
-       "prob": 0.6919,
-       "detail": "OVER 69% · UNDER 31%",
+       "prob": 0.6771,
+       "detail": "OVER 68% · UNDER 32%",
        "strong": true
       },
       {
@@ -5020,178 +5011,6 @@
      "momentum_ok": false
     },
     {
-     "home": "Vanderbilt Commodores",
-     "away": "Southern Indiana Screaming Eagles",
-     "home_logo": "data/logos/ad8a3974442bb05c.png",
-     "away_logo": "data/logos/f3272ed7c8d055e9.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAA",
-     "league_label": "Todas las ligas",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Vanderbilt Commodores",
-       "prob": 0.8245619920683717,
-       "detail": "Local 82% · Visitante 18%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Southern Indiana Screaming Eagles",
-       "prob": 0.6568175973220123,
-       "detail": "Southern Indiana Screaming Eagles +26.5 · 66%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.9707346759141064,
-       "detail": "Línea 67.5 · OVER 97% / UNDER 3%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 143.2",
-       "strong": false
-      },
-      {
-       "label": "Total 59.5",
-       "pick": "OVER",
-       "prob": 1.0,
-       "detail": "OVER 100% · UNDER 0%",
-       "strong": true
-      },
-      {
-       "label": "Total 61.5",
-       "pick": "OVER",
-       "prob": 1.0,
-       "detail": "OVER 100% · UNDER 0%",
-       "strong": true
-      },
-      {
-       "label": "Total 63.5",
-       "pick": "OVER",
-       "prob": 1.0,
-       "detail": "OVER 100% · UNDER 0%",
-       "strong": true
-      },
-      {
-       "label": "Spread +34.5",
-       "pick": "VISITANTE",
-       "prob": 0.8909,
-       "detail": "Local 11% · Visitante 89%",
-       "strong": true
-      },
-      {
-       "label": "Spread +32.5",
-       "pick": "VISITANTE",
-       "prob": 0.8697,
-       "detail": "Local 13% · Visitante 87%",
-       "strong": true
-      },
-      {
-       "label": "Spread +30.5",
-       "pick": "VISITANTE",
-       "prob": 0.846,
-       "detail": "Local 15% · Visitante 85%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Indiana Hoosiers",
-     "away": "Missouri Tigers",
-     "home_logo": "data/logos/82962ae499a15bfb.png",
-     "away_logo": "data/logos/6bc54a9aab3ae740.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAA",
-     "league_label": "Todas las ligas",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Indiana Hoosiers",
-       "prob": 0.8124430153376112,
-       "detail": "Local 81% · Visitante 19%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Indiana Hoosiers",
-       "prob": 0.5320917152007729,
-       "detail": "Indiana Hoosiers -9.5 · 53%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5227028136473492,
-       "detail": "Línea 149.5 · OVER 52% / UNDER 48%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 151.8",
-       "strong": false
-      },
-      {
-       "label": "Total 141.5",
-       "pick": "OVER",
-       "prob": 0.6962,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 143.5",
-       "pick": "OVER",
-       "prob": 0.6604,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Total 145.5",
-       "pick": "OVER",
-       "prob": 0.6231,
-       "detail": "OVER 62% · UNDER 38%",
-       "strong": false
-      },
-      {
-       "label": "Spread -1.5",
-       "pick": "LOCAL",
-       "prob": 0.7206,
-       "detail": "Local 72% · Visitante 28%",
-       "strong": true
-      },
-      {
-       "label": "Spread -3.5",
-       "pick": "LOCAL",
-       "prob": 0.6839,
-       "detail": "Local 68% · Visitante 32%",
-       "strong": true
-      },
-      {
-       "label": "Spread -5.5",
-       "pick": "LOCAL",
-       "prob": 0.6454,
-       "detail": "Local 65% · Visitante 35%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
      "home": "Florida Gators",
      "away": "Grand Canyon Lopes",
      "home_logo": "data/logos/6712a307ddf060ba.png",
@@ -5213,8 +5032,8 @@
       {
        "label": "Spread",
        "pick": "Florida Gators",
-       "prob": 0.5688219612032908,
-       "detail": "Florida Gators -11.5 · 57%",
+       "prob": 0.5583978365427147,
+       "detail": "Florida Gators -12.5 · 56%",
        "strong": false
       },
       {
@@ -5253,24 +5072,196 @@
        "strong": false
       },
       {
-       "label": "Spread -3.5",
+       "label": "Spread -4.5",
        "pick": "LOCAL",
-       "prob": 0.7794,
-       "detail": "Local 78% · Visitante 22%",
+       "prob": 0.7634,
+       "detail": "Local 76% · Visitante 24%",
        "strong": true
       },
       {
-       "label": "Spread -5.5",
+       "label": "Spread -6.5",
        "pick": "LOCAL",
-       "prob": 0.7468,
-       "detail": "Local 75% · Visitante 25%",
+       "prob": 0.7295,
+       "detail": "Local 73% · Visitante 27%",
        "strong": true
       },
       {
-       "label": "Spread -7.5",
+       "label": "Spread -8.5",
        "pick": "LOCAL",
-       "prob": 0.7117,
-       "detail": "Local 71% · Visitante 29%",
+       "prob": 0.6934,
+       "detail": "Local 69% · Visitante 31%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Vanderbilt Commodores",
+     "away": "Southern Indiana Screaming Eagles",
+     "home_logo": "data/logos/ad8a3974442bb05c.png",
+     "away_logo": "data/logos/f3272ed7c8d055e9.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Vanderbilt Commodores",
+       "prob": 0.8245619920683717,
+       "detail": "Local 82% · Visitante 18%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Southern Indiana Screaming Eagles",
+       "prob": 0.8246262885633893,
+       "detail": "Southern Indiana Screaming Eagles +46.5 · 82%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.502729478263533,
+       "detail": "Línea 143.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 143.2",
+       "strong": false
+      },
+      {
+       "label": "Total 151.5",
+       "pick": "UNDER",
+       "prob": 0.6603,
+       "detail": "OVER 34% · UNDER 66%",
+       "strong": true
+      },
+      {
+       "label": "Total 135.5",
+       "pick": "OVER",
+       "prob": 0.6503,
+       "detail": "OVER 65% · UNDER 35%",
+       "strong": true
+      },
+      {
+       "label": "Total 149.5",
+       "pick": "UNDER",
+       "prob": 0.623,
+       "detail": "OVER 38% · UNDER 62%",
+       "strong": false
+      },
+      {
+       "label": "Spread +54.5",
+       "pick": "VISITANTE",
+       "prob": 0.989,
+       "detail": "Local 1% · Visitante 99%",
+       "strong": true
+      },
+      {
+       "label": "Spread +52.5",
+       "pick": "VISITANTE",
+       "prob": 0.9855,
+       "detail": "Local 1% · Visitante 99%",
+       "strong": true
+      },
+      {
+       "label": "Spread +50.5",
+       "pick": "VISITANTE",
+       "prob": 0.9811,
+       "detail": "Local 2% · Visitante 98%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Indiana Hoosiers",
+     "away": "Missouri Tigers",
+     "home_logo": "data/logos/82962ae499a15bfb.png",
+     "away_logo": "data/logos/6bc54a9aab3ae740.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Indiana Hoosiers",
+       "prob": 0.8124430153376112,
+       "detail": "Local 81% · Visitante 19%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Indiana Hoosiers",
+       "prob": 0.5426040502382757,
+       "detail": "Indiana Hoosiers -8.5 · 54%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5227028136473492,
+       "detail": "Línea 149.5 · OVER 52% / UNDER 48%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 151.8",
+       "strong": false
+      },
+      {
+       "label": "Total 141.5",
+       "pick": "OVER",
+       "prob": 0.6962,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 143.5",
+       "pick": "OVER",
+       "prob": 0.6604,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Total 145.5",
+       "pick": "OVER",
+       "prob": 0.6231,
+       "detail": "OVER 62% · UNDER 38%",
+       "strong": false
+      },
+      {
+       "label": "Spread -0.5",
+       "pick": "LOCAL",
+       "prob": 0.7381,
+       "detail": "Local 74% · Visitante 26%",
+       "strong": true
+      },
+      {
+       "label": "Spread -2.5",
+       "pick": "LOCAL",
+       "prob": 0.7025,
+       "detail": "Local 70% · Visitante 30%",
+       "strong": true
+      },
+      {
+       "label": "Spread -4.5",
+       "pick": "LOCAL",
+       "prob": 0.6648,
+       "detail": "Local 66% · Visitante 34%",
        "strong": true
       }
      ],
@@ -5357,178 +5348,6 @@
        "pick": "VISITANTE",
        "prob": 0.7004,
        "detail": "Local 30% · Visitante 70%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Roanne Chorale",
-     "away": "Sluc Nancy Basket",
-     "home_logo": "data/logos/3258af878242f895.png",
-     "away_logo": "data/logos/c22807ecaddf675b.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "FRA",
-     "league_label": "LNB Pro A",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Roanne Chorale",
-       "prob": 0.6211987472406906,
-       "detail": "Local 62% · Visitante 38%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Roanne Chorale",
-       "prob": 0.5,
-       "detail": "Roanne Chorale -4.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 166.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 166.5",
-       "strong": false
-      },
-      {
-       "label": "Total 174.5",
-       "pick": "UNDER",
-       "prob": 0.7031,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 158.5",
-       "pick": "OVER",
-       "prob": 0.7031,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 160.5",
-       "pick": "OVER",
-       "prob": 0.6554,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +3.5",
-       "pick": "LOCAL",
-       "prob": 0.7475,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +12.5",
-       "pick": "VISITANTE",
-       "prob": 0.7475,
-       "detail": "Local 25% · Visitante 75%",
-       "strong": true
-      },
-      {
-       "label": "Spread +10.5",
-       "pick": "VISITANTE",
-       "prob": 0.6915,
-       "detail": "Local 31% · Visitante 69%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Hamburg Towers",
-     "away": "Riesen Ludwigsburg",
-     "home_logo": "data/logos/1688f9a96932c5d4.png",
-     "away_logo": "data/logos/500fb172ee9dde14.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "GER",
-     "league_label": "BBL Alemania",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Hamburg Towers",
-       "prob": 0.502382976901762,
-       "detail": "Local 50% · Visitante 50%",
-       "strong": false
-      },
-      {
-       "label": "Spread",
-       "pick": "Hamburg Towers",
-       "prob": 0.5,
-       "detail": "Hamburg Towers +2.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 177.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 177.5",
-       "strong": false
-      },
-      {
-       "label": "Total 185.5",
-       "pick": "UNDER",
-       "prob": 0.7031,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 169.5",
-       "pick": "OVER",
-       "prob": 0.7031,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 171.5",
-       "pick": "OVER",
-       "prob": 0.6554,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +10.5",
-       "pick": "LOCAL",
-       "prob": 0.7475,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +5.5",
-       "pick": "VISITANTE",
-       "prob": 0.7475,
-       "detail": "Local 25% · Visitante 75%",
-       "strong": true
-      },
-      {
-       "label": "Spread +3.5",
-       "pick": "VISITANTE",
-       "prob": 0.6915,
-       "detail": "Local 31% · Visitante 69%",
        "strong": true
       }
      ],
@@ -6654,6 +6473,178 @@
      "momentum_ok": false
     },
     {
+     "home": "Roanne Chorale",
+     "away": "Sluc Nancy Basket",
+     "home_logo": "data/logos/3258af878242f895.png",
+     "away_logo": "data/logos/c22807ecaddf675b.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Roanne Chorale",
+       "prob": 0.6211987472406906,
+       "detail": "Local 62% · Visitante 38%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Roanne Chorale",
+       "prob": 0.5,
+       "detail": "Roanne Chorale -4.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 166.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 166.5",
+       "strong": false
+      },
+      {
+       "label": "Total 174.5",
+       "pick": "UNDER",
+       "prob": 0.7031,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 158.5",
+       "pick": "OVER",
+       "prob": 0.7031,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 160.5",
+       "pick": "OVER",
+       "prob": 0.6554,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "LOCAL",
+       "prob": 0.7475,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "VISITANTE",
+       "prob": 0.7475,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "VISITANTE",
+       "prob": 0.6915,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Hamburg Towers",
+     "away": "Riesen Ludwigsburg",
+     "home_logo": "data/logos/1688f9a96932c5d4.png",
+     "away_logo": "data/logos/500fb172ee9dde14.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "GER",
+     "league_label": "BBL Alemania",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Hamburg Towers",
+       "prob": 0.502382976901762,
+       "detail": "Local 50% · Visitante 50%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "Hamburg Towers",
+       "prob": 0.5,
+       "detail": "Hamburg Towers +2.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 177.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 177.5",
+       "strong": false
+      },
+      {
+       "label": "Total 185.5",
+       "pick": "UNDER",
+       "prob": 0.7031,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 169.5",
+       "pick": "OVER",
+       "prob": 0.7031,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 171.5",
+       "pick": "OVER",
+       "prob": 0.6554,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "LOCAL",
+       "prob": 0.7475,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +5.5",
+       "pick": "VISITANTE",
+       "prob": 0.7475,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "VISITANTE",
+       "prob": 0.6915,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
      "home": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
      "away": "BESIKTAS FUZUL ISTANBUL",
      "home_logo": "",
@@ -7342,24 +7333,23 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 87.7,
+   "elapsed_s": 94.7,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 22,
+   "picks_total_brutos": 20,
    "picks_policy": {
     "mercados_excluidos": [],
     "min_prob": {
      "ABA": 0.75,
      "CHN": 0.65,
-     "FRA": 0.75,
      "ISR": 0.75,
      "KOR": 0.65,
      "NBA": 0.75,
      "NCAA": 0.75
     },
     "conservados": 6,
-    "descartados": 16,
+    "descartados": 14,
     "descartados_ev_extremo": 1
    }
   },
@@ -7493,7 +7483,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 47,
-   "message": "20 partidos proyectados",
+   "message": "7 partidos proyectados",
    "picks": [
     {
      "match": "AKM-Yunior @ Sputnik",
@@ -7515,28 +7505,17 @@
      "match": "Lowen Frankfurt @ Adler Mannheim",
      "market": "Moneyline",
      "pick": "ML: HOME (Adler Mannheim)",
-     "pick_side": "HOME",
      "prob": 0.8127,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": "EV -4.1% · >=81% · momio 1.1799 · favorito del mercado · sin historico",
+     "units": null,
+     "note": null,
      "league_code": "DEL",
      "league_label": "DEL (Alemania)",
-     "odds": 1.18,
+     "odds": 1.206,
      "line": null,
      "edge": null,
-     "ev": -0.0411,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Adler Mannheim",
-     "away_team": "Lowen Frankfurt",
-     "home_logo": "",
-     "away_logo": "",
-     "crest_team": "Adler Mannheim",
-     "crest_logo": "",
-     "ev_alto": false,
-     "kelly_pct": 0.0
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Kloten @ Ajoie",
@@ -7622,28 +7601,17 @@
      "match": "Krefeld Pinguine @ Augsburger Panther",
      "market": "Spread",
      "pick": "SPREAD: Augsburger Panther +1.5",
-     "pick_side": "HOME",
      "prob": 0.7996,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": "EV -3.2% · >=80% · Augsburger Panther +1.5 · momio 1.2101 · favorito del mercado · sin historico",
+     "units": null,
+     "note": null,
      "league_code": "DEL",
      "league_label": "DEL (Alemania)",
-     "odds": 1.21,
-     "line": 1.5,
+     "odds": 1.19,
+     "line": null,
      "edge": null,
-     "ev": -0.0324,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Augsburger Panther",
-     "away_team": "Krefeld Pinguine",
-     "home_logo": "",
-     "away_logo": "",
-     "crest_team": "Augsburger Panther",
-     "crest_logo": "",
-     "ev_alto": false,
-     "kelly_pct": 0.0
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Chicago Blackhawks @ Ottawa Senators",
@@ -7697,28 +7665,17 @@
      "match": "Schwenninger Wild Wings @ Grizzlys Wolfsburg",
      "market": "Spread",
      "pick": "SPREAD: Grizzlys Wolfsburg +1.5",
-     "pick_side": "HOME",
      "prob": 0.7831,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": "EV -3.7% · >=78% · Grizzlys Wolfsburg +1.5 · momio 1.2299 · favorito del mercado · sin historico",
+     "units": null,
+     "note": null,
      "league_code": "DEL",
      "league_label": "DEL (Alemania)",
-     "odds": 1.23,
-     "line": 1.5,
+     "odds": 1.27,
+     "line": null,
      "edge": null,
-     "ev": -0.0369,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Grizzlys Wolfsburg",
-     "away_team": "Schwenninger Wild Wings",
-     "home_logo": "",
-     "away_logo": "",
-     "crest_team": "Grizzlys Wolfsburg",
-     "crest_logo": "",
-     "ev_alto": false,
-     "kelly_pct": 0.0
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Severstal @ Lada",
@@ -7756,55 +7713,33 @@
      "match": "Nuremberg Ice Tigers @ Eisbaren Berlin",
      "market": "Spread",
      "pick": "SPREAD: Eisbaren Berlin +1.5",
-     "pick_side": "HOME",
      "prob": 0.7699,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": "EV -9.2% · >=77% · Eisbaren Berlin +1.5 · momio 1.1799 · favorito del mercado · sin historico",
+     "units": null,
+     "note": null,
      "league_code": "DEL",
      "league_label": "DEL (Alemania)",
      "odds": 1.18,
-     "line": 1.5,
+     "line": null,
      "edge": null,
-     "ev": -0.0916,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Eisbaren Berlin",
-     "away_team": "Nuremberg Ice Tigers",
-     "home_logo": "",
-     "away_logo": "",
-     "crest_team": "Eisbaren Berlin",
-     "crest_logo": "",
-     "ev_alto": false,
-     "kelly_pct": 0.0
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Pinguins Bremerhaven @ Straubing Tigers",
      "market": "Spread",
      "pick": "SPREAD: Straubing Tigers +1.5",
-     "pick_side": "HOME",
      "prob": 0.7699,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": "EV -9.2% · >=77% · Straubing Tigers +1.5 · momio 1.1799 · favorito del mercado · sin historico",
+     "units": null,
+     "note": null,
      "league_code": "DEL",
      "league_label": "DEL (Alemania)",
-     "odds": 1.18,
-     "line": 1.5,
+     "odds": 1.21,
+     "line": null,
      "edge": null,
-     "ev": -0.0916,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Straubing Tigers",
-     "away_team": "Pinguins Bremerhaven",
-     "home_logo": "",
-     "away_logo": "",
-     "crest_team": "Straubing Tigers",
-     "crest_logo": "",
-     "ev_alto": false,
-     "kelly_pct": 0.0
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "HK Dukla Trencin @ MSHK Zilina",
@@ -7874,28 +7809,17 @@
      "match": "Ambri-Piotta @ Biel",
      "market": "Spread",
      "pick": "SPREAD: Biel +1.5",
-     "pick_side": "HOME",
      "prob": 0.741,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": "EV -3.0% · >=74% · Biel +1.5 · momio 1.3096 · favorito del mercado · sin historico",
+     "units": null,
+     "note": null,
      "league_code": "SUI",
      "league_label": "National League (Suiza)",
      "odds": 1.31,
-     "line": 1.5,
+     "line": null,
      "edge": null,
-     "ev": -0.0296,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Biel",
-     "away_team": "Ambri-Piotta",
-     "home_logo": "",
-     "away_logo": "",
-     "crest_team": "Biel",
-     "crest_logo": "",
-     "ev_alto": false,
-     "kelly_pct": 0.0
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Geneve Servette @ Rapperswil",
@@ -8077,28 +8001,17 @@
      "match": "EV Zug @ Lugano",
      "market": "Spread",
      "pick": "SPREAD: Lugano +1.5",
-     "pick_side": "HOME",
      "prob": 0.7011,
      "tier": "BUENO",
-     "units": "1.0",
-     "note": "EV -4.7% · >=70% · Lugano +1.5 · momio 1.3597 · favorito del mercado · sin historico",
+     "units": null,
+     "note": null,
      "league_code": "SUI",
      "league_label": "National League (Suiza)",
      "odds": 1.36,
-     "line": 1.5,
+     "line": null,
      "edge": null,
-     "ev": -0.0467,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Lugano",
-     "away_team": "EV Zug",
-     "home_logo": "",
-     "away_logo": "",
-     "crest_team": "Lugano",
-     "crest_logo": "",
-     "ev_alto": false,
-     "kelly_pct": 0.0
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Carolina Hurricanes @ Colorado Avalanche",
@@ -8129,6 +8042,307 @@
     }
    ],
    "predictions": [
+    {
+     "home": "Philadelphia Flyers",
+     "away": "Detroit Red Wings",
+     "home_logo": "data/logos/55dbc9f980e172cf.png",
+     "away_logo": "data/logos/50cf6daa5907c9d5.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Philadelphia Flyers",
+       "prob": 0.605,
+       "detail": "Local 60% · Visitante 40% · Elo+ML+Poisson+mercado",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Detroit Red Wings +1.5",
+       "prob": 0.5826,
+       "detail": "Línea +1.5 · Detroit Red Wings 58%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5013,
+       "detail": "Línea 5.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 5.50",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Pittsburgh Penguins",
+     "away": "Seattle Kraken",
+     "home_logo": "data/logos/55f1584c20a3a8d2.png",
+     "away_logo": "data/logos/a710d16844518040.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Pittsburgh Penguins",
+       "prob": 0.5204,
+       "detail": "Local 52% · Visitante 48% · Elo+ML+Poisson+mercado",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Seattle Kraken +1.5",
+       "prob": 0.6,
+       "detail": "Línea +1.5 · Seattle Kraken 60%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5033,
+       "detail": "Línea 6.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "New York Rangers",
+     "away": "Nashville Predators",
+     "home_logo": "data/logos/f9943872b500bcdf.png",
+     "away_logo": "data/logos/cb633d4dab87824e.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Nashville Predators",
+       "prob": 0.5941,
+       "detail": "Local 41% · Visitante 59% · Elo+ML+Poisson+mercado",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "New York Rangers +1.5",
+       "prob": 0.6476,
+       "detail": "Línea +1.5 · New York Rangers 65%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5256,
+       "detail": "Línea 6.5 · OVER 47% / UNDER 53%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Buffalo Sabres",
+     "away": "Montreal Canadiens",
+     "home_logo": "data/logos/ef06ca952ef7b7e7.png",
+     "away_logo": "data/logos/fcb7b25a68c5fffd.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Mercado (devig)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Montreal Canadiens",
+       "prob": 0.5269,
+       "detail": "Local 47% · Visitante 53% · Mercado (devig)",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Buffalo Sabres +1.5",
+       "prob": 0.6891,
+       "detail": "Línea +1.5 · Buffalo Sabres 69%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5071,
+       "detail": "Línea 6.5 · OVER 51% / UNDER 49%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Minnesota Wild",
+     "away": "Anaheim Ducks",
+     "home_logo": "data/logos/a0071fda5804ebe6.png",
+     "away_logo": "data/logos/142be7d840658424.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Minnesota Wild",
+       "prob": 0.6382,
+       "detail": "Local 64% · Visitante 36% · Elo+ML+Poisson+mercado",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Anaheim Ducks +1.5",
+       "prob": 0.6511,
+       "detail": "Línea +1.5 · Anaheim Ducks 65%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5135,
+       "detail": "Línea 6.5 · OVER 49% / UNDER 51%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Colorado Avalanche",
+     "away": "Carolina Hurricanes",
+     "home_logo": "data/logos/0bfa894e069d27e9.png",
+     "away_logo": "data/logos/31a6caae36fc5fb7.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Carolina Hurricanes",
+       "prob": 0.6077,
+       "detail": "Local 39% · Visitante 61% · Elo+ML+Poisson+mercado",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Colorado Avalanche +1.5",
+       "prob": 0.5692,
+       "detail": "Línea +1.5 · Colorado Avalanche 57%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5157,
+       "detail": "Línea 6.5 · OVER 48% / UNDER 52%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Vegas Golden Knights",
+     "away": "New York Islanders",
+     "home_logo": "data/logos/c9cec0d9e75fa987.png",
+     "away_logo": "data/logos/ed1c27269a06ed96.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Vegas Golden Knights",
+       "prob": 0.623,
+       "detail": "Local 62% · Visitante 38% · Elo+ML+Poisson+mercado",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "New York Islanders +1.5",
+       "prob": 0.536,
+       "detail": "Línea +1.5 · New York Islanders 54%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5362,
+       "detail": "Línea 6.5 · OVER 46% / UNDER 54%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
     {
      "home": "Adler Mannheim",
      "away": "Lowen Frankfurt",
@@ -8349,307 +8563,6 @@
       }
      ],
      "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Philadelphia Flyers",
-     "away": "Detroit Red Wings",
-     "home_logo": "data/logos/55dbc9f980e172cf.png",
-     "away_logo": "data/logos/50cf6daa5907c9d5.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NHL",
-     "league_label": "NHL",
-     "context": "Elo+ML+Poisson+mercado",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Philadelphia Flyers",
-       "prob": 0.601,
-       "detail": "Local 60% · Visitante 40% · Elo+ML+Poisson+mercado",
-       "strong": true
-      },
-      {
-       "label": "Puck Line",
-       "pick": "Detroit Red Wings +1.5",
-       "prob": 0.5864,
-       "detail": "Línea +1.5 · Detroit Red Wings 59%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5006,
-       "detail": "Línea 5.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Goles esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 5.50",
-       "strong": false
-      }
-     ],
-     "convergence": true,
-     "momentum_ok": false
-    },
-    {
-     "home": "Pittsburgh Penguins",
-     "away": "Seattle Kraken",
-     "home_logo": "data/logos/55f1584c20a3a8d2.png",
-     "away_logo": "data/logos/a710d16844518040.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NHL",
-     "league_label": "NHL",
-     "context": "Elo+ML+Poisson+mercado",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Pittsburgh Penguins",
-       "prob": 0.5259,
-       "detail": "Local 53% · Visitante 47% · Elo+ML+Poisson+mercado",
-       "strong": false
-      },
-      {
-       "label": "Puck Line",
-       "pick": "Seattle Kraken +1.5",
-       "prob": 0.6012,
-       "detail": "Línea +1.5 · Seattle Kraken 60%",
-       "strong": true
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5014,
-       "detail": "Línea 6.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Goles esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 6.50",
-       "strong": false
-      }
-     ],
-     "convergence": false,
-     "momentum_ok": false
-    },
-    {
-     "home": "New York Rangers",
-     "away": "Nashville Predators",
-     "home_logo": "data/logos/f9943872b500bcdf.png",
-     "away_logo": "data/logos/cb633d4dab87824e.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NHL",
-     "league_label": "NHL",
-     "context": "Elo+ML+Poisson+mercado",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Nashville Predators",
-       "prob": 0.5879,
-       "detail": "Local 41% · Visitante 59% · Elo+ML+Poisson+mercado",
-       "strong": false
-      },
-      {
-       "label": "Puck Line",
-       "pick": "New York Rangers +1.5",
-       "prob": 0.6531,
-       "detail": "Línea +1.5 · New York Rangers 65%",
-       "strong": true
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5246,
-       "detail": "Línea 6.5 · OVER 48% / UNDER 52%",
-       "strong": false
-      },
-      {
-       "label": "Goles esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 6.50",
-       "strong": false
-      }
-     ],
-     "convergence": true,
-     "momentum_ok": false
-    },
-    {
-     "home": "Buffalo Sabres",
-     "away": "Montreal Canadiens",
-     "home_logo": "data/logos/ef06ca952ef7b7e7.png",
-     "away_logo": "data/logos/fcb7b25a68c5fffd.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NHL",
-     "league_label": "NHL",
-     "context": "Mercado (devig)",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Montreal Canadiens",
-       "prob": 0.5291,
-       "detail": "Local 47% · Visitante 53% · Mercado (devig)",
-       "strong": false
-      },
-      {
-       "label": "Puck Line",
-       "pick": "Buffalo Sabres +1.5",
-       "prob": 0.6905,
-       "detail": "Línea +1.5 · Buffalo Sabres 69%",
-       "strong": true
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5047,
-       "detail": "Línea 6.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Minnesota Wild",
-     "away": "Anaheim Ducks",
-     "home_logo": "data/logos/a0071fda5804ebe6.png",
-     "away_logo": "data/logos/142be7d840658424.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NHL",
-     "league_label": "NHL",
-     "context": "Elo+ML+Poisson+mercado",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Minnesota Wild",
-       "prob": 0.6394,
-       "detail": "Local 64% · Visitante 36% · Elo+ML+Poisson+mercado",
-       "strong": true
-      },
-      {
-       "label": "Puck Line",
-       "pick": "Anaheim Ducks +1.5",
-       "prob": 0.6492,
-       "detail": "Línea +1.5 · Anaheim Ducks 65%",
-       "strong": true
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5135,
-       "detail": "Línea 6.5 · OVER 49% / UNDER 51%",
-       "strong": false
-      },
-      {
-       "label": "Goles esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 6.50",
-       "strong": false
-      }
-     ],
-     "convergence": true,
-     "momentum_ok": false
-    },
-    {
-     "home": "Colorado Avalanche",
-     "away": "Carolina Hurricanes",
-     "home_logo": "data/logos/0bfa894e069d27e9.png",
-     "away_logo": "data/logos/31a6caae36fc5fb7.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NHL",
-     "league_label": "NHL",
-     "context": "Elo+ML+Poisson+mercado",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Carolina Hurricanes",
-       "prob": 0.6077,
-       "detail": "Local 39% · Visitante 61% · Elo+ML+Poisson+mercado",
-       "strong": true
-      },
-      {
-       "label": "Puck Line",
-       "pick": "Colorado Avalanche +1.5",
-       "prob": 0.5692,
-       "detail": "Línea +1.5 · Colorado Avalanche 57%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5157,
-       "detail": "Línea 6.5 · OVER 48% / UNDER 52%",
-       "strong": false
-      },
-      {
-       "label": "Goles esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 6.50",
-       "strong": false
-      }
-     ],
-     "convergence": true,
-     "momentum_ok": false
-    },
-    {
-     "home": "Vegas Golden Knights",
-     "away": "New York Islanders",
-     "home_logo": "data/logos/c9cec0d9e75fa987.png",
-     "away_logo": "data/logos/ed1c27269a06ed96.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NHL",
-     "league_label": "NHL",
-     "context": "Elo+ML+Poisson+mercado",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Vegas Golden Knights",
-       "prob": 0.623,
-       "detail": "Local 62% · Visitante 38% · Elo+ML+Poisson+mercado",
-       "strong": true
-      },
-      {
-       "label": "Puck Line",
-       "pick": "New York Islanders +1.5",
-       "prob": 0.536,
-       "detail": "Línea +1.5 · New York Islanders 54%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5362,
-       "detail": "Línea 6.5 · OVER 46% / UNDER 54%",
-       "strong": false
-      },
-      {
-       "label": "Goles esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 6.50",
-       "strong": false
-      }
-     ],
-     "convergence": true,
      "momentum_ok": false
     },
     {
@@ -9981,20 +9894,18 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 16.6,
+   "elapsed_s": 9.6,
    "sport": "hockey",
    "sport_name": "Hockey sobre hielo",
    "all_leagues": true,
-   "picks_total_brutos": 19,
+   "picks_total_brutos": 4,
    "picks_policy": {
     "mercados_excluidos": [],
     "min_prob": {
-     "DEL": 0.7,
-     "NHL": 0.7,
-     "SUI": 0.7
+     "NHL": 0.7
     },
-    "conservados": 8,
-    "descartados": 11,
+    "conservados": 1,
+    "descartados": 3,
     "descartados_ev_extremo": 0
    }
   }
