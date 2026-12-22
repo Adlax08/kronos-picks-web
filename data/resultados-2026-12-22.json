@@ -1,13 +1,13 @@
 {
  "day": "2026-12-22",
- "generated_at": "2026-12-22T16:12:03",
+ "generated_at": "2026-12-22T17:23:54",
  "total": {
-  "ganados": 0,
+  "ganados": 2,
   "perdidos": 0,
   "anulados": 0,
-  "pendientes": 17,
+  "pendientes": 15,
   "n": 17,
-  "win_pct": null
+  "win_pct": 1.0
  },
  "picks": [
   {
@@ -40,7 +40,7 @@
    "prob": 0.8466616958346408,
    "ev": null,
    "tier": "TOP PICK",
-   "estado": "PENDIENTE"
+   "estado": "GANADO"
   },
   {
    "fecha": "2026-12-22",
@@ -101,12 +101,12 @@
    "mercado": "Spread",
    "pick": "SPREAD: New York Islanders +1.5",
    "cuota": 1.375,
-   "prob": 0.771,
-   "ev": 0.0641,
+   "prob": 0.7677,
+   "ev": 0.0712,
    "tier": "MUY BUENO",
    "estado": "PENDIENTE",
    "ev_alto": true,
-   "kelly_pct": 4.01
+   "kelly_pct": 3.71
   },
   {
    "fecha": "2026-12-22",
@@ -183,12 +183,12 @@
    "mercado": "Spread",
    "pick": "SPREAD: Seattle Kraken +1.5",
    "cuota": 1.429,
-   "prob": 0.7338,
-   "ev": 0.0783,
+   "prob": 0.7318,
+   "ev": 0.082,
    "tier": "MUY BUENO",
    "estado": "PENDIENTE",
    "ev_alto": true,
-   "kelly_pct": 2.83
+   "kelly_pct": 2.67
   },
   {
    "fecha": "2026-12-22",
@@ -220,7 +220,25 @@
    "prob": 0.713353801468376,
    "ev": null,
    "tier": "TOP PICK",
-   "estado": "PENDIENTE"
+   "estado": "GANADO"
+  },
+  {
+   "fecha": "2026-12-22",
+   "deporte": "hockey",
+   "liga": "NHL",
+   "liga_nombre": "NHL",
+   "local": "Dallas Stars",
+   "visitante": "Calgary Flames",
+   "partido": "Calgary Flames @ Dallas Stars",
+   "mercado": "ML",
+   "pick": "ML: HOME (Dallas Stars)",
+   "cuota": 1.418,
+   "prob": 0.7128,
+   "ev": 0.02,
+   "tier": "TOP PICK",
+   "estado": "PENDIENTE",
+   "ev_alto": false,
+   "kelly_pct": 0.64
   },
   {
    "fecha": "2026-12-22",
@@ -234,44 +252,8 @@
    "pick": "ML: AWAY (Toronto Raptors)",
    "cuota": 1.99,
    "prob": 0.7093,
-   "ev": 0.4116,
+   "ev": 0.3208,
    "tier": "TOP PICK",
-   "estado": "PENDIENTE",
-   "ev_alto": true,
-   "kelly_pct": 5.0
-  },
-  {
-   "fecha": "2026-12-22",
-   "deporte": "hockey",
-   "liga": "NHL",
-   "liga_nombre": "NHL",
-   "local": "Dallas Stars",
-   "visitante": "Calgary Flames",
-   "partido": "Calgary Flames @ Dallas Stars",
-   "mercado": "ML",
-   "pick": "ML: HOME (Dallas Stars)",
-   "cuota": 1.418,
-   "prob": 0.7089,
-   "ev": 0.0268,
-   "tier": "TOP PICK",
-   "estado": "PENDIENTE",
-   "ev_alto": false,
-   "kelly_pct": 0.31
-  },
-  {
-   "fecha": "2026-12-22",
-   "deporte": "hockey",
-   "liga": "NHL",
-   "liga_nombre": "NHL",
-   "local": "Tampa Bay Lightning",
-   "visitante": "St. Louis Blues",
-   "partido": "St. Louis Blues @ Tampa Bay Lightning",
-   "mercado": "Spread",
-   "pick": "SPREAD: St. Louis Blues +1.5",
-   "cuota": 1.752,
-   "prob": 0.6941,
-   "ev": 0.2082,
-   "tier": "BUENO",
    "estado": "PENDIENTE",
    "ev_alto": true,
    "kelly_pct": 5.0
@@ -287,9 +269,27 @@
    "mercado": "ML",
    "pick": "ML: AWAY (New Jersey Devils)",
    "cuota": 1.649,
-   "prob": 0.6937,
-   "ev": 0.1788,
+   "prob": 0.6995,
+   "ev": 0.1628,
    "tier": "MUY BUENO",
+   "estado": "PENDIENTE",
+   "ev_alto": true,
+   "kelly_pct": 5.0
+  },
+  {
+   "fecha": "2026-12-22",
+   "deporte": "hockey",
+   "liga": "NHL",
+   "liga_nombre": "NHL",
+   "local": "Tampa Bay Lightning",
+   "visitante": "St. Louis Blues",
+   "partido": "St. Louis Blues @ Tampa Bay Lightning",
+   "mercado": "Spread",
+   "pick": "SPREAD: St. Louis Blues +1.5",
+   "cuota": 1.752,
+   "prob": 0.6937,
+   "ev": 0.2114,
+   "tier": "BUENO",
    "estado": "PENDIENTE",
    "ev_alto": true,
    "kelly_pct": 5.0
