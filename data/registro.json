@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T16:11:50",
+ "generated_at": "2026-12-23T17:23:07",
  "days": 30,
  "solo_verificables": true,
  "total": {
-  "ganados": 305,
-  "perdidos": 103,
+  "ganados": 308,
+  "perdidos": 106,
   "anulados": 1,
-  "pendientes": 619,
-  "n": 1028,
-  "win_pct": 0.748
+  "pendientes": 621,
+  "n": 1036,
+  "win_pct": 0.744
  },
  "by_sport": {
   "amfut": {
@@ -20,28 +20,28 @@
    "win_pct": 0.667
   },
   "basquet": {
-   "ganados": 58,
-   "perdidos": 17,
+   "ganados": 59,
+   "perdidos": 18,
    "anulados": 0,
    "pendientes": 9,
-   "n": 84,
-   "win_pct": 0.773
+   "n": 86,
+   "win_pct": 0.766
   },
   "futbol": {
-   "ganados": 222,
-   "perdidos": 70,
+   "ganados": 224,
+   "perdidos": 71,
    "anulados": 0,
-   "pendientes": 380,
+   "pendientes": 377,
    "n": 672,
-   "win_pct": 0.76
+   "win_pct": 0.759
   },
   "hockey": {
    "ganados": 11,
-   "perdidos": 5,
+   "perdidos": 6,
    "anulados": 0,
-   "pendientes": 57,
-   "n": 73,
-   "win_pct": 0.688
+   "pendientes": 62,
+   "n": 79,
+   "win_pct": 0.647
   },
   "tenis": {
    "ganados": 4,
@@ -16985,7 +16985,7 @@
    "prob": 0.7922509784794499,
    "ev": null,
    "tier": "MUY BUENO",
-   "estado": "PENDIENTE"
+   "estado": "PERDIDO"
   },
   {
    "fecha": "2026-12-22",
@@ -17017,7 +17017,7 @@
    "prob": 0.7814530243637676,
    "ev": null,
    "tier": "TOP PICK",
-   "estado": "PENDIENTE"
+   "estado": "GANADO"
   },
   {
    "fecha": "2026-12-22",
@@ -17115,7 +17115,7 @@
    "prob": 0.7396,
    "ev": 0.0669,
    "tier": "MUY BUENO",
-   "estado": "PENDIENTE",
+   "estado": "PERDIDO",
    "ev_alto": true,
    "kelly_pct": 3.32
   },
@@ -17133,7 +17133,7 @@
    "prob": 0.7235726751036735,
    "ev": null,
    "tier": "TOP PICK",
-   "estado": "PENDIENTE"
+   "estado": "GANADO"
   },
   {
    "fecha": "2026-12-22",
@@ -17183,7 +17183,7 @@
    "prob": 0.7093,
    "ev": 0.2955,
    "tier": "TOP PICK",
-   "estado": "PENDIENTE",
+   "estado": "PERDIDO",
    "ev_alto": true,
    "kelly_pct": 5.0
   },
@@ -17220,6 +17220,24 @@
    "ev": 0.2114,
    "tier": "BUENO",
    "estado": "PENDIENTE",
+   "ev_alto": true,
+   "kelly_pct": 5.0
+  },
+  {
+   "fecha": "2026-12-23",
+   "deporte": "basquet",
+   "liga": "NCAA",
+   "liga_nombre": "Todas las ligas",
+   "local": "UConn Huskies",
+   "visitante": "Georgetown Hoyas",
+   "partido": "Georgetown Hoyas @ UConn Huskies",
+   "mercado": "ML",
+   "pick": "ML: HOME (UConn Huskies)",
+   "cuota": 1.102,
+   "prob": 0.9624,
+   "ev": 0.0647,
+   "tier": "TOP PICK",
+   "estado": "GANADO",
    "ev_alto": true,
    "kelly_pct": 5.0
   },
@@ -17431,6 +17449,120 @@
    "prob": 0.706,
    "ev": null,
    "tier": "BUENO",
+   "estado": "PENDIENTE"
+  },
+  {
+   "fecha": "2026-12-23",
+   "deporte": "basquet",
+   "liga": "NBA",
+   "liga_nombre": "NBA",
+   "local": "Washington Wizards",
+   "visitante": "Cleveland Cavaliers",
+   "partido": "Cleveland Cavaliers @ Washington Wizards",
+   "mercado": "Spread",
+   "pick": "SPREAD: Washington Wizards +10.5",
+   "cuota": 1.909,
+   "prob": 0.6611,
+   "ev": 0.262,
+   "tier": "MUY BUENO",
+   "estado": "PENDIENTE",
+   "ev_alto": true,
+   "kelly_pct": 5.0
+  },
+  {
+   "fecha": "2026-12-24",
+   "deporte": "hockey",
+   "liga": "KHL",
+   "liga_nombre": "KHL (Rusia)",
+   "local": "Lada",
+   "visitante": "Avtomobilist",
+   "partido": "Avtomobilist @ Lada",
+   "mercado": "ML",
+   "pick": "ML: AWAY (Avtomobilist)",
+   "cuota": null,
+   "prob": 0.8338,
+   "ev": null,
+   "tier": "TOP PICK",
+   "estado": "PENDIENTE"
+  },
+  {
+   "fecha": "2026-12-24",
+   "deporte": "hockey",
+   "liga": "KHL",
+   "liga_nombre": "KHL (Rusia)",
+   "local": "Dragons",
+   "visitante": "Dynamo Msk",
+   "partido": "Dynamo Msk @ Dragons",
+   "mercado": "ML",
+   "pick": "ML: AWAY (Dynamo Msk)",
+   "cuota": null,
+   "prob": 0.8338,
+   "ev": null,
+   "tier": "TOP PICK",
+   "estado": "PENDIENTE"
+  },
+  {
+   "fecha": "2026-12-24",
+   "deporte": "hockey",
+   "liga": "MHL",
+   "liga_nombre": "MHL (Rusia juvenil)",
+   "local": "Sibirskie Snaipery",
+   "visitante": "JHC Molot",
+   "partido": "JHC Molot @ Sibirskie Snaipery",
+   "mercado": "ML",
+   "pick": "ML: HOME (Sibirskie Snaipery)",
+   "cuota": null,
+   "prob": 0.8097,
+   "ev": null,
+   "tier": "TOP PICK",
+   "estado": "PENDIENTE"
+  },
+  {
+   "fecha": "2026-12-24",
+   "deporte": "hockey",
+   "liga": "KHL",
+   "liga_nombre": "KHL (Rusia)",
+   "local": "Lokomotiv",
+   "visitante": "CSKA",
+   "partido": "CSKA @ Lokomotiv",
+   "mercado": "Spread",
+   "pick": "SPREAD: CSKA +1.5",
+   "cuota": null,
+   "prob": 0.7663,
+   "ev": null,
+   "tier": "MUY BUENO",
+   "estado": "PENDIENTE"
+  },
+  {
+   "fecha": "2026-12-24",
+   "deporte": "hockey",
+   "liga": "MHL",
+   "liga_nombre": "MHL (Rusia juvenil)",
+   "local": "Kuznetskie Medvedi",
+   "visitante": "Sputnik",
+   "partido": "Sputnik @ Kuznetskie Medvedi",
+   "mercado": "ML",
+   "pick": "ML: HOME (Kuznetskie Medvedi)",
+   "cuota": null,
+   "prob": 0.7627,
+   "ev": null,
+   "tier": "TOP PICK",
+   "estado": "PENDIENTE"
+  },
+  {
+   "fecha": "2026-12-24",
+   "deporte": "hockey",
+   "liga": "MHL",
+   "liga_nombre": "MHL (Rusia juvenil)",
+   "local": "SKA-1946",
+   "visitante": "JHC Dynamo M",
+   "partido": "JHC Dynamo M @ SKA-1946",
+   "mercado": "ML",
+   "pick": "ML: HOME (SKA-1946)",
+   "cuota": null,
+   "prob": 0.7611,
+   "ev": null,
+   "tier": "TOP PICK",
    "estado": "PENDIENTE"
   }
  ]

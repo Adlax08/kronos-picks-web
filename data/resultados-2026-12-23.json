@@ -1,15 +1,33 @@
 {
  "day": "2026-12-23",
- "generated_at": "2026-12-23T16:11:50",
+ "generated_at": "2026-12-23T17:23:07",
  "total": {
-  "ganados": 0,
+  "ganados": 1,
   "perdidos": 0,
   "anulados": 0,
-  "pendientes": 13,
-  "n": 13,
-  "win_pct": null
+  "pendientes": 14,
+  "n": 15,
+  "win_pct": 1.0
  },
  "picks": [
+  {
+   "fecha": "2026-12-23",
+   "deporte": "basquet",
+   "liga": "NCAA",
+   "liga_nombre": "Todas las ligas",
+   "local": "UConn Huskies",
+   "visitante": "Georgetown Hoyas",
+   "partido": "Georgetown Hoyas @ UConn Huskies",
+   "mercado": "ML",
+   "pick": "ML: HOME (UConn Huskies)",
+   "cuota": 1.102,
+   "prob": 0.9624,
+   "ev": 0.0647,
+   "tier": "TOP PICK",
+   "estado": "GANADO",
+   "ev_alto": true,
+   "kelly_pct": 5.0
+  },
   {
    "fecha": "2026-12-23",
    "deporte": "hockey",
@@ -219,6 +237,24 @@
    "ev": null,
    "tier": "BUENO",
    "estado": "PENDIENTE"
+  },
+  {
+   "fecha": "2026-12-23",
+   "deporte": "basquet",
+   "liga": "NBA",
+   "liga_nombre": "NBA",
+   "local": "Washington Wizards",
+   "visitante": "Cleveland Cavaliers",
+   "partido": "Cleveland Cavaliers @ Washington Wizards",
+   "mercado": "Spread",
+   "pick": "SPREAD: Washington Wizards +10.5",
+   "cuota": 1.909,
+   "prob": 0.6611,
+   "ev": 0.262,
+   "tier": "MUY BUENO",
+   "estado": "PENDIENTE",
+   "ev_alto": true,
+   "kelly_pct": 5.0
   }
  ]
 }
