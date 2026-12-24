@@ -1,13 +1,13 @@
 {
  "day": "2026-12-23",
- "generated_at": "2026-12-24T16:11:19",
+ "generated_at": "2026-12-24T17:23:12",
  "total": {
-  "ganados": 1,
-  "perdidos": 0,
+  "ganados": 4,
+  "perdidos": 1,
   "anulados": 0,
-  "pendientes": 16,
-  "n": 17,
-  "win_pct": 1.0
+  "pendientes": 13,
+  "n": 18,
+  "win_pct": 0.8
  },
  "picks": [
   {
@@ -23,6 +23,24 @@
    "cuota": 1.102,
    "prob": 0.9624,
    "ev": 0.0647,
+   "tier": "TOP PICK",
+   "estado": "GANADO",
+   "ev_alto": true,
+   "kelly_pct": 5.0
+  },
+  {
+   "fecha": "2026-12-23",
+   "deporte": "basquet",
+   "liga": "NCAA",
+   "liga_nombre": "Todas las ligas",
+   "local": "Seton Hall Pirates",
+   "visitante": "St. John's Red Storm",
+   "partido": "St. John's Red Storm @ Seton Hall Pirates",
+   "mercado": "ML",
+   "pick": "ML: AWAY (St. John's Red Storm)",
+   "cuota": 1.325,
+   "prob": 0.918,
+   "ev": 0.181,
    "tier": "TOP PICK",
    "estado": "GANADO",
    "ev_alto": true,
@@ -170,7 +188,7 @@
    "prob": 0.7723,
    "ev": 0.0584,
    "tier": "TOP PICK",
-   "estado": "PENDIENTE",
+   "estado": "GANADO",
    "ev_alto": true,
    "kelly_pct": 3.92
   },
@@ -236,7 +254,7 @@
    "prob": 0.7314,
    "ev": 0.172,
    "tier": "TOP PICK",
-   "estado": "PENDIENTE",
+   "estado": "PERDIDO",
    "ev_alto": true,
    "kelly_pct": 5.0
   },
@@ -288,7 +306,7 @@
    "prob": 0.6503,
    "ev": 0.1284,
    "tier": "MUY BUENO",
-   "estado": "PENDIENTE",
+   "estado": "GANADO",
    "ev_alto": true,
    "kelly_pct": 4.36
   }

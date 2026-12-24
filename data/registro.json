@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T16:11:19",
+ "generated_at": "2026-12-24T17:23:12",
  "days": 30,
  "solo_verificables": true,
  "total": {
-  "ganados": 302,
-  "perdidos": 105,
+  "ganados": 305,
+  "perdidos": 106,
   "anulados": 1,
-  "pendientes": 623,
-  "n": 1031,
+  "pendientes": 624,
+  "n": 1036,
   "win_pct": 0.742
  },
  "by_sport": {
@@ -20,12 +20,12 @@
    "win_pct": 0.714
   },
   "basquet": {
-   "ganados": 56,
-   "perdidos": 18,
+   "ganados": 59,
+   "perdidos": 19,
    "anulados": 0,
-   "pendientes": 11,
-   "n": 85,
-   "win_pct": 0.757
+   "pendientes": 9,
+   "n": 87,
+   "win_pct": 0.756
   },
   "futbol": {
    "ganados": 221,
@@ -39,8 +39,8 @@
    "ganados": 11,
    "perdidos": 6,
    "anulados": 0,
-   "pendientes": 62,
-   "n": 79,
+   "pendientes": 65,
+   "n": 82,
    "win_pct": 0.647
   },
   "tenis": {
@@ -17125,6 +17125,24 @@
   },
   {
    "fecha": "2026-12-23",
+   "deporte": "basquet",
+   "liga": "NCAA",
+   "liga_nombre": "Todas las ligas",
+   "local": "Seton Hall Pirates",
+   "visitante": "St. John's Red Storm",
+   "partido": "St. John's Red Storm @ Seton Hall Pirates",
+   "mercado": "ML",
+   "pick": "ML: AWAY (St. John's Red Storm)",
+   "cuota": 1.325,
+   "prob": 0.918,
+   "ev": 0.181,
+   "tier": "TOP PICK",
+   "estado": "GANADO",
+   "ev_alto": true,
+   "kelly_pct": 5.0
+  },
+  {
+   "fecha": "2026-12-23",
    "deporte": "hockey",
    "liga": "KHL",
    "liga_nombre": "KHL (Rusia)",
@@ -17265,7 +17283,7 @@
    "prob": 0.7723,
    "ev": 0.0584,
    "tier": "TOP PICK",
-   "estado": "PENDIENTE",
+   "estado": "GANADO",
    "ev_alto": true,
    "kelly_pct": 3.92
   },
@@ -17331,7 +17349,7 @@
    "prob": 0.7314,
    "ev": 0.172,
    "tier": "TOP PICK",
-   "estado": "PENDIENTE",
+   "estado": "PERDIDO",
    "ev_alto": true,
    "kelly_pct": 5.0
   },
@@ -17383,7 +17401,7 @@
    "prob": 0.6503,
    "ev": 0.1284,
    "tier": "MUY BUENO",
-   "estado": "PENDIENTE",
+   "estado": "GANADO",
    "ev_alto": true,
    "kelly_pct": 4.36
   },
@@ -17482,6 +17500,72 @@
    "ev": null,
    "tier": "TOP PICK",
    "estado": "PENDIENTE"
+  },
+  {
+   "fecha": "2026-12-25",
+   "deporte": "hockey",
+   "liga": "MHL",
+   "liga_nombre": "MHL (Rusia juvenil)",
+   "local": "Red machine Yunior",
+   "visitante": "Almaz",
+   "partido": "Almaz @ Red machine Yunior",
+   "mercado": "ML",
+   "pick": "ML: AWAY (Almaz)",
+   "cuota": null,
+   "prob": 0.8413,
+   "ev": null,
+   "tier": "TOP PICK",
+   "estado": "PENDIENTE"
+  },
+  {
+   "fecha": "2026-12-25",
+   "deporte": "hockey",
+   "liga": "KHL",
+   "liga_nombre": "KHL (Rusia)",
+   "local": "Barys",
+   "visitante": "Traktor",
+   "partido": "Traktor @ Barys",
+   "mercado": "ML",
+   "pick": "ML: AWAY (Traktor)",
+   "cuota": null,
+   "prob": 0.824,
+   "ev": null,
+   "tier": "TOP PICK",
+   "estado": "PENDIENTE"
+  },
+  {
+   "fecha": "2026-12-25",
+   "deporte": "hockey",
+   "liga": "MHL",
+   "liga_nombre": "MHL (Rusia juvenil)",
+   "local": "Tolpar",
+   "visitante": "Dinamo-Shinnik",
+   "partido": "Dinamo-Shinnik @ Tolpar",
+   "mercado": "ML",
+   "pick": "ML: HOME (Tolpar)",
+   "cuota": null,
+   "prob": 0.7793,
+   "ev": null,
+   "tier": "TOP PICK",
+   "estado": "PENDIENTE"
+  },
+  {
+   "fecha": "2026-12-25",
+   "deporte": "basquet",
+   "liga": "NBA",
+   "liga_nombre": "NBA",
+   "local": "Los Angeles Lakers",
+   "visitante": "Philadelphia 76ers",
+   "partido": "Philadelphia 76ers @ Los Angeles Lakers",
+   "mercado": "ML",
+   "pick": "ML: HOME (Los Angeles Lakers)",
+   "cuota": 1.671,
+   "prob": 0.6873,
+   "ev": 0.1486,
+   "tier": "MUY BUENO",
+   "estado": "PENDIENTE",
+   "ev_alto": true,
+   "kelly_pct": 5.0
   }
  ]
 }
