@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T17:17:10",
- "sports_total": "27 partidos",
+ "generated_at": "2026-12-23T20:11:47",
+ "sports_total": "25 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -359,7 +359,7 @@
    "message": "ATP: sin partidos pendientes · WTA: sin partidos pendientes · CHALLENGER: sin partidos pendientes",
    "picks": [],
    "predictions": [],
-   "elapsed_s": 70.0,
+   "elapsed_s": 71.5,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true
@@ -432,7 +432,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 15.2,
+   "elapsed_s": 14.4,
    "sport": "amfut",
    "sport_name": "NFL/NCAAF",
    "all_leagues": true
@@ -443,7 +443,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 33,
-   "message": "26 partidos proyectados",
+   "message": "24 partidos proyectados",
    "picks": [
     {
      "match": "Georgetown Hoyas @ UConn Huskies",
@@ -465,7 +465,7 @@
      "match": "St. John's Red Storm @ Seton Hall Pirates",
      "market": "Moneyline",
      "pick": "ML: AWAY (St. John's Red Storm)",
-     "prob": 0.9181,
+     "prob": 0.918,
      "tier": "TOP PICK",
      "units": "2.0",
      "note": ">=92% · momio 1.28653 · EV +18.1%",
@@ -474,7 +474,7 @@
      "odds": 1.287,
      "line": null,
      "edge": null,
-     "ev": 0.1811,
+     "ev": 0.181,
      "convergence": true,
      "odds_provider": "",
      "odds_checked_at": "",
@@ -521,19 +521,46 @@
      "estado": "PENDIENTE"
     },
     {
+     "match": "Dallas Mavericks @ Sacramento Kings",
+     "market": "Moneyline",
+     "pick": "ML: AWAY (Dallas Mavericks)",
+     "prob": 0.7723,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=77% · momio 1.37037 · EV +5.8%",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "odds": 1.37,
+     "line": null,
+     "edge": null,
+     "ev": 0.0584,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Sacramento Kings",
+     "away_team": "Dallas Mavericks",
+     "home_logo": "data/logos/11548867a1486368.png",
+     "away_logo": "data/logos/0c8e5563b51acd1e.png",
+     "pick_side": "AWAY",
+     "crest_team": "Dallas Mavericks",
+     "crest_logo": "data/logos/0c8e5563b51acd1e.png",
+     "ev_alto": true,
+     "kelly_pct": 3.92
+    },
+    {
      "match": "Charlotte Hornets @ Orlando Magic",
      "market": "Moneyline",
      "pick": "ML: HOME (Orlando Magic)",
-     "prob": 0.7134,
+     "prob": 0.7314,
      "tier": "TOP PICK",
      "units": "2.0",
-     "note": ">=71% · momio 1.60241 · EV +14.3%",
+     "note": ">=73% · momio 1.60241 · EV +17.2%",
      "league_code": "NBA",
      "league_label": "NBA",
      "odds": 1.602,
      "line": null,
      "edge": null,
-     "ev": 0.1431,
+     "ev": 0.172,
      "convergence": true,
      "odds_provider": "",
      "odds_checked_at": "",
@@ -553,26 +580,42 @@
      "pick": "SPREAD: Washington Wizards +10.5",
      "prob": 0.6611,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": ">=66% · Washington Wizards +10.5 · momio 1.90909 · EV +26.2%",
+     "units": null,
+     "note": null,
      "league_code": "NBA",
      "league_label": "NBA",
      "odds": 1.909,
-     "line": 10.5,
+     "line": null,
      "edge": null,
-     "ev": 0.262,
+     "ev": null,
+     "estado": "PENDIENTE"
+    },
+    {
+     "match": "Oklahoma City Thunder @ New Orleans Pelicans",
+     "market": "Moneyline",
+     "pick": "ML: AWAY (Oklahoma City Thunder)",
+     "prob": 0.6503,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": ">=65% · momio 1.73529 · EV +12.8%",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "odds": 1.735,
+     "line": null,
+     "edge": null,
+     "ev": 0.1284,
      "convergence": true,
      "odds_provider": "",
      "odds_checked_at": "",
-     "home_team": "Washington Wizards",
-     "away_team": "Cleveland Cavaliers",
-     "home_logo": "data/logos/a49d3ec9895ef73a.png",
-     "away_logo": "data/logos/a94089157df94e07.png",
-     "pick_side": "HOME",
-     "crest_team": "Washington Wizards",
-     "crest_logo": "data/logos/a49d3ec9895ef73a.png",
+     "home_team": "New Orleans Pelicans",
+     "away_team": "Oklahoma City Thunder",
+     "home_logo": "data/logos/3fdc0bc3d8301751.png",
+     "away_logo": "data/logos/1e6beb962760cb41.png",
+     "pick_side": "AWAY",
+     "crest_team": "Oklahoma City Thunder",
+     "crest_logo": "data/logos/1e6beb962760cb41.png",
      "ev_alto": true,
-     "kelly_pct": 5.0
+     "kelly_pct": 4.36
     }
    ],
    "predictions": [
@@ -591,21 +634,21 @@
       {
        "label": "Moneyline",
        "pick": "Atlanta Hawks",
-       "prob": 0.5264754443542125,
-       "detail": "Local 53% · Visitante 47%",
+       "prob": 0.537068387291715,
+       "detail": "Local 54% · Visitante 46%",
        "strong": false
       },
       {
        "label": "Spread",
-       "pick": "Detroit Pistons",
-       "prob": 0.5062218196951688,
-       "detail": "Detroit Pistons +2.5 · 51%",
+       "pick": "Atlanta Hawks",
+       "prob": 0.5054326029945462,
+       "detail": "Atlanta Hawks -2.5 · 51%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5317205025365178,
+       "prob": 0.5284823374702844,
        "detail": "Línea 219.5 · OVER 47% / UNDER 53%",
        "strong": false
       },
@@ -613,49 +656,49 @@
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 215.7",
+       "detail": "Total 216.1",
        "strong": false
       },
       {
        "label": "Total 227.5",
        "pick": "UNDER",
-       "prob": 0.6889,
-       "detail": "OVER 31% · UNDER 69%",
+       "prob": 0.6832,
+       "detail": "OVER 32% · UNDER 68%",
        "strong": true
       },
       {
        "label": "Total 225.5",
        "pick": "UNDER",
-       "prob": 0.6588,
-       "detail": "OVER 34% · UNDER 66%",
+       "prob": 0.6529,
+       "detail": "OVER 35% · UNDER 65%",
        "strong": true
       },
       {
        "label": "Total 223.5",
        "pick": "UNDER",
-       "prob": 0.6278,
-       "detail": "OVER 37% · UNDER 63%",
+       "prob": 0.6216,
+       "detail": "OVER 38% · UNDER 62%",
        "strong": false
-      },
-      {
-       "label": "Spread +10.5",
-       "pick": "VISITANTE",
-       "prob": 0.702,
-       "detail": "Local 30% · Visitante 70%",
-       "strong": true
       },
       {
        "label": "Spread +5.5",
        "pick": "LOCAL",
-       "prob": 0.68,
-       "detail": "Local 68% · Visitante 32%",
+       "prob": 0.7006,
+       "detail": "Local 70% · Visitante 30%",
        "strong": true
       },
       {
-       "label": "Spread +8.5",
+       "label": "Spread +10.5",
        "pick": "VISITANTE",
-       "prob": 0.6574,
-       "detail": "Local 34% · Visitante 66%",
+       "prob": 0.6814,
+       "detail": "Local 32% · Visitante 68%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "LOCAL",
+       "prob": 0.6559,
+       "detail": "Local 66% · Visitante 34%",
        "strong": true
       }
      ],
@@ -677,70 +720,70 @@
       {
        "label": "Moneyline",
        "pick": "Orlando Magic",
-       "prob": 0.713360625609483,
-       "detail": "Local 71% · Visitante 29%",
+       "prob": 0.7313904575070329,
+       "detail": "Local 73% · Visitante 27%",
        "strong": true
       },
       {
        "label": "Spread",
        "pick": "Orlando Magic",
-       "prob": 0.5639071304279335,
-       "detail": "Orlando Magic -3.5 · 56%",
+       "prob": 0.5652839873836208,
+       "detail": "Orlando Magic -3.5 · 57%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.576940007570415,
-       "detail": "Línea 209.5 · OVER 58% / UNDER 42%",
+       "prob": 0.5830058453246663,
+       "detail": "Línea 207.5 · OVER 58% / UNDER 42%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 218.8",
+       "detail": "Total 217.5",
        "strong": false
+      },
+      {
+       "label": "Total 199.5",
+       "pick": "OVER",
+       "prob": 0.7743,
+       "detail": "OVER 77% · UNDER 23%",
+       "strong": true
       },
       {
        "label": "Total 201.5",
        "pick": "OVER",
-       "prob": 0.7647,
-       "detail": "OVER 76% · UNDER 24%",
+       "prob": 0.7484,
+       "detail": "OVER 75% · UNDER 25%",
        "strong": true
       },
       {
        "label": "Total 203.5",
        "pick": "OVER",
-       "prob": 0.7383,
-       "detail": "OVER 74% · UNDER 26%",
-       "strong": true
-      },
-      {
-       "label": "Total 205.5",
-       "pick": "OVER",
-       "prob": 0.7105,
-       "detail": "OVER 71% · UNDER 29%",
+       "prob": 0.7211,
+       "detail": "OVER 72% · UNDER 28%",
        "strong": true
       },
       {
        "label": "Spread +4.5",
        "pick": "LOCAL",
-       "prob": 0.7941,
-       "detail": "Local 79% · Visitante 21%",
+       "prob": 0.7961,
+       "detail": "Local 80% · Visitante 20%",
        "strong": true
       },
       {
        "label": "Spread +2.5",
        "pick": "LOCAL",
-       "prob": 0.7568,
+       "prob": 0.759,
        "detail": "Local 76% · Visitante 24%",
        "strong": true
       },
       {
        "label": "Spread +0.5",
        "pick": "LOCAL",
-       "prob": 0.7161,
+       "prob": 0.7184,
        "detail": "Local 72% · Visitante 28%",
        "strong": true
       }
@@ -763,21 +806,21 @@
       {
        "label": "Moneyline",
        "pick": "Cleveland Cavaliers",
-       "prob": 0.5005788454176046,
-       "detail": "Local 50% · Visitante 50%",
+       "prob": 0.5134900127765336,
+       "detail": "Local 49% · Visitante 51%",
        "strong": false
       },
       {
        "label": "Spread",
        "pick": "Washington Wizards",
-       "prob": 0.6610736404299429,
-       "detail": "Washington Wizards +10.5 · 66%",
+       "prob": 0.6437367634416751,
+       "detail": "Washington Wizards +10.5 · 64%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5056278220567517,
+       "prob": 0.514680349298682,
        "detail": "Línea 226.5 · OVER 51% / UNDER 49%",
        "strong": false
       },
@@ -785,49 +828,49 @@
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 227.2",
+       "detail": "Total 228.3",
        "strong": false
       },
       {
        "label": "Total 218.5",
        "pick": "OVER",
-       "prob": 0.6412,
-       "detail": "OVER 64% · UNDER 36%",
+       "prob": 0.6581,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Total 220.5",
+       "pick": "OVER",
+       "prob": 0.627,
+       "detail": "OVER 63% · UNDER 37%",
        "strong": false
       },
       {
        "label": "Total 234.5",
        "pick": "UNDER",
-       "prob": 0.6199,
-       "detail": "OVER 38% · UNDER 62%",
-       "strong": false
-      },
-      {
-       "label": "Total 220.5",
-       "pick": "OVER",
-       "prob": 0.6096,
-       "detail": "OVER 61% · UNDER 39%",
+       "prob": 0.6026,
+       "detail": "OVER 40% · UNDER 60%",
        "strong": false
       },
       {
        "label": "Spread +18.5",
        "pick": "LOCAL",
-       "prob": 0.9082,
-       "detail": "Local 91% · Visitante 9%",
+       "prob": 0.8917,
+       "detail": "Local 89% · Visitante 11%",
        "strong": true
       },
       {
        "label": "Spread +16.5",
        "pick": "LOCAL",
-       "prob": 0.8859,
-       "detail": "Local 89% · Visitante 11%",
+       "prob": 0.8667,
+       "detail": "Local 87% · Visitante 13%",
        "strong": true
       },
       {
        "label": "Spread +14.5",
        "pick": "LOCAL",
-       "prob": 0.86,
-       "detail": "Local 86% · Visitante 14%",
+       "prob": 0.838,
+       "detail": "Local 84% · Visitante 16%",
        "strong": true
       }
      ],
@@ -849,72 +892,72 @@
       {
        "label": "Moneyline",
        "pick": "Boston Celtics",
-       "prob": 0.7349859322836435,
-       "detail": "Local 73% · Visitante 27%",
+       "prob": 0.7603720949093902,
+       "detail": "Local 76% · Visitante 24%",
        "strong": true
       },
       {
        "label": "Spread",
        "pick": "Portland Trail Blazers",
-       "prob": 0.5255695700491128,
-       "detail": "Portland Trail Blazers +10.5 · 53%",
+       "prob": 0.5078707959991664,
+       "detail": "Portland Trail Blazers +10.5 · 51%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5360224661875207,
-       "detail": "Línea 215.5 · OVER 54% / UNDER 46%",
+       "prob": 0.5468430889774323,
+       "detail": "Línea 216.5 · OVER 55% / UNDER 45%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 219.8",
+       "detail": "Total 222.1",
        "strong": false
       },
       {
-       "label": "Total 207.5",
+       "label": "Total 208.5",
        "pick": "OVER",
-       "prob": 0.6965,
-       "detail": "OVER 70% · UNDER 30%",
+       "prob": 0.7154,
+       "detail": "OVER 72% · UNDER 28%",
        "strong": true
       },
       {
-       "label": "Total 209.5",
+       "label": "Total 210.5",
        "pick": "OVER",
-       "prob": 0.6667,
-       "detail": "OVER 67% · UNDER 33%",
+       "prob": 0.6864,
+       "detail": "OVER 69% · UNDER 31%",
        "strong": true
       },
       {
-       "label": "Total 211.5",
+       "label": "Total 212.5",
        "pick": "OVER",
-       "prob": 0.6359,
-       "detail": "OVER 64% · UNDER 36%",
-       "strong": false
+       "prob": 0.6562,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
       },
       {
        "label": "Spread +18.5",
        "pick": "VISITANTE",
-       "prob": 0.7347,
-       "detail": "Local 27% · Visitante 73%",
+       "prob": 0.7048,
+       "detail": "Local 30% · Visitante 70%",
+       "strong": true
+      },
+      {
+       "label": "Spread -2.5",
+       "pick": "LOCAL",
+       "prob": 0.677,
+       "detail": "Local 68% · Visitante 32%",
        "strong": true
       },
       {
        "label": "Spread +16.5",
        "pick": "VISITANTE",
-       "prob": 0.6923,
-       "detail": "Local 31% · Visitante 69%",
+       "prob": 0.6604,
+       "detail": "Local 34% · Visitante 66%",
        "strong": true
-      },
-      {
-       "label": "Spread +14.5",
-       "pick": "VISITANTE",
-       "prob": 0.6472,
-       "detail": "Local 35% · Visitante 65%",
-       "strong": false
       }
      ],
      "convergence": null,
@@ -935,71 +978,71 @@
       {
        "label": "Moneyline",
        "pick": "San Antonio Spurs",
-       "prob": 0.726941174518797,
-       "detail": "Local 27% · Visitante 73%",
+       "prob": 0.7006588334976132,
+       "detail": "Local 30% · Visitante 70%",
        "strong": true
       },
       {
        "label": "Spread",
        "pick": "Brooklyn Nets",
-       "prob": 0.5514096030016706,
-       "detail": "Brooklyn Nets +11.5 · 55%",
+       "prob": 0.5608061987001199,
+       "detail": "Brooklyn Nets +11.5 · 56%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5805487338896287,
-       "detail": "Línea 216.5 · OVER 58% / UNDER 42%",
+       "prob": 0.588837193862013,
+       "detail": "Línea 216.5 · OVER 59% / UNDER 41%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 226.3",
+       "detail": "Total 227.3",
        "strong": false
       },
       {
        "label": "Total 208.5",
        "pick": "OVER",
-       "prob": 0.7704,
-       "detail": "OVER 77% · UNDER 23%",
+       "prob": 0.7831,
+       "detail": "OVER 78% · UNDER 22%",
        "strong": true
       },
       {
        "label": "Total 210.5",
        "pick": "OVER",
-       "prob": 0.7443,
-       "detail": "OVER 74% · UNDER 26%",
+       "prob": 0.7579,
+       "detail": "OVER 76% · UNDER 24%",
        "strong": true
       },
       {
        "label": "Total 212.5",
        "pick": "OVER",
-       "prob": 0.7168,
-       "detail": "OVER 72% · UNDER 28%",
+       "prob": 0.731,
+       "detail": "OVER 73% · UNDER 27%",
        "strong": true
       },
       {
        "label": "Spread +19.5",
        "pick": "LOCAL",
-       "prob": 0.7756,
-       "detail": "Local 78% · Visitante 22%",
+       "prob": 0.7896,
+       "detail": "Local 79% · Visitante 21%",
        "strong": true
       },
       {
        "label": "Spread +17.5",
        "pick": "LOCAL",
-       "prob": 0.7365,
-       "detail": "Local 74% · Visitante 26%",
+       "prob": 0.7518,
+       "detail": "Local 75% · Visitante 25%",
        "strong": true
       },
       {
        "label": "Spread +15.5",
        "pick": "LOCAL",
-       "prob": 0.6942,
-       "detail": "Local 69% · Visitante 31%",
+       "prob": 0.7107,
+       "detail": "Local 71% · Visitante 29%",
        "strong": true
       }
      ],
@@ -1021,71 +1064,71 @@
       {
        "label": "Moneyline",
        "pick": "Miami Heat",
-       "prob": 0.735495612682902,
-       "detail": "Local 74% · Visitante 26%",
+       "prob": 0.7272973293397037,
+       "detail": "Local 73% · Visitante 27%",
        "strong": true
       },
       {
        "label": "Spread",
-       "pick": "Miami Heat",
-       "prob": 0.5025960818850274,
-       "detail": "Miami Heat -8.5 · 50%",
+       "pick": "Chicago Bulls",
+       "prob": 0.5056104990350957,
+       "detail": "Chicago Bulls +8.5 · 51%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5499975516386019,
-       "detail": "Línea 235.5 · OVER 45% / UNDER 55%",
+       "prob": 0.5499587308517436,
+       "detail": "Línea 236.5 · OVER 45% / UNDER 55%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 229.5",
+       "detail": "Total 230.5",
        "strong": false
       },
       {
-       "label": "Total 243.5",
+       "label": "Total 244.5",
        "pick": "UNDER",
-       "prob": 0.7206,
+       "prob": 0.7207,
        "detail": "OVER 28% · UNDER 72%",
        "strong": true
       },
       {
-       "label": "Total 241.5",
+       "label": "Total 242.5",
        "pick": "UNDER",
        "prob": 0.692,
        "detail": "OVER 31% · UNDER 69%",
        "strong": true
       },
       {
-       "label": "Total 239.5",
+       "label": "Total 240.5",
        "pick": "UNDER",
        "prob": 0.662,
        "detail": "OVER 34% · UNDER 66%",
        "strong": true
       },
       {
-       "label": "Spread -0.5",
-       "pick": "LOCAL",
-       "prob": 0.6956,
-       "detail": "Local 70% · Visitante 30%",
-       "strong": true
-      },
-      {
        "label": "Spread +16.5",
        "pick": "VISITANTE",
-       "prob": 0.6865,
-       "detail": "Local 31% · Visitante 69%",
+       "prob": 0.7009,
+       "detail": "Local 30% · Visitante 70%",
        "strong": true
       },
       {
-       "label": "Spread -2.5",
+       "label": "Spread -0.5",
        "pick": "LOCAL",
-       "prob": 0.6507,
-       "detail": "Local 65% · Visitante 35%",
+       "prob": 0.6811,
+       "detail": "Local 68% · Visitante 32%",
+       "strong": true
+      },
+      {
+       "label": "Spread +14.5",
+       "pick": "VISITANTE",
+       "prob": 0.6563,
+       "detail": "Local 34% · Visitante 66%",
        "strong": true
       }
      ],
@@ -1107,71 +1150,71 @@
       {
        "label": "Moneyline",
        "pick": "New York Knicks",
-       "prob": 0.6702398126274036,
+       "prob": 0.6685448372707881,
        "detail": "Local 67% · Visitante 33%",
        "strong": true
       },
       {
        "label": "Spread",
        "pick": "Utah Jazz",
-       "prob": 0.5198360981983173,
+       "prob": 0.5208921111518299,
        "detail": "Utah Jazz +8.5 · 52%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5023564280939072,
-       "detail": "Línea 226.5 · OVER 50% / UNDER 50%",
+       "prob": 0.5187495519121952,
+       "detail": "Línea 226.5 · OVER 52% / UNDER 48%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 226.8",
+       "detail": "Total 228.8",
        "strong": false
       },
       {
        "label": "Total 218.5",
        "pick": "OVER",
-       "prob": 0.635,
-       "detail": "OVER 64% · UNDER 36%",
-       "strong": false
-      },
-      {
-       "label": "Total 234.5",
-       "pick": "UNDER",
-       "prob": 0.6261,
-       "detail": "OVER 37% · UNDER 63%",
-       "strong": false
+       "prob": 0.6656,
+       "detail": "OVER 67% · UNDER 33%",
+       "strong": true
       },
       {
        "label": "Total 220.5",
        "pick": "OVER",
-       "prob": 0.6033,
+       "prob": 0.6347,
+       "detail": "OVER 63% · UNDER 37%",
+       "strong": false
+      },
+      {
+       "label": "Total 222.5",
+       "pick": "OVER",
+       "prob": 0.6029,
        "detail": "OVER 60% · UNDER 40%",
        "strong": false
       },
       {
        "label": "Spread +16.5",
        "pick": "VISITANTE",
-       "prob": 0.7252,
+       "prob": 0.727,
        "detail": "Local 27% · Visitante 73%",
        "strong": true
       },
       {
        "label": "Spread +14.5",
        "pick": "VISITANTE",
-       "prob": 0.6821,
+       "prob": 0.684,
        "detail": "Local 32% · Visitante 68%",
        "strong": true
       },
       {
        "label": "Spread -0.5",
        "pick": "LOCAL",
-       "prob": 0.6552,
-       "detail": "Local 66% · Visitante 34%",
+       "prob": 0.6533,
+       "detail": "Local 65% · Visitante 35%",
        "strong": true
       }
      ],
@@ -1193,72 +1236,72 @@
       {
        "label": "Moneyline",
        "pick": "Houston Rockets",
-       "prob": 0.6559253861741136,
-       "detail": "Local 34% · Visitante 66%",
+       "prob": 0.6875125632116574,
+       "detail": "Local 31% · Visitante 69%",
        "strong": true
       },
       {
        "label": "Spread",
-       "pick": "Houston Rockets",
-       "prob": 0.502284401446581,
-       "detail": "Houston Rockets -5.5 · 50%",
+       "pick": "Philadelphia 76ers",
+       "prob": 0.5010346415497196,
+       "detail": "Philadelphia 76ers +6.5 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5174037154987563,
-       "detail": "Línea 223.5 · OVER 52% / UNDER 48%",
+       "prob": 0.5014123278040927,
+       "detail": "Línea 224.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 225.6",
+       "detail": "Total 224.7",
        "strong": false
       },
       {
-       "label": "Total 215.5",
+       "label": "Total 216.5",
        "pick": "OVER",
-       "prob": 0.663,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Total 217.5",
-       "pick": "OVER",
-       "prob": 0.6321,
+       "prob": 0.6334,
        "detail": "OVER 63% · UNDER 37%",
        "strong": false
       },
       {
-       "label": "Total 219.5",
+       "label": "Total 232.5",
+       "pick": "UNDER",
+       "prob": 0.628,
+       "detail": "OVER 37% · UNDER 63%",
+       "strong": false
+      },
+      {
+       "label": "Total 218.5",
        "pick": "OVER",
-       "prob": 0.6003,
+       "prob": 0.6016,
        "detail": "OVER 60% · UNDER 40%",
        "strong": false
       },
       {
-       "label": "Spread +2.5",
-       "pick": "VISITANTE",
-       "prob": 0.6951,
-       "detail": "Local 30% · Visitante 70%",
-       "strong": true
-      },
-      {
-       "label": "Spread +13.5",
+       "label": "Spread +14.5",
        "pick": "LOCAL",
-       "prob": 0.687,
+       "prob": 0.6929,
        "detail": "Local 69% · Visitante 31%",
        "strong": true
       },
       {
-       "label": "Spread +0.5",
+       "label": "Spread +1.5",
        "pick": "VISITANTE",
-       "prob": 0.6501,
-       "detail": "Local 35% · Visitante 65%",
+       "prob": 0.6892,
+       "detail": "Local 31% · Visitante 69%",
        "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "LOCAL",
+       "prob": 0.6478,
+       "detail": "Local 65% · Visitante 35%",
+       "strong": false
       }
      ],
      "convergence": null,
@@ -1279,71 +1322,71 @@
       {
        "label": "Moneyline",
        "pick": "Memphis Grizzlies",
-       "prob": 0.5665010613836445,
-       "detail": "Local 57% · Visitante 43%",
-       "strong": false
+       "prob": 0.6063761663634646,
+       "detail": "Local 61% · Visitante 39%",
+       "strong": true
       },
       {
        "label": "Spread",
        "pick": "Toronto Raptors",
-       "prob": 0.5404157292816931,
-       "detail": "Toronto Raptors +6.5 · 54%",
+       "prob": 0.5146037883549167,
+       "detail": "Toronto Raptors +5.5 · 51%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5293322375194895,
-       "detail": "Línea 218.5 · OVER 53% / UNDER 47%",
+       "prob": 0.5236325877370464,
+       "detail": "Línea 218.5 · OVER 52% / UNDER 48%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 222.0",
+       "detail": "Total 221.3",
        "strong": false
       },
       {
        "label": "Total 210.5",
        "pick": "OVER",
-       "prob": 0.6846,
-       "detail": "OVER 68% · UNDER 32%",
+       "prob": 0.6745,
+       "detail": "OVER 67% · UNDER 33%",
        "strong": true
       },
       {
        "label": "Total 212.5",
        "pick": "OVER",
-       "prob": 0.6544,
-       "detail": "OVER 65% · UNDER 35%",
-       "strong": true
+       "prob": 0.6439,
+       "detail": "OVER 64% · UNDER 36%",
+       "strong": false
       },
       {
        "label": "Total 214.5",
        "pick": "OVER",
-       "prob": 0.6232,
-       "detail": "OVER 62% · UNDER 38%",
+       "prob": 0.6123,
+       "detail": "OVER 61% · UNDER 39%",
        "strong": false
       },
       {
-       "label": "Spread +14.5",
+       "label": "Spread +13.5",
        "pick": "VISITANTE",
-       "prob": 0.7586,
-       "detail": "Local 24% · Visitante 76%",
-       "strong": true
-      },
-      {
-       "label": "Spread +12.5",
-       "pick": "VISITANTE",
-       "prob": 0.7181,
+       "prob": 0.7164,
        "detail": "Local 28% · Visitante 72%",
        "strong": true
       },
       {
-       "label": "Spread +10.5",
+       "label": "Spread +11.5",
        "pick": "VISITANTE",
-       "prob": 0.6745,
+       "prob": 0.6727,
        "detail": "Local 33% · Visitante 67%",
+       "strong": true
+      },
+      {
+       "label": "Spread +2.5",
+       "pick": "LOCAL",
+       "prob": 0.6648,
+       "detail": "Local 66% · Visitante 34%",
        "strong": true
       }
      ],
@@ -1365,72 +1408,72 @@
       {
        "label": "Moneyline",
        "pick": "Minnesota Timberwolves",
-       "prob": 0.7928588272392352,
-       "detail": "Local 21% · Visitante 79%",
+       "prob": 0.8343318711863441,
+       "detail": "Local 17% · Visitante 83%",
        "strong": true
       },
       {
        "label": "Spread",
        "pick": "Minnesota Timberwolves",
-       "prob": 0.5011195922371615,
+       "prob": 0.5040849507842112,
        "detail": "Minnesota Timberwolves -11.5 · 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5612157902906854,
-       "detail": "Línea 226.5 · OVER 56% / UNDER 44%",
+       "prob": 0.5498624935783436,
+       "detail": "Línea 227.5 · OVER 55% / UNDER 45%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 233.9",
+       "detail": "Total 233.5",
        "strong": false
       },
       {
-       "label": "Total 218.5",
+       "label": "Total 219.5",
        "pick": "OVER",
-       "prob": 0.7394,
-       "detail": "OVER 74% · UNDER 26%",
+       "prob": 0.7205,
+       "detail": "OVER 72% · UNDER 28%",
        "strong": true
       },
       {
-       "label": "Total 220.5",
+       "label": "Total 221.5",
        "pick": "OVER",
-       "prob": 0.7116,
-       "detail": "OVER 71% · UNDER 29%",
+       "prob": 0.6918,
+       "detail": "OVER 69% · UNDER 31%",
        "strong": true
       },
       {
-       "label": "Total 222.5",
+       "label": "Total 223.5",
        "pick": "OVER",
-       "prob": 0.6825,
-       "detail": "OVER 68% · UNDER 32%",
+       "prob": 0.6618,
+       "detail": "OVER 66% · UNDER 34%",
        "strong": true
       },
       {
        "label": "Spread -3.5",
        "pick": "VISITANTE",
-       "prob": 0.693,
-       "detail": "Local 31% · Visitante 69%",
+       "prob": 0.6983,
+       "detail": "Local 30% · Visitante 70%",
        "strong": true
       },
       {
        "label": "Spread +19.5",
        "pick": "LOCAL",
-       "prob": 0.6891,
-       "detail": "Local 69% · Visitante 31%",
+       "prob": 0.6838,
+       "detail": "Local 68% · Visitante 32%",
        "strong": true
       },
       {
        "label": "Spread -5.5",
        "pick": "VISITANTE",
-       "prob": 0.6479,
+       "prob": 0.6535,
        "detail": "Local 35% · Visitante 65%",
-       "strong": false
+       "strong": true
       }
      ],
      "convergence": null,
@@ -1451,70 +1494,70 @@
       {
        "label": "Moneyline",
        "pick": "Oklahoma City Thunder",
-       "prob": 0.6395571843485518,
-       "detail": "Local 36% · Visitante 64%",
+       "prob": 0.6502857134248609,
+       "detail": "Local 35% · Visitante 65%",
        "strong": true
       },
       {
        "label": "Spread",
-       "pick": "New Orleans Pelicans",
-       "prob": 0.5064450304971146,
-       "detail": "New Orleans Pelicans +2.5 · 51%",
+       "pick": "Oklahoma City Thunder",
+       "prob": 0.5154928310576673,
+       "detail": "Oklahoma City Thunder -2.5 · 52%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5519040527875326,
-       "detail": "Línea 226.5 · OVER 55% / UNDER 45%",
+       "prob": 0.5409240586902289,
+       "detail": "Línea 226.5 · OVER 54% / UNDER 46%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 232.8",
+       "detail": "Total 231.4",
        "strong": false
       },
       {
        "label": "Total 218.5",
        "pick": "OVER",
-       "prob": 0.7239,
-       "detail": "OVER 72% · UNDER 28%",
+       "prob": 0.7051,
+       "detail": "OVER 71% · UNDER 29%",
        "strong": true
       },
       {
        "label": "Total 220.5",
        "pick": "OVER",
-       "prob": 0.6953,
-       "detail": "OVER 70% · UNDER 30%",
+       "prob": 0.6757,
+       "detail": "OVER 68% · UNDER 32%",
        "strong": true
       },
       {
        "label": "Total 222.5",
        "pick": "OVER",
-       "prob": 0.6656,
-       "detail": "OVER 67% · UNDER 33%",
+       "prob": 0.6452,
+       "detail": "OVER 65% · UNDER 35%",
+       "strong": false
+      },
+      {
+       "label": "Spread +5.5",
+       "pick": "VISITANTE",
+       "prob": 0.7179,
+       "detail": "Local 28% · Visitante 72%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "VISITANTE",
+       "prob": 0.6743,
+       "detail": "Local 33% · Visitante 67%",
        "strong": true
       },
       {
        "label": "Spread +10.5",
        "pick": "LOCAL",
-       "prob": 0.7023,
-       "detail": "Local 70% · Visitante 30%",
-       "strong": true
-      },
-      {
-       "label": "Spread +5.5",
-       "pick": "VISITANTE",
-       "prob": 0.6796,
-       "detail": "Local 32% · Visitante 68%",
-       "strong": true
-      },
-      {
-       "label": "Spread +8.5",
-       "pick": "LOCAL",
-       "prob": 0.6578,
+       "prob": 0.6632,
        "detail": "Local 66% · Visitante 34%",
        "strong": true
       }
@@ -1537,71 +1580,71 @@
       {
        "label": "Moneyline",
        "pick": "Phoenix Suns",
-       "prob": 0.5267992932243528,
-       "detail": "Local 53% · Visitante 47%",
+       "prob": 0.5063981704029534,
+       "detail": "Local 51% · Visitante 49%",
        "strong": false
       },
       {
        "label": "Spread",
        "pick": "Indiana Pacers",
-       "prob": 0.5160728369744062,
-       "detail": "Indiana Pacers +1.5 · 52%",
+       "prob": 0.538518243165766,
+       "detail": "Indiana Pacers +2.5 · 54%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5364106880433963,
-       "detail": "Línea 224.5 · OVER 54% / UNDER 46%",
+       "prob": 0.5462411991570704,
+       "detail": "Línea 223.5 · OVER 55% / UNDER 45%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 228.9",
+       "detail": "Total 229.1",
        "strong": false
       },
       {
-       "label": "Total 216.5",
+       "label": "Total 215.5",
        "pick": "OVER",
-       "prob": 0.6972,
-       "detail": "OVER 70% · UNDER 30%",
+       "prob": 0.7143,
+       "detail": "OVER 71% · UNDER 29%",
        "strong": true
       },
       {
-       "label": "Total 218.5",
+       "label": "Total 217.5",
        "pick": "OVER",
-       "prob": 0.6674,
-       "detail": "OVER 67% · UNDER 33%",
+       "prob": 0.6853,
+       "detail": "OVER 69% · UNDER 31%",
        "strong": true
       },
       {
-       "label": "Total 220.5",
+       "label": "Total 219.5",
        "pick": "OVER",
-       "prob": 0.6366,
-       "detail": "OVER 64% · UNDER 36%",
-       "strong": false
+       "prob": 0.6551,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
       },
       {
-       "label": "Spread +9.5",
+       "label": "Spread +10.5",
        "pick": "VISITANTE",
-       "prob": 0.7189,
-       "detail": "Local 28% · Visitante 72%",
+       "prob": 0.7556,
+       "detail": "Local 24% · Visitante 76%",
        "strong": true
       },
       {
-       "label": "Spread +7.5",
+       "label": "Spread +8.5",
        "pick": "VISITANTE",
-       "prob": 0.6754,
-       "detail": "Local 32% · Visitante 68%",
+       "prob": 0.7148,
+       "detail": "Local 29% · Visitante 71%",
        "strong": true
       },
       {
        "label": "Spread +6.5",
-       "pick": "LOCAL",
-       "prob": 0.6621,
-       "detail": "Local 66% · Visitante 34%",
+       "pick": "VISITANTE",
+       "prob": 0.6711,
+       "detail": "Local 33% · Visitante 67%",
        "strong": true
       }
      ],
@@ -1623,71 +1666,71 @@
       {
        "label": "Moneyline",
        "pick": "Los Angeles Lakers",
-       "prob": 0.6164258994258995,
+       "prob": 0.6198994351003042,
        "detail": "Local 62% · Visitante 38%",
        "strong": true
       },
       {
        "label": "Spread",
        "pick": "Los Angeles Lakers",
-       "prob": 0.5094010357564708,
+       "prob": 0.5122764763678527,
        "detail": "Los Angeles Lakers -3.5 · 51%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5319506628633707,
-       "detail": "Línea 233.5 · OVER 47% / UNDER 53%",
+       "prob": 0.528237885189418,
+       "detail": "Línea 232.5 · OVER 47% / UNDER 53%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 229.7",
+       "detail": "Total 229.1",
        "strong": false
       },
       {
-       "label": "Total 241.5",
+       "label": "Total 240.5",
        "pick": "UNDER",
-       "prob": 0.6893,
-       "detail": "OVER 31% · UNDER 69%",
+       "prob": 0.6828,
+       "detail": "OVER 32% · UNDER 68%",
        "strong": true
       },
       {
-       "label": "Total 239.5",
+       "label": "Total 238.5",
        "pick": "UNDER",
-       "prob": 0.6593,
-       "detail": "OVER 34% · UNDER 66%",
+       "prob": 0.6525,
+       "detail": "OVER 35% · UNDER 65%",
        "strong": true
       },
       {
-       "label": "Total 237.5",
+       "label": "Total 236.5",
        "pick": "UNDER",
-       "prob": 0.6282,
-       "detail": "OVER 37% · UNDER 63%",
+       "prob": 0.6212,
+       "detail": "OVER 38% · UNDER 62%",
        "strong": false
       },
       {
        "label": "Spread +4.5",
        "pick": "LOCAL",
-       "prob": 0.7075,
+       "prob": 0.7124,
        "detail": "Local 71% · Visitante 29%",
        "strong": true
       },
       {
        "label": "Spread +11.5",
        "pick": "VISITANTE",
-       "prob": 0.6743,
+       "prob": 0.6691,
        "detail": "Local 33% · Visitante 67%",
        "strong": true
       },
       {
        "label": "Spread +2.5",
        "pick": "LOCAL",
-       "prob": 0.6632,
-       "detail": "Local 66% · Visitante 34%",
+       "prob": 0.6685,
+       "detail": "Local 67% · Visitante 33%",
        "strong": true
       }
      ],
@@ -1709,71 +1752,71 @@
       {
        "label": "Moneyline",
        "pick": "Dallas Mavericks",
-       "prob": 0.741895196835297,
-       "detail": "Local 26% · Visitante 74%",
+       "prob": 0.7723221702382121,
+       "detail": "Local 23% · Visitante 77%",
        "strong": true
       },
       {
        "label": "Spread",
        "pick": "Dallas Mavericks",
-       "prob": 0.5081269961365178,
-       "detail": "Dallas Mavericks -7.5 · 51%",
+       "prob": 0.5370055132129806,
+       "detail": "Dallas Mavericks -7.5 · 54%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5405205547029881,
-       "detail": "Línea 227.5 · OVER 46% / UNDER 54%",
+       "prob": 0.5249274010221582,
+       "detail": "Línea 226.5 · OVER 48% / UNDER 52%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 222.6",
+       "detail": "Total 223.5",
        "strong": false
       },
       {
-       "label": "Total 235.5",
+       "label": "Total 234.5",
        "pick": "UNDER",
-       "prob": 0.7043,
-       "detail": "OVER 30% · UNDER 70%",
+       "prob": 0.6768,
+       "detail": "OVER 32% · UNDER 68%",
        "strong": true
       },
       {
-       "label": "Total 233.5",
+       "label": "Total 232.5",
        "pick": "UNDER",
-       "prob": 0.6749,
-       "detail": "OVER 33% · UNDER 67%",
-       "strong": true
+       "prob": 0.6463,
+       "detail": "OVER 35% · UNDER 65%",
+       "strong": false
       },
       {
-       "label": "Total 231.5",
+       "label": "Total 230.5",
        "pick": "UNDER",
-       "prob": 0.6444,
-       "detail": "OVER 36% · UNDER 64%",
+       "prob": 0.6148,
+       "detail": "OVER 39% · UNDER 61%",
        "strong": false
       },
       {
        "label": "Spread +0.5",
        "pick": "VISITANTE",
-       "prob": 0.7053,
-       "detail": "Local 29% · Visitante 71%",
-       "strong": true
-      },
-      {
-       "label": "Spread +15.5",
-       "pick": "LOCAL",
-       "prob": 0.6766,
-       "detail": "Local 68% · Visitante 32%",
+       "prob": 0.7532,
+       "detail": "Local 25% · Visitante 75%",
        "strong": true
       },
       {
        "label": "Spread -1.5",
        "pick": "VISITANTE",
-       "prob": 0.6609,
-       "detail": "Local 34% · Visitante 66%",
+       "prob": 0.7122,
+       "detail": "Local 29% · Visitante 71%",
+       "strong": true
+      },
+      {
+       "label": "Spread -3.5",
+       "pick": "VISITANTE",
+       "prob": 0.6683,
+       "detail": "Local 33% · Visitante 67%",
        "strong": true
       }
      ],
@@ -1795,71 +1838,71 @@
       {
        "label": "Moneyline",
        "pick": "Golden State Warriors",
-       "prob": 0.5570130880767472,
-       "detail": "Local 44% · Visitante 56%",
+       "prob": 0.5187813198884629,
+       "detail": "Local 48% · Visitante 52%",
        "strong": false
       },
       {
        "label": "Spread",
        "pick": "LA Clippers",
-       "prob": 0.5363272089889504,
+       "prob": 0.5431271640538249,
        "detail": "LA Clippers +4.5 · 54%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5484074356100668,
-       "detail": "Línea 228.5 · OVER 45% / UNDER 55%",
+       "prob": 0.5374557329512778,
+       "detail": "Línea 228.5 · OVER 46% / UNDER 54%",
        "strong": false
       },
       {
        "label": "Puntos esperados",
        "pick": "-",
        "prob": null,
-       "detail": "Total 222.7",
+       "detail": "Total 224.0",
        "strong": false
       },
       {
        "label": "Total 236.5",
        "pick": "UNDER",
-       "prob": 0.7179,
-       "detail": "OVER 28% · UNDER 72%",
+       "prob": 0.6991,
+       "detail": "OVER 30% · UNDER 70%",
        "strong": true
       },
       {
        "label": "Total 234.5",
        "pick": "UNDER",
-       "prob": 0.6891,
-       "detail": "OVER 31% · UNDER 69%",
+       "prob": 0.6694,
+       "detail": "OVER 33% · UNDER 67%",
        "strong": true
       },
       {
        "label": "Total 232.5",
        "pick": "UNDER",
-       "prob": 0.6591,
-       "detail": "OVER 34% · UNDER 66%",
-       "strong": true
+       "prob": 0.6387,
+       "detail": "OVER 36% · UNDER 64%",
+       "strong": false
       },
       {
        "label": "Spread +12.5",
        "pick": "LOCAL",
-       "prob": 0.7521,
-       "detail": "Local 75% · Visitante 25%",
+       "prob": 0.7629,
+       "detail": "Local 76% · Visitante 24%",
        "strong": true
       },
       {
        "label": "Spread +10.5",
        "pick": "LOCAL",
-       "prob": 0.7111,
-       "detail": "Local 71% · Visitante 29%",
+       "prob": 0.7227,
+       "detail": "Local 72% · Visitante 28%",
        "strong": true
       },
       {
        "label": "Spread +8.5",
        "pick": "LOCAL",
-       "prob": 0.6671,
-       "detail": "Local 67% · Visitante 33%",
+       "prob": 0.6794,
+       "detail": "Local 68% · Visitante 32%",
        "strong": true
       }
      ],
@@ -1881,22 +1924,22 @@
       {
        "label": "Moneyline",
        "pick": "St. John's Red Storm",
-       "prob": 0.9180687909774182,
+       "prob": 0.9179621462028226,
        "detail": "Local 8% · Visitante 92%",
        "strong": true
       },
       {
        "label": "Spread",
        "pick": "St. John's Red Storm",
-       "prob": 0.6005712213890286,
-       "detail": "St. John's Red Storm -7.5 · 60%",
+       "prob": 0.5902228519303705,
+       "detail": "St. John's Red Storm -8.5 · 59%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5961419995315889,
-       "detail": "Línea 140.5 · OVER 60% / UNDER 40%",
+       "prob": 0.605773610965634,
+       "detail": "Línea 139.5 · OVER 61% / UNDER 39%",
        "strong": false
       },
       {
@@ -1907,217 +1950,45 @@
        "strong": false
       },
       {
-       "label": "Total 132.5",
+       "label": "Total 131.5",
        "pick": "OVER",
-       "prob": 0.8123,
-       "detail": "OVER 81% · UNDER 19%",
+       "prob": 0.8254,
+       "detail": "OVER 83% · UNDER 17%",
        "strong": true
       },
       {
-       "label": "Total 134.5",
+       "label": "Total 133.5",
        "pick": "OVER",
-       "prob": 0.7842,
-       "detail": "OVER 78% · UNDER 22%",
+       "prob": 0.7985,
+       "detail": "OVER 80% · UNDER 20%",
        "strong": true
       },
       {
-       "label": "Total 136.5",
+       "label": "Total 135.5",
        "pick": "OVER",
-       "prob": 0.7538,
-       "detail": "OVER 75% · UNDER 25%",
+       "prob": 0.7693,
+       "detail": "OVER 77% · UNDER 23%",
        "strong": true
       },
       {
-       "label": "Spread +0.5",
+       "label": "Spread -0.5",
        "pick": "VISITANTE",
-       "prob": 0.8243,
-       "detail": "Local 18% · Visitante 82%",
+       "prob": 0.81,
+       "detail": "Local 19% · Visitante 81%",
        "strong": true
       },
       {
-       "label": "Spread -1.5",
+       "label": "Spread -2.5",
        "pick": "VISITANTE",
-       "prob": 0.7957,
-       "detail": "Local 20% · Visitante 80%",
+       "prob": 0.7801,
+       "detail": "Local 22% · Visitante 78%",
        "strong": true
       },
       {
-       "label": "Spread -3.5",
+       "label": "Spread -4.5",
        "pick": "VISITANTE",
-       "prob": 0.7645,
-       "detail": "Local 24% · Visitante 76%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "JDA Dijon Basket",
-     "away": "Roanne Chorale",
-     "home_logo": "data/logos/c3d4b64713a5ab34.png",
-     "away_logo": "data/logos/3258af878242f895.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "FRA",
-     "league_label": "LNB Pro A",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "JDA Dijon Basket",
-       "prob": 0.5317839814785,
-       "detail": "Local 53% · Visitante 47%",
-       "strong": false
-      },
-      {
-       "label": "Spread",
-       "pick": "JDA Dijon Basket",
-       "prob": 0.5,
-       "detail": "JDA Dijon Basket +2.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 165.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 165.5",
-       "strong": false
-      },
-      {
-       "label": "Total 173.5",
-       "pick": "UNDER",
-       "prob": 0.7031,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 157.5",
-       "pick": "OVER",
-       "prob": 0.7031,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 159.5",
-       "pick": "OVER",
-       "prob": 0.6554,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +10.5",
-       "pick": "LOCAL",
-       "prob": 0.7475,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +5.5",
-       "pick": "VISITANTE",
-       "prob": 0.7475,
+       "prob": 0.7477,
        "detail": "Local 25% · Visitante 75%",
-       "strong": true
-      },
-      {
-       "label": "Spread +3.5",
-       "pick": "VISITANTE",
-       "prob": 0.6915,
-       "detail": "Local 31% · Visitante 69%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Dijon JDA",
-     "away": "Chorale Roanne",
-     "home_logo": "data/logos/c3d4b64713a5ab34.png",
-     "away_logo": "data/logos/3258af878242f895.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "FRA",
-     "league_label": "LNB Pro A",
-     "context": "Sin histórico de liga · probabilidad base",
-     "extra": "Sin histórico de liga · probabilidad base",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Dijon JDA",
-       "prob": 0.6062963362447668,
-       "detail": "Local 61% · Visitante 39%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Chorale Roanne",
-       "prob": 0.5010261853358494,
-       "detail": "Chorale Roanne +4.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5001130021944945,
-       "detail": "Línea 197.8 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 197.8",
-       "strong": false
-      },
-      {
-       "label": "Total 189.8",
-       "pick": "OVER",
-       "prob": 0.7032,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 205.8",
-       "pick": "UNDER",
-       "prob": 0.703,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 191.8",
-       "pick": "OVER",
-       "prob": 0.6555,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +12.5",
-       "pick": "VISITANTE",
-       "prob": 0.7483,
-       "detail": "Local 25% · Visitante 75%",
-       "strong": true
-      },
-      {
-       "label": "Spread +3.5",
-       "pick": "LOCAL",
-       "prob": 0.7467,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +10.5",
-       "pick": "VISITANTE",
-       "prob": 0.6924,
-       "detail": "Local 31% · Visitante 69%",
        "strong": true
       }
      ],
@@ -2813,6 +2684,178 @@
      "momentum_ok": false
     },
     {
+     "home": "JDA Dijon Basket",
+     "away": "Roanne Chorale",
+     "home_logo": "data/logos/c3d4b64713a5ab34.png",
+     "away_logo": "data/logos/3258af878242f895.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "JDA Dijon Basket",
+       "prob": 0.5317839814785,
+       "detail": "Local 53% · Visitante 47%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "JDA Dijon Basket",
+       "prob": 0.5,
+       "detail": "JDA Dijon Basket +2.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 165.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 165.5",
+       "strong": false
+      },
+      {
+       "label": "Total 173.5",
+       "pick": "UNDER",
+       "prob": 0.7031,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 157.5",
+       "pick": "OVER",
+       "prob": 0.7031,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 159.5",
+       "pick": "OVER",
+       "prob": 0.6554,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "LOCAL",
+       "prob": 0.7475,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +5.5",
+       "pick": "VISITANTE",
+       "prob": 0.7475,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "VISITANTE",
+       "prob": 0.6915,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Dijon JDA",
+     "away": "Chorale Roanne",
+     "home_logo": "data/logos/c3d4b64713a5ab34.png",
+     "away_logo": "data/logos/3258af878242f895.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
+     "context": "Sin histórico de liga · probabilidad base",
+     "extra": "Sin histórico de liga · probabilidad base",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Dijon JDA",
+       "prob": 0.6062963362447668,
+       "detail": "Local 61% · Visitante 39%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Chorale Roanne",
+       "prob": 0.5010261853358494,
+       "detail": "Chorale Roanne +4.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5001130021944945,
+       "detail": "Línea 197.8 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 197.8",
+       "strong": false
+      },
+      {
+       "label": "Total 189.8",
+       "pick": "OVER",
+       "prob": 0.7032,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 205.8",
+       "pick": "UNDER",
+       "prob": 0.703,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 191.8",
+       "pick": "OVER",
+       "prob": 0.6555,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "VISITANTE",
+       "prob": 0.7483,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "LOCAL",
+       "prob": 0.7467,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "VISITANTE",
+       "prob": 0.6924,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
      "home": "UConn Huskies",
      "away": "Georgetown Hoyas",
      "home_logo": "data/logos/172f5445d7ee4222.png",
@@ -3415,22 +3458,21 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 85.6,
+   "elapsed_s": 81.3,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 15,
+   "picks_total_brutos": 14,
    "picks_policy": {
     "mercados_excluidos": [],
     "min_prob": {
      "CHN": 0.65,
-     "FRA": 0.75,
      "KOR": 0.65,
      "NBA": 0.75,
      "NCAA": 0.75
     },
-    "conservados": 3,
-    "descartados": 12,
+    "conservados": 4,
+    "descartados": 10,
     "descartados_ev_extremo": 0
    }
   },
