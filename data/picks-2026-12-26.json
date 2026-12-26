@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T16:58:33",
- "sports_total": "37 partidos",
+ "generated_at": "2026-12-26T17:19:02",
+ "sports_total": "31 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -359,7 +359,7 @@
    "message": "ATP: sin partidos pendientes · WTA: sin partidos pendientes · CHALLENGER: sin partidos pendientes",
    "picks": [],
    "predictions": [],
-   "elapsed_s": 74.9,
+   "elapsed_s": 76.5,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true
@@ -1254,6 +1254,33 @@
     {
      "match": "Cincinnati Bengals @ Indianapolis Colts",
      "market": "Totales",
+     "pick": "TOTAL: UNDER 67",
+     "prob": 0.8152,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=82% · línea 67 · momio 1.6623 · EV +35.5%",
+     "league_code": "NFL",
+     "league_label": "NFL",
+     "odds": 1.662,
+     "line": 67.0,
+     "edge": null,
+     "ev": 0.3551,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Indianapolis Colts",
+     "away_team": "Cincinnati Bengals",
+     "home_logo": "data/logos/7b22dcbaea265e2c.png",
+     "away_logo": "data/logos/ded0e4d820ec4f53.png",
+     "pick_side": "UNDER",
+     "crest_team": "Indianapolis Colts",
+     "crest_logo": "data/logos/7b22dcbaea265e2c.png",
+     "ev_alto": true,
+     "kelly_pct": 5.0
+    },
+    {
+     "match": "Cincinnati Bengals @ Indianapolis Colts",
+     "market": "Totales",
      "pick": "TOTAL: UNDER 65.5",
      "prob": 0.7799,
      "tier": "TOP PICK",
@@ -1301,16 +1328,16 @@
       },
       {
        "label": "Spread",
-       "pick": "Cincinnati Bengals",
-       "prob": 0.564324641207195,
-       "detail": "Cincinnati Bengals -4 · 56%",
+       "pick": "Indianapolis Colts",
+       "prob": 0.582240043640789,
+       "detail": "Indianapolis Colts +12.5 · 58%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.7798847878952739,
-       "detail": "Línea 65.5 · OVER 22% / UNDER 78%",
+       "prob": 0.8151682701092432,
+       "detail": "Línea 67 · OVER 18% / UNDER 82%",
        "strong": false
       },
       {
@@ -1545,7 +1572,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 17.8,
+   "elapsed_s": 17.7,
    "sport": "amfut",
    "sport_name": "NFL/NCAAF",
    "all_leagues": true,
@@ -1567,7 +1594,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 37,
-   "message": "23 partidos proyectados",
+   "message": "17 partidos proyectados",
    "picks": [
     {
      "match": "Fenerbahce @ Merkezefendi Denizli Basket",
@@ -1591,26 +1618,15 @@
      "pick": "ML: HOME (Virtus Bologna)",
      "prob": 0.8782,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": ">=88% · momio 1.1333 · EV -0.5% · sin historico · favorito del mercado",
+     "units": null,
+     "note": null,
      "league_code": "ITA",
-     "league_label": "",
+     "league_label": "Todas las ligas",
      "odds": 1.133,
      "line": null,
      "edge": null,
-     "ev": -0.0048,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Virtus Bologna",
-     "away_team": "Derthona Basket",
-     "home_logo": "data/logos/214b1d1d45cd41f8.png",
-     "away_logo": "",
-     "pick_side": "HOME",
-     "crest_team": "Virtus Bologna",
-     "crest_logo": "data/logos/214b1d1d45cd41f8.png",
-     "ev_alto": false,
-     "kelly_pct": 0.0
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Guangdong @ Beijing",
@@ -1750,92 +1766,6 @@
    ],
    "predictions": [
     {
-     "home": "Atlanta Hawks",
-     "away": "Charlotte Hornets",
-     "home_logo": "data/logos/cf63c8f41affe6cc.png",
-     "away_logo": "data/logos/eaaa95dd61f91740.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NBA",
-     "league_label": "NBA",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Atlanta Hawks",
-       "prob": 0.6012691767170211,
-       "detail": "Local 60% · Visitante 40%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Atlanta Hawks",
-       "prob": 0.5793223974859788,
-       "detail": "Atlanta Hawks +4 · 58%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5117939798502987,
-       "detail": "Línea 218.5 · OVER 49% / UNDER 51%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 217.1",
-       "strong": false
-      },
-      {
-       "label": "Total 226.5",
-       "pick": "UNDER",
-       "prob": 0.6529,
-       "detail": "OVER 35% · UNDER 65%",
-       "strong": true
-      },
-      {
-       "label": "Total 224.5",
-       "pick": "UNDER",
-       "prob": 0.6216,
-       "detail": "OVER 38% · UNDER 62%",
-       "strong": false
-      },
-      {
-       "label": "Total 210.5",
-       "pick": "OVER",
-       "prob": 0.6083,
-       "detail": "OVER 61% · UNDER 39%",
-       "strong": false
-      },
-      {
-       "label": "Spread +12",
-       "pick": "LOCAL",
-       "prob": 0.8321,
-       "detail": "Local 83% · Visitante 17%",
-       "strong": true
-      },
-      {
-       "label": "Spread +10",
-       "pick": "LOCAL",
-       "prob": 0.7989,
-       "detail": "Local 80% · Visitante 20%",
-       "strong": true
-      },
-      {
-       "label": "Spread +8",
-       "pick": "LOCAL",
-       "prob": 0.762,
-       "detail": "Local 76% · Visitante 24%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
      "home": "Utah Jazz",
      "away": "Indiana Pacers",
      "home_logo": "data/logos/77fc6906a5edd7c4.png",
@@ -1857,15 +1787,15 @@
       {
        "label": "Spread",
        "pick": "Utah Jazz",
-       "prob": 0.5443609960645943,
-       "detail": "Utah Jazz +8.5 · 54%",
+       "prob": 0.5567022888779779,
+       "detail": "Utah Jazz +9.5 · 56%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.9979242094581114,
-       "detail": "Línea 94.5 · OVER 100% / UNDER 0%",
+       "prob": 0.9971277135692217,
+       "detail": "Línea 99.5 · OVER 100% / UNDER 0%",
        "strong": false
       },
       {
@@ -1876,45 +1806,45 @@
        "strong": false
       },
       {
-       "label": "Total 86.5",
+       "label": "Total 91.5",
        "pick": "OVER",
        "prob": 1.0,
        "detail": "OVER 100% · UNDER 0%",
        "strong": true
       },
       {
-       "label": "Total 88.5",
+       "label": "Total 93.5",
        "pick": "OVER",
        "prob": 1.0,
        "detail": "OVER 100% · UNDER 0%",
        "strong": true
       },
       {
-       "label": "Total 90.5",
+       "label": "Total 95.5",
        "pick": "OVER",
        "prob": 1.0,
        "detail": "OVER 100% · UNDER 0%",
        "strong": true
       },
       {
-       "label": "Spread +16.5",
+       "label": "Spread +17.5",
        "pick": "LOCAL",
-       "prob": 0.7648,
-       "detail": "Local 76% · Visitante 24%",
+       "prob": 0.7835,
+       "detail": "Local 78% · Visitante 22%",
        "strong": true
       },
       {
-       "label": "Spread +14.5",
+       "label": "Spread +15.5",
        "pick": "LOCAL",
-       "prob": 0.7248,
-       "detail": "Local 72% · Visitante 28%",
+       "prob": 0.7452,
+       "detail": "Local 75% · Visitante 25%",
        "strong": true
       },
       {
-       "label": "Spread +12.5",
+       "label": "Spread +13.5",
        "pick": "LOCAL",
-       "prob": 0.6817,
-       "detail": "Local 68% · Visitante 32%",
+       "prob": 0.7036,
+       "detail": "Local 70% · Visitante 30%",
        "strong": true
       }
      ],
@@ -1950,8 +1880,8 @@
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.7140932766265957,
-       "detail": "Línea 200.5 · OVER 71% / UNDER 29%",
+       "prob": 0.9970889307740399,
+       "detail": "Línea 95.5 · OVER 100% / UNDER 0%",
        "strong": false
       },
       {
@@ -1962,24 +1892,24 @@
        "strong": false
       },
       {
-       "label": "Total 192.5",
+       "label": "Total 87.5",
        "pick": "OVER",
-       "prob": 0.9285,
-       "detail": "OVER 93% · UNDER 7%",
+       "prob": 1.0,
+       "detail": "OVER 100% · UNDER 0%",
        "strong": true
       },
       {
-       "label": "Total 194.5",
+       "label": "Total 89.5",
        "pick": "OVER",
-       "prob": 0.9164,
-       "detail": "OVER 92% · UNDER 8%",
+       "prob": 1.0,
+       "detail": "OVER 100% · UNDER 0%",
        "strong": true
       },
       {
-       "label": "Total 196.5",
+       "label": "Total 91.5",
        "pick": "OVER",
-       "prob": 0.9028,
-       "detail": "OVER 90% · UNDER 10%",
+       "prob": 1.0,
+       "detail": "OVER 100% · UNDER 0%",
        "strong": true
       },
       {
@@ -2345,436 +2275,6 @@
        "pick": "LOCAL",
        "prob": 0.7502,
        "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "ASVEL Lyon Villeurbanne",
-     "away": "JDA Dijon Basket",
-     "home_logo": "data/logos/7a94d0657f5682bd.png",
-     "away_logo": "data/logos/c3d4b64713a5ab34.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "FRA",
-     "league_label": "LNB Pro A",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "ASVEL Lyon Villeurbanne",
-       "prob": 0.692926369147521,
-       "detail": "Local 69% · Visitante 31%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "ASVEL Lyon Villeurbanne",
-       "prob": 0.5,
-       "detail": "ASVEL Lyon Villeurbanne -6.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 174.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 174.5",
-       "strong": false
-      },
-      {
-       "label": "Total 182.5",
-       "pick": "UNDER",
-       "prob": 0.7031,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 166.5",
-       "pick": "OVER",
-       "prob": 0.7031,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 168.5",
-       "pick": "OVER",
-       "prob": 0.6554,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +1.5",
-       "pick": "LOCAL",
-       "prob": 0.7475,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +14.5",
-       "pick": "VISITANTE",
-       "prob": 0.7475,
-       "detail": "Local 25% · Visitante 75%",
-       "strong": true
-      },
-      {
-       "label": "Spread +12.5",
-       "pick": "VISITANTE",
-       "prob": 0.6915,
-       "detail": "Local 31% · Visitante 69%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "ASVEL Lyon-Villeurbanne",
-     "away": "Dijon JDA",
-     "home_logo": "data/logos/7a94d0657f5682bd.png",
-     "away_logo": "data/logos/c3d4b64713a5ab34.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "FRA",
-     "league_label": "LNB Pro A",
-     "context": "Sin histórico de liga · probabilidad base",
-     "extra": "Sin histórico de liga · probabilidad base",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "ASVEL Lyon-Villeurbanne",
-       "prob": 0.6062963362447668,
-       "detail": "Local 61% · Visitante 39%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Dijon JDA",
-       "prob": 0.5010261853358494,
-       "detail": "Dijon JDA +4.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5001130021944945,
-       "detail": "Línea 197.8 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 197.8",
-       "strong": false
-      },
-      {
-       "label": "Total 189.8",
-       "pick": "OVER",
-       "prob": 0.7032,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 205.8",
-       "pick": "UNDER",
-       "prob": 0.703,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 191.8",
-       "pick": "OVER",
-       "prob": 0.6555,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +12.5",
-       "pick": "VISITANTE",
-       "prob": 0.7483,
-       "detail": "Local 25% · Visitante 75%",
-       "strong": true
-      },
-      {
-       "label": "Spread +3.5",
-       "pick": "LOCAL",
-       "prob": 0.7467,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +10.5",
-       "pick": "VISITANTE",
-       "prob": 0.6924,
-       "detail": "Local 31% · Visitante 69%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "SC Rasta Vechta",
-     "away": "Telekom Baskets Bonn",
-     "home_logo": "data/logos/805635708751be5e.png",
-     "away_logo": "data/logos/41dceff644c63a32.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "GER",
-     "league_label": "BBL Alemania",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "SC Rasta Vechta",
-       "prob": 0.5118756127442605,
-       "detail": "Local 51% · Visitante 49%",
-       "strong": false
-      },
-      {
-       "label": "Spread",
-       "pick": "SC Rasta Vechta",
-       "prob": 0.5,
-       "detail": "SC Rasta Vechta -2.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 173.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 173.5",
-       "strong": false
-      },
-      {
-       "label": "Total 181.5",
-       "pick": "UNDER",
-       "prob": 0.7031,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 165.5",
-       "pick": "OVER",
-       "prob": 0.7031,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 167.5",
-       "pick": "OVER",
-       "prob": 0.6554,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +5.5",
-       "pick": "LOCAL",
-       "prob": 0.7475,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +10.5",
-       "pick": "VISITANTE",
-       "prob": 0.7475,
-       "detail": "Local 25% · Visitante 75%",
-       "strong": true
-      },
-      {
-       "label": "Spread +8.5",
-       "pick": "VISITANTE",
-       "prob": 0.6915,
-       "detail": "Local 31% · Visitante 69%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Virtus Bologna",
-     "away": "Derthona Basket",
-     "home_logo": "data/logos/214b1d1d45cd41f8.png",
-     "away_logo": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ITA",
-     "league_label": "Todas las ligas",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Virtus Bologna",
-       "prob": 0.8781579176844316,
-       "detail": "Local 88% · Visitante 12%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Virtus Bologna",
-       "prob": 0.5,
-       "detail": "Virtus Bologna -12.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 181.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 181.5",
-       "strong": false
-      },
-      {
-       "label": "Total 189.5",
-       "pick": "UNDER",
-       "prob": 0.7031,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 173.5",
-       "pick": "OVER",
-       "prob": 0.7031,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 175.5",
-       "pick": "OVER",
-       "prob": 0.6554,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread -4.5",
-       "pick": "LOCAL",
-       "prob": 0.7475,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +20.5",
-       "pick": "VISITANTE",
-       "prob": 0.7475,
-       "detail": "Local 25% · Visitante 75%",
-       "strong": true
-      },
-      {
-       "label": "Spread +18.5",
-       "pick": "VISITANTE",
-       "prob": 0.6915,
-       "detail": "Local 31% · Visitante 69%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Scaligera Basket Verona",
-     "away": "Reyer Venezia",
-     "home_logo": "data/logos/dba63e57d1b92f44.png",
-     "away_logo": "data/logos/565fa6651cf52614.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ITA",
-     "league_label": "Todas las ligas",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Reyer Venezia",
-       "prob": 0.5829600613699077,
-       "detail": "Local 42% · Visitante 58%",
-       "strong": false
-      },
-      {
-       "label": "Spread",
-       "pick": "Scaligera Basket Verona",
-       "prob": 0.5,
-       "detail": "Scaligera Basket Verona +1.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 175.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 175.5",
-       "strong": false
-      },
-      {
-       "label": "Total 183.5",
-       "pick": "UNDER",
-       "prob": 0.7031,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 167.5",
-       "pick": "OVER",
-       "prob": 0.7031,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 169.5",
-       "pick": "OVER",
-       "prob": 0.6554,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +9.5",
-       "pick": "LOCAL",
-       "prob": 0.7475,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +6.5",
-       "pick": "VISITANTE",
-       "prob": 0.7475,
-       "detail": "Local 25% · Visitante 75%",
-       "strong": true
-      },
-      {
-       "label": "Spread +4.5",
-       "pick": "VISITANTE",
-       "prob": 0.6915,
-       "detail": "Local 31% · Visitante 69%",
        "strong": true
       }
      ],
@@ -3720,6 +3220,522 @@
        "label": "Spread +10.5",
        "pick": "VISITANTE",
        "prob": 0.6924,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Atlanta Hawks",
+     "away": "Charlotte Hornets",
+     "home_logo": "data/logos/cf63c8f41affe6cc.png",
+     "away_logo": "data/logos/eaaa95dd61f91740.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Atlanta Hawks",
+       "prob": 0.6012691767170211,
+       "detail": "Local 60% · Visitante 40%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Atlanta Hawks",
+       "prob": 0.5793223974859788,
+       "detail": "Atlanta Hawks +4 · 58%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5117939798502987,
+       "detail": "Línea 218.5 · OVER 49% / UNDER 51%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 217.1",
+       "strong": false
+      },
+      {
+       "label": "Total 226.5",
+       "pick": "UNDER",
+       "prob": 0.6529,
+       "detail": "OVER 35% · UNDER 65%",
+       "strong": true
+      },
+      {
+       "label": "Total 224.5",
+       "pick": "UNDER",
+       "prob": 0.6216,
+       "detail": "OVER 38% · UNDER 62%",
+       "strong": false
+      },
+      {
+       "label": "Total 210.5",
+       "pick": "OVER",
+       "prob": 0.6083,
+       "detail": "OVER 61% · UNDER 39%",
+       "strong": false
+      },
+      {
+       "label": "Spread +12",
+       "pick": "LOCAL",
+       "prob": 0.8321,
+       "detail": "Local 83% · Visitante 17%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10",
+       "pick": "LOCAL",
+       "prob": 0.7989,
+       "detail": "Local 80% · Visitante 20%",
+       "strong": true
+      },
+      {
+       "label": "Spread +8",
+       "pick": "LOCAL",
+       "prob": 0.762,
+       "detail": "Local 76% · Visitante 24%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "ASVEL Lyon Villeurbanne",
+     "away": "JDA Dijon Basket",
+     "home_logo": "data/logos/7a94d0657f5682bd.png",
+     "away_logo": "data/logos/c3d4b64713a5ab34.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "ASVEL Lyon Villeurbanne",
+       "prob": 0.692926369147521,
+       "detail": "Local 69% · Visitante 31%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "ASVEL Lyon Villeurbanne",
+       "prob": 0.5,
+       "detail": "ASVEL Lyon Villeurbanne -6.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 174.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 174.5",
+       "strong": false
+      },
+      {
+       "label": "Total 182.5",
+       "pick": "UNDER",
+       "prob": 0.7031,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 166.5",
+       "pick": "OVER",
+       "prob": 0.7031,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 168.5",
+       "pick": "OVER",
+       "prob": 0.6554,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +1.5",
+       "pick": "LOCAL",
+       "prob": 0.7475,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +14.5",
+       "pick": "VISITANTE",
+       "prob": 0.7475,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "VISITANTE",
+       "prob": 0.6915,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "ASVEL Lyon-Villeurbanne",
+     "away": "Dijon JDA",
+     "home_logo": "data/logos/7a94d0657f5682bd.png",
+     "away_logo": "data/logos/c3d4b64713a5ab34.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "FRA",
+     "league_label": "LNB Pro A",
+     "context": "Sin histórico de liga · probabilidad base",
+     "extra": "Sin histórico de liga · probabilidad base",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "ASVEL Lyon-Villeurbanne",
+       "prob": 0.6062963362447668,
+       "detail": "Local 61% · Visitante 39%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Dijon JDA",
+       "prob": 0.5010261853358494,
+       "detail": "Dijon JDA +4.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5001130021944945,
+       "detail": "Línea 197.8 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 197.8",
+       "strong": false
+      },
+      {
+       "label": "Total 189.8",
+       "pick": "OVER",
+       "prob": 0.7032,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 205.8",
+       "pick": "UNDER",
+       "prob": 0.703,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 191.8",
+       "pick": "OVER",
+       "prob": 0.6555,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "VISITANTE",
+       "prob": 0.7483,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "LOCAL",
+       "prob": 0.7467,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "VISITANTE",
+       "prob": 0.6924,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "SC Rasta Vechta",
+     "away": "Telekom Baskets Bonn",
+     "home_logo": "data/logos/805635708751be5e.png",
+     "away_logo": "data/logos/41dceff644c63a32.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "GER",
+     "league_label": "BBL Alemania",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "SC Rasta Vechta",
+       "prob": 0.5118756127442605,
+       "detail": "Local 51% · Visitante 49%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "SC Rasta Vechta",
+       "prob": 0.5,
+       "detail": "SC Rasta Vechta -2.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 173.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 173.5",
+       "strong": false
+      },
+      {
+       "label": "Total 181.5",
+       "pick": "UNDER",
+       "prob": 0.7031,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 165.5",
+       "pick": "OVER",
+       "prob": 0.7031,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 167.5",
+       "pick": "OVER",
+       "prob": 0.6554,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +5.5",
+       "pick": "LOCAL",
+       "prob": 0.7475,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "VISITANTE",
+       "prob": 0.7475,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +8.5",
+       "pick": "VISITANTE",
+       "prob": 0.6915,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Virtus Bologna",
+     "away": "Derthona Basket",
+     "home_logo": "data/logos/214b1d1d45cd41f8.png",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "ITA",
+     "league_label": "Todas las ligas",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Virtus Bologna",
+       "prob": 0.8781579176844316,
+       "detail": "Local 88% · Visitante 12%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Virtus Bologna",
+       "prob": 0.5,
+       "detail": "Virtus Bologna -12.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 181.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 181.5",
+       "strong": false
+      },
+      {
+       "label": "Total 189.5",
+       "pick": "UNDER",
+       "prob": 0.7031,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 173.5",
+       "pick": "OVER",
+       "prob": 0.7031,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 175.5",
+       "pick": "OVER",
+       "prob": 0.6554,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread -4.5",
+       "pick": "LOCAL",
+       "prob": 0.7475,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +20.5",
+       "pick": "VISITANTE",
+       "prob": 0.7475,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +18.5",
+       "pick": "VISITANTE",
+       "prob": 0.6915,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Scaligera Basket Verona",
+     "away": "Reyer Venezia",
+     "home_logo": "data/logos/dba63e57d1b92f44.png",
+     "away_logo": "data/logos/565fa6651cf52614.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "ITA",
+     "league_label": "Todas las ligas",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Reyer Venezia",
+       "prob": 0.5829600613699077,
+       "detail": "Local 42% · Visitante 58%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "Scaligera Basket Verona",
+       "prob": 0.5,
+       "detail": "Scaligera Basket Verona +1.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 175.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 175.5",
+       "strong": false
+      },
+      {
+       "label": "Total 183.5",
+       "pick": "UNDER",
+       "prob": 0.7031,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 167.5",
+       "pick": "OVER",
+       "prob": 0.7031,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 169.5",
+       "pick": "OVER",
+       "prob": 0.6554,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +9.5",
+       "pick": "LOCAL",
+       "prob": 0.7475,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +6.5",
+       "pick": "VISITANTE",
+       "prob": 0.7475,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +4.5",
+       "pick": "VISITANTE",
+       "prob": 0.6915,
        "detail": "Local 31% · Visitante 69%",
        "strong": true
       }
@@ -4932,24 +4948,22 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 103.1,
+   "elapsed_s": 86.9,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 13,
+   "picks_total_brutos": 9,
    "picks_policy": {
     "mercados_excluidos": [],
     "min_prob": {
      "ABA": 0.75,
      "CHN": 0.65,
-     "FRA": 0.75,
      "ISR": 0.75,
-     "ITA": 0.75,
      "KOR": 0.65,
      "NBA": 0.75
     },
-    "conservados": 6,
-    "descartados": 7,
+    "conservados": 5,
+    "descartados": 4,
     "descartados_ev_extremo": 0
    }
   },
@@ -5539,21 +5553,21 @@
       {
        "label": "Moneyline",
        "pick": "Minnesota Wild",
-       "prob": 0.5599,
-       "detail": "Local 56% · Visitante 44% · Elo+ML+Poisson+mercado",
+       "prob": 0.5699,
+       "detail": "Local 57% · Visitante 43% · Elo+ML+Poisson+mercado",
        "strong": false
       },
       {
        "label": "Puck Line",
        "pick": "Winnipeg Jets +1.5",
-       "prob": 0.678,
-       "detail": "Línea +1.5 · Winnipeg Jets 68%",
+       "prob": 0.6705,
+       "detail": "Línea +1.5 · Winnipeg Jets 67%",
        "strong": true
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5333,
+       "prob": 0.5323,
        "detail": "Línea 6.5 · OVER 47% / UNDER 53%",
        "strong": false
       },
@@ -5590,14 +5604,14 @@
       {
        "label": "Puck Line",
        "pick": "Buffalo Sabres +1.5",
-       "prob": 0.6201,
+       "prob": 0.6198,
        "detail": "Línea +1.5 · Buffalo Sabres 62%",
        "strong": true
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5093,
+       "prob": 0.5088,
        "detail": "Línea 6.5 · OVER 49% / UNDER 51%",
        "strong": false
       },
@@ -5671,7 +5685,7 @@
       {
        "label": "Moneyline",
        "pick": "Boston Bruins",
-       "prob": 0.5057,
+       "prob": 0.5053,
        "detail": "Local 51% · Visitante 49% · Elo+ML+Poisson+mercado",
        "strong": false
       },
@@ -5685,7 +5699,7 @@
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5246,
+       "prob": 0.5225,
        "detail": "Línea 6.5 · OVER 48% / UNDER 52%",
        "strong": false
       },
@@ -7228,7 +7242,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 17.2,
+   "elapsed_s": 13.0,
    "sport": "hockey",
    "sport_name": "Hockey sobre hielo",
    "all_leagues": true,
