@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T20:13:36",
- "sports_total": "20 partidos",
+ "generated_at": "2026-12-26T22:09:23",
+ "sports_total": "12 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -359,7 +359,7 @@
    "message": "ATP: sin partidos pendientes · WTA: sin partidos pendientes · CHALLENGER: sin partidos pendientes",
    "picks": [],
    "predictions": [],
-   "elapsed_s": 76.3,
+   "elapsed_s": 68.5,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true
@@ -1249,7 +1249,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 6,
-   "message": "2 partidos proyectados",
+   "message": "Sin partidos pendientes para esa liga y fecha.",
    "picks": [
     {
      "match": "Cincinnati Bengals @ Indianapolis Colts",
@@ -1300,26 +1300,15 @@
      "pick": "SPREAD: Washington Commanders +16",
      "prob": 0.6843,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": ">=68% · Washington Commanders +16 · momio 1.5814 · EV +8.2%",
+     "units": null,
+     "note": null,
      "league_code": "NFL",
      "league_label": "NFL",
      "odds": 1.581,
-     "line": 16.0,
+     "line": null,
      "edge": null,
-     "ev": 0.0822,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Minnesota Vikings",
-     "away_team": "Washington Commanders",
-     "home_logo": "data/logos/44a286659f493118.png",
-     "away_logo": "data/logos/3c88255aa6732c55.png",
-     "pick_side": "AWAY",
-     "crest_team": "Washington Commanders",
-     "crest_logo": "data/logos/3c88255aa6732c55.png",
-     "ev_alto": true,
-     "kelly_pct": 3.52
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Washington Commanders @ Minnesota Vikings",
@@ -1327,26 +1316,15 @@
      "pick": "TOTAL: OVER 32.5",
      "prob": 0.6224,
      "tier": "BUENO",
-     "units": "1.0",
-     "note": ">=62% · línea 32.5 · momio 1.7519 · EV +9.0%",
+     "units": null,
+     "note": null,
      "league_code": "NFL",
      "league_label": "NFL",
      "odds": 1.752,
-     "line": 32.5,
+     "line": null,
      "edge": null,
-     "ev": 0.0904,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Minnesota Vikings",
-     "away_team": "Washington Commanders",
-     "home_logo": "data/logos/44a286659f493118.png",
-     "away_logo": "data/logos/3c88255aa6732c55.png",
-     "pick_side": "OVER",
-     "crest_team": "Minnesota Vikings",
-     "crest_logo": "data/logos/44a286659f493118.png",
-     "ev_alto": true,
-     "kelly_pct": 3.01
+     "ev": null,
+     "estado": "PENDIENTE"
     }
    ],
    "predictions": [
@@ -1615,21 +1593,10 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 11.9,
+   "elapsed_s": 0.0,
    "sport": "amfut",
    "sport_name": "NFL/NCAAF",
-   "all_leagues": true,
-   "picks_total_brutos": 3,
-   "picks_policy": {
-    "mercados_excluidos": [],
-    "min_prob": {
-     "NCAAF": 0.7,
-     "NFL": 0.7
-    },
-    "conservados": 2,
-    "descartados": 1,
-    "descartados_ev_extremo": 0
-   }
+   "all_leagues": true
   },
   "basquet": {
    "ok": true,
@@ -1637,7 +1604,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 37,
-   "message": "15 partidos proyectados",
+   "message": "12 partidos proyectados",
    "picks": [
     {
      "match": "Fenerbahce @ Merkezefendi Denizli Basket",
@@ -1808,264 +1775,6 @@
     }
    ],
    "predictions": [
-    {
-     "home": "Orlando Magic",
-     "away": "Toronto Raptors",
-     "home_logo": "data/logos/c33137a96afd32e8.png",
-     "away_logo": "data/logos/ddc2d6ce3c0f9989.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NBA",
-     "league_label": "NBA",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Orlando Magic",
-       "prob": 0.6302146942497131,
-       "detail": "Local 63% · Visitante 37%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Orlando Magic",
-       "prob": 0.5148862501382083,
-       "detail": "Orlando Magic -4.5 · 51%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.554096109930929,
-       "detail": "Línea 215.5 · OVER 55% / UNDER 45%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 222.0",
-       "strong": false
-      },
-      {
-       "label": "Total 207.5",
-       "pick": "OVER",
-       "prob": 0.7278,
-       "detail": "OVER 73% · UNDER 27%",
-       "strong": true
-      },
-      {
-       "label": "Total 209.5",
-       "pick": "OVER",
-       "prob": 0.6994,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 211.5",
-       "pick": "OVER",
-       "prob": 0.6697,
-       "detail": "OVER 67% · UNDER 33%",
-       "strong": true
-      },
-      {
-       "label": "Spread +3.5",
-       "pick": "LOCAL",
-       "prob": 0.7169,
-       "detail": "Local 72% · Visitante 28%",
-       "strong": true
-      },
-      {
-       "label": "Spread +1.5",
-       "pick": "LOCAL",
-       "prob": 0.6733,
-       "detail": "Local 67% · Visitante 33%",
-       "strong": true
-      },
-      {
-       "label": "Spread +12.5",
-       "pick": "VISITANTE",
-       "prob": 0.6644,
-       "detail": "Local 34% · Visitante 66%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Chicago Bulls",
-     "away": "Detroit Pistons",
-     "home_logo": "data/logos/2e625f4650dda191.png",
-     "away_logo": "data/logos/28a3da947d54630b.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NBA",
-     "league_label": "NBA",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Detroit Pistons",
-       "prob": 0.5523838576345067,
-       "detail": "Local 45% · Visitante 55%",
-       "strong": false
-      },
-      {
-       "label": "Spread",
-       "pick": "Chicago Bulls",
-       "prob": 0.5633110318832959,
-       "detail": "Chicago Bulls +4.5 · 56%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.53529992078984,
-       "detail": "Línea 225.5 · OVER 46% / UNDER 54%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 221.3",
-       "strong": false
-      },
-      {
-       "label": "Total 233.5",
-       "pick": "UNDER",
-       "prob": 0.6954,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 231.5",
-       "pick": "UNDER",
-       "prob": 0.6656,
-       "detail": "OVER 33% · UNDER 67%",
-       "strong": true
-      },
-      {
-       "label": "Total 229.5",
-       "pick": "UNDER",
-       "prob": 0.6347,
-       "detail": "OVER 37% · UNDER 63%",
-       "strong": false
-      },
-      {
-       "label": "Spread +12.5",
-       "pick": "LOCAL",
-       "prob": 0.7933,
-       "detail": "Local 79% · Visitante 21%",
-       "strong": true
-      },
-      {
-       "label": "Spread +10.5",
-       "pick": "LOCAL",
-       "prob": 0.7559,
-       "detail": "Local 76% · Visitante 24%",
-       "strong": true
-      },
-      {
-       "label": "Spread +8.5",
-       "pick": "LOCAL",
-       "prob": 0.7151,
-       "detail": "Local 72% · Visitante 28%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Dallas Mavericks",
-     "away": "Phoenix Suns",
-     "home_logo": "data/logos/0c8e5563b51acd1e.png",
-     "away_logo": "data/logos/9d9eacf3b681ebcc.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NBA",
-     "league_label": "NBA",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Dallas Mavericks",
-       "prob": 0.6287206214887889,
-       "detail": "Local 63% · Visitante 37%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Dallas Mavericks",
-       "prob": 0.546101441501722,
-       "detail": "Dallas Mavericks -2.5 · 55%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5470427783974185,
-       "detail": "Línea 220.5 · OVER 55% / UNDER 45%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 226.2",
-       "strong": false
-      },
-      {
-       "label": "Total 212.5",
-       "pick": "OVER",
-       "prob": 0.7158,
-       "detail": "OVER 72% · UNDER 28%",
-       "strong": true
-      },
-      {
-       "label": "Total 214.5",
-       "pick": "OVER",
-       "prob": 0.6869,
-       "detail": "OVER 69% · UNDER 31%",
-       "strong": true
-      },
-      {
-       "label": "Total 216.5",
-       "pick": "OVER",
-       "prob": 0.6567,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +5.5",
-       "pick": "LOCAL",
-       "prob": 0.7675,
-       "detail": "Local 77% · Visitante 23%",
-       "strong": true
-      },
-      {
-       "label": "Spread +3.5",
-       "pick": "LOCAL",
-       "prob": 0.7277,
-       "detail": "Local 73% · Visitante 27%",
-       "strong": true
-      },
-      {
-       "label": "Spread +1.5",
-       "pick": "LOCAL",
-       "prob": 0.6848,
-       "detail": "Local 68% · Visitante 32%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
     {
      "home": "LA Clippers",
      "away": "Memphis Grizzlies",
@@ -3092,6 +2801,264 @@
        "pick": "VISITANTE",
        "prob": 0.6924,
        "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Orlando Magic",
+     "away": "Toronto Raptors",
+     "home_logo": "data/logos/c33137a96afd32e8.png",
+     "away_logo": "data/logos/ddc2d6ce3c0f9989.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Orlando Magic",
+       "prob": 0.6302146942497131,
+       "detail": "Local 63% · Visitante 37%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Orlando Magic",
+       "prob": 0.5148862501382083,
+       "detail": "Orlando Magic -4.5 · 51%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.554096109930929,
+       "detail": "Línea 215.5 · OVER 55% / UNDER 45%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 222.0",
+       "strong": false
+      },
+      {
+       "label": "Total 207.5",
+       "pick": "OVER",
+       "prob": 0.7278,
+       "detail": "OVER 73% · UNDER 27%",
+       "strong": true
+      },
+      {
+       "label": "Total 209.5",
+       "pick": "OVER",
+       "prob": 0.6994,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 211.5",
+       "pick": "OVER",
+       "prob": 0.6697,
+       "detail": "OVER 67% · UNDER 33%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "LOCAL",
+       "prob": 0.7169,
+       "detail": "Local 72% · Visitante 28%",
+       "strong": true
+      },
+      {
+       "label": "Spread +1.5",
+       "pick": "LOCAL",
+       "prob": 0.6733,
+       "detail": "Local 67% · Visitante 33%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "VISITANTE",
+       "prob": 0.6644,
+       "detail": "Local 34% · Visitante 66%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Chicago Bulls",
+     "away": "Detroit Pistons",
+     "home_logo": "data/logos/2e625f4650dda191.png",
+     "away_logo": "data/logos/28a3da947d54630b.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Detroit Pistons",
+       "prob": 0.5523838576345067,
+       "detail": "Local 45% · Visitante 55%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "Chicago Bulls",
+       "prob": 0.5633110318832959,
+       "detail": "Chicago Bulls +4.5 · 56%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.53529992078984,
+       "detail": "Línea 225.5 · OVER 46% / UNDER 54%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 221.3",
+       "strong": false
+      },
+      {
+       "label": "Total 233.5",
+       "pick": "UNDER",
+       "prob": 0.6954,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 231.5",
+       "pick": "UNDER",
+       "prob": 0.6656,
+       "detail": "OVER 33% · UNDER 67%",
+       "strong": true
+      },
+      {
+       "label": "Total 229.5",
+       "pick": "UNDER",
+       "prob": 0.6347,
+       "detail": "OVER 37% · UNDER 63%",
+       "strong": false
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "LOCAL",
+       "prob": 0.7933,
+       "detail": "Local 79% · Visitante 21%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "LOCAL",
+       "prob": 0.7559,
+       "detail": "Local 76% · Visitante 24%",
+       "strong": true
+      },
+      {
+       "label": "Spread +8.5",
+       "pick": "LOCAL",
+       "prob": 0.7151,
+       "detail": "Local 72% · Visitante 28%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Dallas Mavericks",
+     "away": "Phoenix Suns",
+     "home_logo": "data/logos/0c8e5563b51acd1e.png",
+     "away_logo": "data/logos/9d9eacf3b681ebcc.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Dallas Mavericks",
+       "prob": 0.6287206214887889,
+       "detail": "Local 63% · Visitante 37%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Dallas Mavericks",
+       "prob": 0.546101441501722,
+       "detail": "Dallas Mavericks -2.5 · 55%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5470427783974185,
+       "detail": "Línea 220.5 · OVER 55% / UNDER 45%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 226.2",
+       "strong": false
+      },
+      {
+       "label": "Total 212.5",
+       "pick": "OVER",
+       "prob": 0.7158,
+       "detail": "OVER 72% · UNDER 28%",
+       "strong": true
+      },
+      {
+       "label": "Total 214.5",
+       "pick": "OVER",
+       "prob": 0.6869,
+       "detail": "OVER 69% · UNDER 31%",
+       "strong": true
+      },
+      {
+       "label": "Total 216.5",
+       "pick": "OVER",
+       "prob": 0.6567,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +5.5",
+       "pick": "LOCAL",
+       "prob": 0.7675,
+       "detail": "Local 77% · Visitante 23%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "LOCAL",
+       "prob": 0.7277,
+       "detail": "Local 73% · Visitante 27%",
+       "strong": true
+      },
+      {
+       "label": "Spread +1.5",
+       "pick": "LOCAL",
+       "prob": 0.6848,
+       "detail": "Local 68% · Visitante 32%",
        "strong": true
       }
      ],
@@ -4991,22 +4958,21 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 94.5,
+   "elapsed_s": 52.9,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 9,
+   "picks_total_brutos": 8,
    "picks_policy": {
     "mercados_excluidos": [],
     "min_prob": {
      "ABA": 0.75,
      "CHN": 0.65,
      "ISR": 0.75,
-     "KOR": 0.65,
-     "NBA": 0.75
+     "KOR": 0.65
     },
     "conservados": 5,
-    "descartados": 4,
+    "descartados": 3,
     "descartados_ev_extremo": 0
    }
   },
@@ -5030,7 +4996,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 45,
-   "message": "3 partidos proyectados",
+   "message": "Sin partidos de hockey con cuotas para esa fecha.",
    "picks": [
     {
      "match": "Torpedo @ Lada",
@@ -5196,28 +5162,17 @@
      "match": "Utah Mammoth @ Los Angeles Kings",
      "market": "Spread",
      "pick": "SPREAD: Los Angeles Kings +1.5",
-     "pick_side": "HOME",
      "prob": 0.7524,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": ">=75% · Los Angeles Kings +1.5 · momio 1.4255 · EV +7.3%",
+     "units": null,
+     "note": null,
      "league_code": "NHL",
      "league_label": "NHL",
-     "odds": 1.425,
-     "line": 1.5,
+     "odds": 1.415,
+     "line": null,
      "edge": null,
-     "ev": 0.0725,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Los Angeles Kings",
-     "away_team": "Utah Mammoth",
-     "home_logo": "data/logos/22a634c175087e30.png",
-     "away_logo": "data/logos/fa4d141685f5d7e7.png",
-     "crest_team": "Los Angeles Kings",
-     "crest_logo": "data/logos/22a634c175087e30.png",
-     "ev_alto": true,
-     "kelly_pct": 4.25
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "HK Dukla Michalovce @ HC Kosice",
@@ -5399,28 +5354,17 @@
      "match": "Vegas Golden Knights @ San Jose Sharks",
      "market": "Spread",
      "pick": "SPREAD: San Jose Sharks +1.5",
-     "pick_side": "HOME",
      "prob": 0.7009,
      "tier": "BUENO",
-     "units": "1.0",
-     "note": ">=70% · San Jose Sharks +1.5 · momio 1.565 · EV +9.7%",
+     "units": null,
+     "note": null,
      "league_code": "NHL",
      "league_label": "NHL",
-     "odds": 1.565,
-     "line": 1.5,
+     "odds": 1.581,
+     "line": null,
      "edge": null,
-     "ev": 0.0969,
-     "convergence": false,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "San Jose Sharks",
-     "away_team": "Vegas Golden Knights",
-     "home_logo": "data/logos/a89df605eef1778d.png",
-     "away_logo": "data/logos/c9cec0d9e75fa987.png",
-     "crest_team": "San Jose Sharks",
-     "crest_logo": "data/logos/a89df605eef1778d.png",
-     "ev_alto": true,
-     "kelly_pct": 4.29
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "New Jersey Devils @ Buffalo Sabres",
@@ -7241,20 +7185,11 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 24.8,
+   "elapsed_s": 0.0,
    "sport": "hockey",
    "sport_name": "Hockey sobre hielo",
-   "all_leagues": true,
-   "picks_total_brutos": 2,
-   "picks_policy": {
-    "mercados_excluidos": [],
-    "min_prob": {
-     "NHL": 0.7
-    },
-    "conservados": 2,
-    "descartados": 0,
-    "descartados_ev_extremo": 0
-   }
+   "all_leagues": true
   }
- }
+ },
+ "historico": true
 }
