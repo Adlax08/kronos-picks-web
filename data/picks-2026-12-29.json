@@ -1,0 +1,5643 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-28T17:17:25",
+ "sports_total": "65 partidos",
+ "sports": [
+  {
+   "key": "beisbol",
+   "name": "Béisbol",
+   "icon": "sports_baseball",
+   "parent": "",
+   "hidden": false,
+   "leagues": [
+    {
+     "code": "MLB",
+     "name": "Major League"
+    },
+    {
+     "code": "KBO",
+     "name": "KBO League"
+    },
+    {
+     "code": "NPB",
+     "name": "Nippon Baseball"
+    }
+   ]
+  },
+  {
+   "key": "tenis",
+   "name": "Tenis",
+   "icon": "sports_tennis",
+   "parent": "",
+   "hidden": false,
+   "leagues": [
+    {
+     "code": "ATP",
+     "name": "ATP Tour"
+    },
+    {
+     "code": "WTA",
+     "name": "WTA Tour"
+    },
+    {
+     "code": "CHA",
+     "name": "ATP Challenger Tour"
+    }
+   ]
+  },
+  {
+   "key": "futbol",
+   "name": "Fútbol",
+   "icon": "sports_soccer",
+   "parent": "",
+   "hidden": false,
+   "leagues": [
+    {
+     "code": "ENG",
+     "name": "Premier League"
+    },
+    {
+     "code": "ESP",
+     "name": "La Liga"
+    },
+    {
+     "code": "ITA",
+     "name": "Serie A"
+    },
+    {
+     "code": "GER",
+     "name": "Bundesliga"
+    },
+    {
+     "code": "FRA",
+     "name": "Ligue 1"
+    },
+    {
+     "code": "NED",
+     "name": "Eredivisie"
+    },
+    {
+     "code": "POR",
+     "name": "Primeira Liga"
+    },
+    {
+     "code": "KSA",
+     "name": "Saudi Pro League"
+    },
+    {
+     "code": "FAC",
+     "name": "FA Cup"
+    },
+    {
+     "code": "CAR",
+     "name": "Carabao Cup"
+    },
+    {
+     "code": "CDR",
+     "name": "Copa del Rey"
+    },
+    {
+     "code": "CI",
+     "name": "Coppa Italia"
+    },
+    {
+     "code": "CDF",
+     "name": "Coupe de France"
+    },
+    {
+     "code": "DFB",
+     "name": "DFB Pokal"
+    },
+    {
+     "code": "WCH",
+     "name": "Champions Femenina"
+    },
+    {
+     "code": "MXF",
+     "name": "Liga MX Femenil"
+    },
+    {
+     "code": "NWS",
+     "name": "NWSL"
+    },
+    {
+     "code": "WSL",
+     "name": "WSL (Inglaterra)"
+    },
+    {
+     "code": "D1F",
+     "name": "D1 Féminine"
+    },
+    {
+     "code": "LGF",
+     "name": "Liga F (España)"
+    },
+    {
+     "code": "UCL",
+     "name": "Champions League"
+    },
+    {
+     "code": "UEL",
+     "name": "Europa League"
+    },
+    {
+     "code": "UECL",
+     "name": "Conference League"
+    },
+    {
+     "code": "MEX",
+     "name": "Liga MX"
+    },
+    {
+     "code": "LIB",
+     "name": "Copa Libertadores"
+    },
+    {
+     "code": "SUD",
+     "name": "Copa Sudamericana"
+    },
+    {
+     "code": "AMI",
+     "name": "Amistosos Int. (Selecciones)"
+    },
+    {
+     "code": "UNL",
+     "name": "UEFA Nations League"
+    },
+    {
+     "code": "CNL",
+     "name": "Concacaf Nations League"
+    },
+    {
+     "code": "AFQ",
+     "name": "Clasificatoria AFCON"
+    },
+    {
+     "code": "AFN",
+     "name": "Copa Africana de Naciones"
+    }
+   ]
+  },
+  {
+   "key": "amfut",
+   "name": "NFL/NCAAF",
+   "icon": "sports_football",
+   "parent": "",
+   "hidden": false,
+   "leagues": [
+    {
+     "code": "NFL",
+     "name": "NFL"
+    },
+    {
+     "code": "NCAAF",
+     "name": "NCAAF (College)"
+    }
+   ]
+  },
+  {
+   "key": "basquet",
+   "name": "Básquetbol",
+   "icon": "sports_basketball",
+   "parent": "",
+   "hidden": false,
+   "leagues": [
+    {
+     "code": "NBA",
+     "name": "NBA"
+    },
+    {
+     "code": "WNBA",
+     "name": "WNBA"
+    },
+    {
+     "code": "NCAA",
+     "name": "NCAA (College)"
+    },
+    {
+     "code": "EUR",
+     "name": "Euroliga"
+    },
+    {
+     "code": "KOR",
+     "name": "KBL Corea"
+    },
+    {
+     "code": "CHN",
+     "name": "CBA China"
+    },
+    {
+     "code": "FRA",
+     "name": "LNB Pro A"
+    },
+    {
+     "code": "ESP",
+     "name": "Liga ACB"
+    },
+    {
+     "code": "GER",
+     "name": "BBL Alemania"
+    },
+    {
+     "code": "TUR",
+     "name": "BSL Turquia"
+    },
+    {
+     "code": "ITA",
+     "name": "Lega A Italia"
+    },
+    {
+     "code": "GRE",
+     "name": "Basket League Grecia"
+    },
+    {
+     "code": "ISR",
+     "name": "Liga de Israel"
+    },
+    {
+     "code": "ABA",
+     "name": "ABA Liga (Adriatico)"
+    },
+    {
+     "code": "LTU",
+     "name": "LKL Lituania"
+    }
+   ]
+  },
+  {
+   "key": "esports",
+   "name": "Esports",
+   "icon": "sports_esports",
+   "parent": "",
+   "hidden": false,
+   "leagues": [
+    {
+     "code": "CS2",
+     "name": "Counter-Strike 2"
+    },
+    {
+     "code": "DOTA",
+     "name": "Dota 2"
+    },
+    {
+     "code": "LOL",
+     "name": "League of Legends"
+    },
+    {
+     "code": "VAL",
+     "name": "Valorant"
+    }
+   ]
+  },
+  {
+   "key": "hockey",
+   "name": "Hockey sobre hielo",
+   "icon": "sports_hockey",
+   "parent": "",
+   "hidden": false,
+   "leagues": [
+    {
+     "code": "NHL",
+     "name": "NHL"
+    },
+    {
+     "code": "SHL",
+     "name": "SHL (Suecia)"
+    },
+    {
+     "code": "LII",
+     "name": "Liiga (Finlandia)"
+    },
+    {
+     "code": "DEL",
+     "name": "DEL (Alemania)"
+    },
+    {
+     "code": "CZE",
+     "name": "Extraliga (Chequia)"
+    },
+    {
+     "code": "SUI",
+     "name": "National League (Suiza)"
+    },
+    {
+     "code": "SVK",
+     "name": "Extraliga (Eslovaquia)"
+    },
+    {
+     "code": "KHL",
+     "name": "KHL (Rusia)"
+    },
+    {
+     "code": "MHL",
+     "name": "MHL (Rusia juvenil)"
+    }
+   ]
+  }
+ ],
+ "results": {
+  "beisbol": {
+   "ok": true,
+   "date": "2026-12-29",
+   "league": "ALL",
+   "league_label": "Todas las ligas",
+   "sport": "beisbol",
+   "sport_name": "Béisbol",
+   "all_leagues": true,
+   "n": 0,
+   "picks": [],
+   "predictions": [],
+   "message": "0 partidos proyectados",
+   "elapsed_s": 0.0
+  },
+  "tenis": {
+   "ok": true,
+   "date": "2026-12-29",
+   "league": "ALL",
+   "league_label": "Todas las ligas",
+   "n": 0,
+   "message": "ATP: sin partidos pendientes · WTA: sin partidos pendientes · CHALLENGER: sin partidos pendientes",
+   "picks": [],
+   "predictions": [],
+   "elapsed_s": 3.4,
+   "sport": "tenis",
+   "sport_name": "Tenis",
+   "all_leagues": true
+  },
+  "futbol": {
+   "ok": true,
+   "date": "2026-12-29",
+   "league": "ALL",
+   "league_label": "Todas las ligas",
+   "n": 5,
+   "message": "5 partidos proyectados",
+   "picks": [
+    {
+     "match": "Benfica vs Sporting CP",
+     "market": "Doble Oportunidad",
+     "pick": "DO: 1X",
+     "prob": 0.8347457752213521,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": "EV +1.0% · >=75%",
+     "odds": 1.2101,
+     "line": null,
+     "edge": null,
+     "ev": 0.0101,
+     "convergence": true,
+     "odds_provider": "PropLine",
+     "odds_checked_at": "2026-12-28T23:15:09.951990+00:00",
+     "league_code": "POR",
+     "league_label": "Primeira Liga",
+     "home_team": "Benfica",
+     "away_team": "Sporting CP",
+     "home_logo": "data/logos/dc44160ee3247344.png",
+     "away_logo": "data/logos/7056c4c11bf379fb.png",
+     "crest_team": "Benfica",
+     "crest_logo": "data/logos/dc44160ee3247344.png",
+     "ev_alto": false,
+     "kelly_pct": 1.2
+    },
+    {
+     "match": "Hull City vs Leeds United",
+     "market": "O/U 1.5",
+     "pick": "O/U 1.5: OVER",
+     "prob": 0.7743005468651737,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": ">=75% · sin cuota",
+     "odds": null,
+     "line": 1.5,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "league_code": "ENG",
+     "league_label": "Premier League",
+     "home_team": "Hull City",
+     "away_team": "Leeds United",
+     "home_logo": "data/logos/ee617980c57f8611.png",
+     "away_logo": "data/logos/5fa4f83bef4b6c53.png",
+     "crest_team": "Hull City",
+     "crest_logo": "data/logos/ee617980c57f8611.png"
+    },
+    {
+     "match": "Casa Pia vs FC Famalicao",
+     "market": "Doble Oportunidad",
+     "pick": "DO: X2",
+     "prob": 0.757209972384694,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": ">=75% · sin cuota",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "league_code": "POR",
+     "league_label": "Primeira Liga",
+     "home_team": "Casa Pia",
+     "away_team": "FC Famalicao",
+     "home_logo": "data/logos/63aec95c192e1063.png",
+     "away_logo": "data/logos/6ddbcc813b15299f.png",
+     "crest_team": "FC Famalicao",
+     "crest_logo": "data/logos/6ddbcc813b15299f.png"
+    },
+    {
+     "match": "Casa Pia vs FC Famalicao",
+     "market": "O/U 1.5",
+     "pick": "O/U 1.5: OVER",
+     "prob": 0.7436667132655024,
+     "tier": "BUENO",
+     "units": "1.0",
+     "note": ">=70% · sin cuota",
+     "odds": null,
+     "line": 1.5,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "league_code": "POR",
+     "league_label": "Primeira Liga",
+     "home_team": "Casa Pia",
+     "away_team": "FC Famalicao",
+     "home_logo": "data/logos/63aec95c192e1063.png",
+     "away_logo": "data/logos/6ddbcc813b15299f.png",
+     "crest_team": "Casa Pia",
+     "crest_logo": "data/logos/63aec95c192e1063.png"
+    },
+    {
+     "match": "Hull City vs Leeds United",
+     "market": "Doble Oportunidad",
+     "pick": "DO: 12",
+     "prob": 0.7010460039143221,
+     "tier": "BUENO",
+     "units": "1.0",
+     "note": ">=70% · sin cuota",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "league_code": "ENG",
+     "league_label": "Premier League",
+     "home_team": "Hull City",
+     "away_team": "Leeds United",
+     "home_logo": "data/logos/ee617980c57f8611.png",
+     "away_logo": "data/logos/5fa4f83bef4b6c53.png",
+     "crest_team": "Hull City",
+     "crest_logo": "data/logos/ee617980c57f8611.png"
+    },
+    {
+     "match": "Everton vs Manchester City",
+     "market": "O/U 2.5",
+     "pick": "O/U 2.5: OVER",
+     "prob": 0.6518686025307352,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": "EV +7.5% · >=65%",
+     "odds": 1.649,
+     "line": 2.5,
+     "edge": null,
+     "ev": 0.0749,
+     "convergence": true,
+     "odds_provider": "PropLine",
+     "odds_checked_at": "2026-12-28T23:15:09.951990+00:00",
+     "league_code": "ENG",
+     "league_label": "Premier League",
+     "home_team": "Everton",
+     "away_team": "Manchester City",
+     "home_logo": "data/logos/5abdbecc28be4703.png",
+     "away_logo": "data/logos/8b06f10d6baaeabb.png",
+     "crest_team": "Everton",
+     "crest_logo": "data/logos/5abdbecc28be4703.png",
+     "ev_alto": true,
+     "kelly_pct": 2.89
+    }
+   ],
+   "predictions": [
+    {
+     "home": "Hull City",
+     "away": "Leeds United",
+     "home_logo": "data/logos/ee617980c57f8611.png",
+     "away_logo": "data/logos/5fa4f83bef4b6c53.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "ENG",
+     "league_label": "Premier League",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "1X2",
+       "pick": "Hull City",
+       "prob": 0.36265900773077114,
+       "detail": "Local 36% · Empate 30% · Visitante 34%",
+       "strong": false
+      },
+      {
+       "label": "Doble Oportunidad",
+       "pick": "12",
+       "prob": 0.7010460039143221,
+       "detail": "1X 66% · X2 64% · 12 70%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 2.5",
+       "pick": "OVER",
+       "prob": 0.5268825517496825,
+       "detail": "OVER 2.5 goles · 53%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 1.5",
+       "pick": "OVER",
+       "prob": 0.7743005468651737,
+       "detail": "OVER 1.5 goles · 77%",
+       "strong": false
+      },
+      {
+       "label": "BTTS (Ambos marcan)",
+       "pick": "SÍ",
+       "prob": 0.5353220360986121,
+       "detail": "BTTS Sí 54%",
+       "strong": false
+      },
+      {
+       "label": "Total Goles",
+       "pick": "-",
+       "prob": null,
+       "detail": "Goles esperados 2.78",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Asiático",
+       "pick": "AWAY +1.5",
+       "prob": 0.8509994629314622,
+       "detail": "Línea +1.5 · AWAY 85%",
+       "strong": true
+      },
+      {
+       "label": "Equipo O/U 1.5",
+       "pick": "VISITANTE UNDER",
+       "prob": 0.6868088007935925,
+       "detail": "VISITANTE UNDER 1.5 goles 69%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false,
+     "scoreboard": {
+      "context": "1-1 12.3% · 1-0 8.8% · 2-1 8.5%",
+      "markets": [
+       {
+        "label": "Marcador",
+        "pick": "1-1",
+        "prob": 0.1234,
+        "detail": "12.3%",
+        "strong": true
+       },
+       {
+        "label": "Marcador",
+        "pick": "1-0",
+        "prob": 0.0878,
+        "detail": "8.8%",
+        "strong": false
+       },
+       {
+        "label": "Marcador",
+        "pick": "2-1",
+        "prob": 0.0847,
+        "detail": "8.5%",
+        "strong": false
+       }
+      ],
+      "score_pick": "1-1",
+      "score_prob": 0.1234,
+      "league_label": "Premier League"
+     }
+    },
+    {
+     "home": "Tottenham Hotspur",
+     "away": "Brighton & Hove Albion",
+     "home_logo": "data/logos/a995c6181a4f743f.png",
+     "away_logo": "data/logos/272eb8bf479b8427.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "ENG",
+     "league_label": "Premier League",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "1X2",
+       "pick": "Brighton & Hove Albion",
+       "prob": 0.39224526569500323,
+       "detail": "Local 29% · Empate 32% · Visitante 39%",
+       "strong": false
+      },
+      {
+       "label": "Doble Oportunidad",
+       "pick": "X2",
+       "prob": 0.7099402524893668,
+       "detail": "1X 61% · X2 71% · 12 68%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 2.5",
+       "pick": "UNDER",
+       "prob": 0.540712251306303,
+       "detail": "UNDER 2.5 goles · 46%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 1.5",
+       "pick": "OVER",
+       "prob": 0.6825485836091325,
+       "detail": "OVER 1.5 goles · 68%",
+       "strong": false
+      },
+      {
+       "label": "BTTS (Ambos marcan)",
+       "pick": "NO",
+       "prob": 0.515251516493128,
+       "detail": "BTTS Sí 48%",
+       "strong": false
+      },
+      {
+       "label": "Total Goles",
+       "pick": "-",
+       "prob": null,
+       "detail": "Goles esperados 2.49",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Asiático",
+       "pick": "AWAY +1.5",
+       "prob": 0.8457221158120585,
+       "detail": "Línea +1.5 · AWAY 85%",
+       "strong": true
+      },
+      {
+       "label": "Equipo O/U 1.5",
+       "pick": "VISITANTE UNDER",
+       "prob": 0.8053396316201835,
+       "detail": "VISITANTE UNDER 1.5 goles 81%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false,
+     "scoreboard": {
+      "context": "1-1 12.9% · 0-1 11.2% · 1-0 9.5%",
+      "markets": [
+       {
+        "label": "Marcador",
+        "pick": "1-1",
+        "prob": 0.1294,
+        "detail": "12.9%",
+        "strong": true
+       },
+       {
+        "label": "Marcador",
+        "pick": "0-1",
+        "prob": 0.1115,
+        "detail": "11.2%",
+        "strong": false
+       },
+       {
+        "label": "Marcador",
+        "pick": "1-0",
+        "prob": 0.095,
+        "detail": "9.5%",
+        "strong": false
+       }
+      ],
+      "score_pick": "1-1",
+      "score_prob": 0.1294,
+      "league_label": "Premier League"
+     }
+    },
+    {
+     "home": "Everton",
+     "away": "Manchester City",
+     "home_logo": "data/logos/5abdbecc28be4703.png",
+     "away_logo": "data/logos/8b06f10d6baaeabb.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "ENG",
+     "league_label": "Premier League",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "1X2",
+       "pick": "Manchester City",
+       "prob": 0.5265499264466189,
+       "detail": "Local 23% · Empate 24% · Visitante 53%",
+       "strong": false
+      },
+      {
+       "label": "Doble Oportunidad",
+       "pick": "X2",
+       "prob": 0.7690362790844061,
+       "detail": "1X 47% · X2 77% · 12 76%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 2.5",
+       "pick": "OVER",
+       "prob": 0.6518686025307352,
+       "detail": "OVER 2.5 goles · 65%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 1.5",
+       "pick": "OVER",
+       "prob": 0.8492051250897179,
+       "detail": "OVER 1.5 goles · 85%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under casa",
+       "pick": "-",
+       "prob": null,
+       "detail": "Línea 2.5 · OVER 1.65 · UNDER 2.60",
+       "strong": false
+      },
+      {
+       "label": "BTTS (Ambos marcan)",
+       "pick": "SÍ",
+       "prob": 0.6502170249040757,
+       "detail": "BTTS Sí 65%",
+       "strong": false
+      },
+      {
+       "label": "Total Goles",
+       "pick": "-",
+       "prob": null,
+       "detail": "Goles esperados 3.32",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Asiático",
+       "pick": "AWAY +1.5",
+       "prob": 0.7676515914036176,
+       "detail": "Línea +1.5 · AWAY 77%",
+       "strong": true
+      },
+      {
+       "label": "Equipo O/U 1.5",
+       "pick": "LOCAL OVER",
+       "prob": 0.5646712698893519,
+       "detail": "LOCAL OVER 1.5 goles 56%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false,
+     "scoreboard": {
+      "context": "1-1 9.7% · 1-2 9.3% · 0-2 7.3%",
+      "markets": [
+       {
+        "label": "Marcador",
+        "pick": "1-1",
+        "prob": 0.0968,
+        "detail": "9.7%",
+        "strong": true
+       },
+       {
+        "label": "Marcador",
+        "pick": "1-2",
+        "prob": 0.0931,
+        "detail": "9.3%",
+        "strong": false
+       },
+       {
+        "label": "Marcador",
+        "pick": "0-2",
+        "prob": 0.0731,
+        "detail": "7.3%",
+        "strong": false
+       }
+      ],
+      "score_pick": "1-1",
+      "score_prob": 0.0968,
+      "league_label": "Premier League"
+     }
+    },
+    {
+     "home": "Casa Pia",
+     "away": "FC Famalicao",
+     "home_logo": "data/logos/63aec95c192e1063.png",
+     "away_logo": "data/logos/6ddbcc813b15299f.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "POR",
+     "league_label": "Primeira Liga",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "1X2",
+       "pick": "FC Famalicao",
+       "prob": 0.4859583406789298,
+       "detail": "Local 24% · Empate 27% · Visitante 49%",
+       "strong": false
+      },
+      {
+       "label": "Doble Oportunidad",
+       "pick": "X2",
+       "prob": 0.757209972384694,
+       "detail": "1X 51% · X2 76% · 12 73%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 2.5",
+       "pick": "UNDER",
+       "prob": 0.5252263022741637,
+       "detail": "UNDER 2.5 goles · 47%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 1.5",
+       "pick": "OVER",
+       "prob": 0.7436667132655024,
+       "detail": "OVER 1.5 goles · 74%",
+       "strong": false
+      },
+      {
+       "label": "BTTS (Ambos marcan)",
+       "pick": "SÍ",
+       "prob": 0.5306356602374558,
+       "detail": "BTTS Sí 53%",
+       "strong": false
+      },
+      {
+       "label": "Total Goles",
+       "pick": "-",
+       "prob": null,
+       "detail": "Goles esperados 2.58",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Asiático",
+       "pick": "AWAY +1.5",
+       "prob": 0.8794572828039781,
+       "detail": "Línea +1.5 · AWAY 88%",
+       "strong": true
+      },
+      {
+       "label": "Equipo O/U 1.5",
+       "pick": "LOCAL UNDER",
+       "prob": 0.7085118910986223,
+       "detail": "LOCAL UNDER 1.5 goles 71%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false,
+     "scoreboard": {
+      "context": "1-1 12.2% · 0-1 11.9% · 1-2 9.3%",
+      "markets": [
+       {
+        "label": "Marcador",
+        "pick": "1-1",
+        "prob": 0.1222,
+        "detail": "12.2%",
+        "strong": true
+       },
+       {
+        "label": "Marcador",
+        "pick": "0-1",
+        "prob": 0.1192,
+        "detail": "11.9%",
+        "strong": false
+       },
+       {
+        "label": "Marcador",
+        "pick": "1-2",
+        "prob": 0.0932,
+        "detail": "9.3%",
+        "strong": false
+       }
+      ],
+      "score_pick": "1-1",
+      "score_prob": 0.1222,
+      "league_label": "Primeira Liga"
+     }
+    },
+    {
+     "home": "Benfica",
+     "away": "Sporting CP",
+     "home_logo": "data/logos/dc44160ee3247344.png",
+     "away_logo": "data/logos/7056c4c11bf379fb.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "POR",
+     "league_label": "Primeira Liga",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "1X2",
+       "pick": "Benfica",
+       "prob": 0.5885046015521076,
+       "detail": "Local 59% · Empate 25% · Visitante 17%",
+       "strong": false
+      },
+      {
+       "label": "Doble Oportunidad",
+       "pick": "1X",
+       "prob": 0.8347457752213521,
+       "detail": "1X 83% · X2 41% · 12 75%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 2.5",
+       "pick": "OVER",
+       "prob": 0.6464408013518022,
+       "detail": "OVER 2.5 goles · 65%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 1.5",
+       "pick": "OVER",
+       "prob": 0.8292060414397635,
+       "detail": "OVER 1.5 goles · 83%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under casa",
+       "pick": "-",
+       "prob": null,
+       "detail": "Línea 3.5 · OVER 2.32 · UNDER 1.74",
+       "strong": false
+      },
+      {
+       "label": "BTTS (Ambos marcan)",
+       "pick": "SÍ",
+       "prob": 0.5744528203217658,
+       "detail": "BTTS Sí 57%",
+       "strong": false
+      },
+      {
+       "label": "Total Goles",
+       "pick": "-",
+       "prob": null,
+       "detail": "Goles esperados 3.33",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Asiático",
+       "pick": "HOME -0.5",
+       "prob": 0.7614679029316732,
+       "detail": "Línea -0.5 · HOME 76%",
+       "strong": true
+      },
+      {
+       "label": "Equipo O/U 1.5",
+       "pick": "LOCAL OVER",
+       "prob": 0.8064930935708081,
+       "detail": "LOCAL OVER 1.5 goles 81%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false,
+     "scoreboard": {
+      "context": "2-1 10.0% · 1-1 8.8% · 2-0 8.8%",
+      "markets": [
+       {
+        "label": "Marcador",
+        "pick": "2-1",
+        "prob": 0.0996,
+        "detail": "10.0%",
+        "strong": true
+       },
+       {
+        "label": "Marcador",
+        "pick": "1-1",
+        "prob": 0.0882,
+        "detail": "8.8%",
+        "strong": false
+       },
+       {
+        "label": "Marcador",
+        "pick": "2-0",
+        "prob": 0.0882,
+        "detail": "8.8%",
+        "strong": false
+       }
+      ],
+      "score_pick": "2-1",
+      "score_prob": 0.0996,
+      "league_label": "Primeira Liga"
+     }
+    }
+   ],
+   "elapsed_s": 47.9,
+   "sport": "futbol",
+   "sport_name": "Fútbol",
+   "all_leagues": true,
+   "picks_total_brutos": 12,
+   "picks_policy": {
+    "mercados_excluidos": [],
+    "min_prob": {
+     "ENG": 0.7,
+     "POR": 0.7
+    },
+    "conservados": 6,
+    "descartados": 6,
+    "descartados_ev_extremo": 0
+   }
+  },
+  "amfut": {
+   "ok": true,
+   "date": "2026-12-29",
+   "league": "ALL",
+   "league_label": "Todas las ligas",
+   "n": 3,
+   "message": "3 partidos proyectados",
+   "picks": [
+    {
+     "match": "Oklahoma State Cowboys @ Clemson Tigers",
+     "market": "Moneyline",
+     "pick": "ML: HOME (Clemson Tigers)",
+     "prob": 0.9729,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=97% · sin cuota",
+     "league_code": "NCAAF",
+     "league_label": "NCAAF (College)",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Clemson Tigers",
+     "away_team": "Oklahoma State Cowboys",
+     "home_logo": "data/logos/6e5f520d53da613d.png",
+     "away_logo": "data/logos/d9a110df4314ce8e.png",
+     "pick_side": "HOME",
+     "crest_team": "Clemson Tigers",
+     "crest_logo": "data/logos/6e5f520d53da613d.png"
+    },
+    {
+     "match": "Houston Cougars @ Oregon Ducks",
+     "market": "Moneyline",
+     "pick": "ML: HOME (Oregon Ducks)",
+     "prob": 0.8133,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=81% · sin cuota",
+     "league_code": "NCAAF",
+     "league_label": "NCAAF (College)",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Oregon Ducks",
+     "away_team": "Houston Cougars",
+     "home_logo": "data/logos/a39f40dbef9dcbbe.png",
+     "away_logo": "data/logos/881cf3f05de41334.png",
+     "pick_side": "HOME",
+     "crest_team": "Oregon Ducks",
+     "crest_logo": "data/logos/a39f40dbef9dcbbe.png"
+    },
+    {
+     "match": "East Carolina Pirates @ South Carolina Gamecocks",
+     "market": "Moneyline",
+     "pick": "ML: HOME (South Carolina Gamecocks)",
+     "prob": 0.7821,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=78% · sin cuota",
+     "league_code": "NCAAF",
+     "league_label": "NCAAF (College)",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "South Carolina Gamecocks",
+     "away_team": "East Carolina Pirates",
+     "home_logo": "data/logos/df5022f0efb2f5f1.png",
+     "away_logo": "data/logos/fca91abfaa34f443.png",
+     "pick_side": "HOME",
+     "crest_team": "South Carolina Gamecocks",
+     "crest_logo": "data/logos/df5022f0efb2f5f1.png"
+    }
+   ],
+   "predictions": [
+    {
+     "home": "South Carolina Gamecocks",
+     "away": "East Carolina Pirates",
+     "home_logo": "data/logos/df5022f0efb2f5f1.png",
+     "away_logo": "data/logos/fca91abfaa34f443.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAAF",
+     "league_label": "NCAAF (College)",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "South Carolina Gamecocks",
+       "prob": 0.782107918282243,
+       "detail": "Local 78% · Visitante 22%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "South Carolina Gamecocks",
+       "prob": 0.500057528201888,
+       "detail": "South Carolina Gamecocks -16.4 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5005663721659536,
+       "detail": "Línea 48.1 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 48.1",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Clemson Tigers",
+     "away": "Oklahoma State Cowboys",
+     "home_logo": "data/logos/6e5f520d53da613d.png",
+     "away_logo": "data/logos/d9a110df4314ce8e.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAAF",
+     "league_label": "NCAAF (College)",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Clemson Tigers",
+       "prob": 0.9729157990827613,
+       "detail": "Local 97% · Visitante 3%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Oklahoma State Cowboys",
+       "prob": 0.5003234016048222,
+       "detail": "Oklahoma State Cowboys +30.4 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5009654092291078,
+       "detail": "Línea 54.1 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 54.1",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Oregon Ducks",
+     "away": "Houston Cougars",
+     "home_logo": "data/logos/a39f40dbef9dcbbe.png",
+     "away_logo": "data/logos/881cf3f05de41334.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAAF",
+     "league_label": "NCAAF (College)",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Oregon Ducks",
+       "prob": 0.8132721494178359,
+       "detail": "Local 81% · Visitante 19%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Oregon Ducks",
+       "prob": 0.5001053165931717,
+       "detail": "Oregon Ducks -13.9 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5001729543015627,
+       "detail": "Línea 50.6 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 50.6",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    }
+   ],
+   "elapsed_s": 9.3,
+   "sport": "amfut",
+   "sport_name": "NFL/NCAAF",
+   "all_leagues": true,
+   "picks_total_brutos": 3,
+   "picks_policy": {
+    "mercados_excluidos": [],
+    "min_prob": {
+     "NCAAF": 0.7
+    },
+    "conservados": 3,
+    "descartados": 0,
+    "descartados_ev_extremo": 0
+   }
+  },
+  "basquet": {
+   "ok": true,
+   "date": "2026-12-29",
+   "league": "ALL",
+   "league_label": "Todas las ligas",
+   "n": 32,
+   "message": "32 partidos proyectados",
+   "picks": [
+    {
+     "match": "Alcorn State Braves @ Vanderbilt Commodores",
+     "market": "Moneyline",
+     "pick": "ML: HOME (Vanderbilt Commodores)",
+     "prob": 0.9887,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=99% · sin cuota",
+     "league_code": "NCAA",
+     "league_label": "",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Vanderbilt Commodores",
+     "away_team": "Alcorn State Braves",
+     "home_logo": "data/logos/ad8a3974442bb05c.png",
+     "away_logo": "data/logos/07b315fb4647b3a5.png",
+     "pick_side": "HOME",
+     "crest_team": "Vanderbilt Commodores",
+     "crest_logo": "data/logos/ad8a3974442bb05c.png"
+    },
+    {
+     "match": "East Texas A&M Lions @ Texas Longhorns",
+     "market": "Moneyline",
+     "pick": "ML: HOME (Texas Longhorns)",
+     "prob": 0.9818,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=98% · sin cuota",
+     "league_code": "NCAA",
+     "league_label": "",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Texas Longhorns",
+     "away_team": "East Texas A&M Lions",
+     "home_logo": "data/logos/78b0b4c8e7c45cbf.png",
+     "away_logo": "data/logos/406d91d63cd5db72.png",
+     "pick_side": "HOME",
+     "crest_team": "Texas Longhorns",
+     "crest_logo": "data/logos/78b0b4c8e7c45cbf.png"
+    },
+    {
+     "match": "NC State Wolfpack @ Miami Hurricanes",
+     "market": "Moneyline",
+     "pick": "ML: HOME (Miami Hurricanes)",
+     "prob": 0.9601,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=96% · momio 1.17857 · EV +13.1%",
+     "league_code": "NCAA",
+     "league_label": "",
+     "odds": 1.179,
+     "line": null,
+     "edge": null,
+     "ev": 0.1315,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Miami Hurricanes",
+     "away_team": "NC State Wolfpack",
+     "home_logo": "data/logos/16a5829eec333729.png",
+     "away_logo": "data/logos/c6d889603fe3d692.png",
+     "pick_side": "HOME",
+     "crest_team": "Miami Hurricanes",
+     "crest_logo": "data/logos/16a5829eec333729.png",
+     "ev_alto": true,
+     "kelly_pct": 5.0
+    },
+    {
+     "match": "Long Island University Sharks @ Florida Gators",
+     "market": "Moneyline",
+     "pick": "ML: HOME (Florida Gators)",
+     "prob": 0.9439,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=94% · sin cuota",
+     "league_code": "NCAA",
+     "league_label": "",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Florida Gators",
+     "away_team": "Long Island University Sharks",
+     "home_logo": "data/logos/6712a307ddf060ba.png",
+     "away_logo": "data/logos/e34180e0e0eaa93a.png",
+     "pick_side": "HOME",
+     "crest_team": "Florida Gators",
+     "crest_logo": "data/logos/6712a307ddf060ba.png"
+    },
+    {
+     "match": "LSU New Orleans Privateers @ Kansas Jayhawks",
+     "market": "Moneyline",
+     "pick": "ML: HOME (Kansas Jayhawks)",
+     "prob": 0.9367,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=94% · sin cuota",
+     "league_code": "NCAA",
+     "league_label": "",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Kansas Jayhawks",
+     "away_team": "LSU New Orleans Privateers",
+     "home_logo": "data/logos/1ee23f9f9eebf948.png",
+     "away_logo": "data/logos/9c3c82171a302ceb.png",
+     "pick_side": "HOME",
+     "crest_team": "Kansas Jayhawks",
+     "crest_logo": "data/logos/1ee23f9f9eebf948.png"
+    },
+    {
+     "match": "Pacific Tigers @ Utah State Aggies",
+     "market": "Moneyline",
+     "pick": "ML: HOME (Utah State Aggies)",
+     "prob": 0.9246,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=92% · sin cuota",
+     "league_code": "NCAA",
+     "league_label": "",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Utah State Aggies",
+     "away_team": "Pacific Tigers",
+     "home_logo": "data/logos/334a8f94e1da1a0a.png",
+     "away_logo": "data/logos/f4b0c461be706171.png",
+     "pick_side": "HOME",
+     "crest_team": "Utah State Aggies",
+     "crest_logo": "data/logos/334a8f94e1da1a0a.png"
+    }
+   ],
+   "predictions": [
+    {
+     "home": "Atlanta Hawks",
+     "away": "Chicago Bulls",
+     "home_logo": "data/logos/cf63c8f41affe6cc.png",
+     "away_logo": "data/logos/2e625f4650dda191.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Atlanta Hawks",
+       "prob": 0.6103110752667995,
+       "detail": "Local 61% · Visitante 39%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Chicago Bulls",
+       "prob": 0.5010459109725887,
+       "detail": "Chicago Bulls +4.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5596014818467112,
+       "detail": "Línea 231.5 · OVER 44% / UNDER 56%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 224.3",
+       "strong": false
+      },
+      {
+       "label": "Total 239.5",
+       "pick": "UNDER",
+       "prob": 0.7371,
+       "detail": "OVER 26% · UNDER 74%",
+       "strong": true
+      },
+      {
+       "label": "Total 237.5",
+       "pick": "UNDER",
+       "prob": 0.7091,
+       "detail": "OVER 29% · UNDER 71%",
+       "strong": true
+      },
+      {
+       "label": "Total 235.5",
+       "pick": "UNDER",
+       "prob": 0.6798,
+       "detail": "OVER 32% · UNDER 68%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "VISITANTE",
+       "prob": 0.693,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "LOCAL",
+       "prob": 0.6893,
+       "detail": "Local 69% · Visitante 31%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "VISITANTE",
+       "prob": 0.6479,
+       "detail": "Local 35% · Visitante 65%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Charlotte Hornets",
+     "away": "Orlando Magic",
+     "home_logo": "data/logos/eaaa95dd61f91740.png",
+     "away_logo": "data/logos/c33137a96afd32e8.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Orlando Magic",
+       "prob": 0.6218915352802701,
+       "detail": "Local 38% · Visitante 62%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Charlotte Hornets",
+       "prob": 0.5002744224514735,
+       "detail": "Charlotte Hornets +2.8 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5001816992741377,
+       "detail": "Línea 218.3 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 218.3",
+       "strong": false
+      },
+      {
+       "label": "Total 210.3",
+       "pick": "OVER",
+       "prob": 0.6311,
+       "detail": "OVER 63% · UNDER 37%",
+       "strong": false
+      },
+      {
+       "label": "Total 226.3",
+       "pick": "UNDER",
+       "prob": 0.6308,
+       "detail": "OVER 37% · UNDER 63%",
+       "strong": false
+      },
+      {
+       "label": "Total 212.3",
+       "pick": "OVER",
+       "prob": 0.5992,
+       "detail": "OVER 60% · UNDER 40%",
+       "strong": false
+      },
+      {
+       "label": "Spread +10.8",
+       "pick": "LOCAL",
+       "prob": 0.6914,
+       "detail": "Local 69% · Visitante 31%",
+       "strong": true
+      },
+      {
+       "label": "Spread +5.2",
+       "pick": "VISITANTE",
+       "prob": 0.6909,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      },
+      {
+       "label": "Spread +8.8",
+       "pick": "LOCAL",
+       "prob": 0.6462,
+       "detail": "Local 65% · Visitante 35%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Indiana Pacers",
+     "away": "LA Clippers",
+     "home_logo": "data/logos/98a9908d06921fa5.png",
+     "away_logo": "data/logos/6b5c1a1e16575564.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Indiana Pacers",
+       "prob": 0.7147402975465182,
+       "detail": "Local 71% · Visitante 29%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "LA Clippers",
+       "prob": 0.5006140422517424,
+       "detail": "LA Clippers +9.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5000241053291379,
+       "detail": "Línea 225.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 225.5",
+       "strong": false
+      },
+      {
+       "label": "Total 233.5",
+       "pick": "UNDER",
+       "prob": 0.631,
+       "detail": "OVER 37% · UNDER 63%",
+       "strong": false
+      },
+      {
+       "label": "Total 217.5",
+       "pick": "OVER",
+       "prob": 0.6309,
+       "detail": "OVER 63% · UNDER 37%",
+       "strong": false
+      },
+      {
+       "label": "Total 219.5",
+       "pick": "OVER",
+       "prob": 0.599,
+       "detail": "OVER 60% · UNDER 40%",
+       "strong": false
+      },
+      {
+       "label": "Spread +17.5",
+       "pick": "VISITANTE",
+       "prob": 0.6917,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      },
+      {
+       "label": "Spread -1.5",
+       "pick": "LOCAL",
+       "prob": 0.6906,
+       "detail": "Local 69% · Visitante 31%",
+       "strong": true
+      },
+      {
+       "label": "Spread +15.5",
+       "pick": "VISITANTE",
+       "prob": 0.6465,
+       "detail": "Local 35% · Visitante 65%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Dallas Mavericks",
+     "away": "Miami Heat",
+     "home_logo": "data/logos/0c8e5563b51acd1e.png",
+     "away_logo": "data/logos/e5642f3f4304af54.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Miami Heat",
+       "prob": 0.5616687905021682,
+       "detail": "Local 44% · Visitante 56%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "Dallas Mavericks",
+       "prob": 0.5010343153467933,
+       "detail": "Dallas Mavericks +1.2 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5158823399229759,
+       "detail": "Línea 229 · OVER 48% / UNDER 52%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 229.0",
+       "strong": false
+      },
+      {
+       "label": "Total 237",
+       "pick": "UNDER",
+       "prob": 0.646,
+       "detail": "OVER 35% · UNDER 65%",
+       "strong": false
+      },
+      {
+       "label": "Total 221",
+       "pick": "OVER",
+       "prob": 0.616,
+       "detail": "OVER 62% · UNDER 38%",
+       "strong": false
+      },
+      {
+       "label": "Total 235",
+       "pick": "UNDER",
+       "prob": 0.6144,
+       "detail": "OVER 39% · UNDER 61%",
+       "strong": false
+      },
+      {
+       "label": "Spread +9.2",
+       "pick": "LOCAL",
+       "prob": 0.692,
+       "detail": "Local 69% · Visitante 31%",
+       "strong": true
+      },
+      {
+       "label": "Spread +6.8",
+       "pick": "VISITANTE",
+       "prob": 0.6902,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      },
+      {
+       "label": "Spread +7.2",
+       "pick": "LOCAL",
+       "prob": 0.6469,
+       "detail": "Local 65% · Visitante 35%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Memphis Grizzlies",
+     "away": "San Antonio Spurs",
+     "home_logo": "data/logos/11d1755c503dfafa.png",
+     "away_logo": "data/logos/052ffc1ace5ac424.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "San Antonio Spurs",
+       "prob": 0.659434874611304,
+       "detail": "Local 34% · Visitante 66%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Memphis Grizzlies",
+       "prob": 0.5004951864007747,
+       "detail": "Memphis Grizzlies +6.1 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5007849097079763,
+       "detail": "Línea 219.8 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 219.8",
+       "strong": false
+      },
+      {
+       "label": "Total 227.8",
+       "pick": "UNDER",
+       "prob": 0.6317,
+       "detail": "OVER 37% · UNDER 63%",
+       "strong": false
+      },
+      {
+       "label": "Total 211.8",
+       "pick": "OVER",
+       "prob": 0.6302,
+       "detail": "OVER 63% · UNDER 37%",
+       "strong": false
+      },
+      {
+       "label": "Total 225.8",
+       "pick": "UNDER",
+       "prob": 0.5998,
+       "detail": "OVER 40% · UNDER 60%",
+       "strong": false
+      },
+      {
+       "label": "Spread +14.1",
+       "pick": "LOCAL",
+       "prob": 0.6916,
+       "detail": "Local 69% · Visitante 31%",
+       "strong": true
+      },
+      {
+       "label": "Spread +1.9",
+       "pick": "VISITANTE",
+       "prob": 0.6907,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.1",
+       "pick": "LOCAL",
+       "prob": 0.6464,
+       "detail": "Local 65% · Visitante 35%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Oklahoma City Thunder",
+     "away": "Milwaukee Bucks",
+     "home_logo": "data/logos/1e6beb962760cb41.png",
+     "away_logo": "data/logos/3d0fe308fca1b8ff.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Oklahoma City Thunder",
+       "prob": 0.769144606689903,
+       "detail": "Local 77% · Visitante 23%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Milwaukee Bucks",
+       "prob": 0.5260653361626055,
+       "detail": "Milwaukee Bucks +12 · 53%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5004754317150628,
+       "detail": "Línea 233.9 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 233.9",
+       "strong": false
+      },
+      {
+       "label": "Total 241.9",
+       "pick": "UNDER",
+       "prob": 0.6314,
+       "detail": "OVER 37% · UNDER 63%",
+       "strong": false
+      },
+      {
+       "label": "Total 225.9",
+       "pick": "OVER",
+       "prob": 0.6305,
+       "detail": "OVER 63% · UNDER 37%",
+       "strong": false
+      },
+      {
+       "label": "Total 239.9",
+       "pick": "UNDER",
+       "prob": 0.5995,
+       "detail": "OVER 40% · UNDER 60%",
+       "strong": false
+      },
+      {
+       "label": "Spread +20",
+       "pick": "VISITANTE",
+       "prob": 0.7141,
+       "detail": "Local 29% · Visitante 71%",
+       "strong": true
+      },
+      {
+       "label": "Spread +18",
+       "pick": "VISITANTE",
+       "prob": 0.6702,
+       "detail": "Local 33% · Visitante 67%",
+       "strong": true
+      },
+      {
+       "label": "Spread -4",
+       "pick": "LOCAL",
+       "prob": 0.6681,
+       "detail": "Local 67% · Visitante 33%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Portland Trail Blazers",
+     "away": "Brooklyn Nets",
+     "home_logo": "data/logos/6c64d2b2f47096fc.png",
+     "away_logo": "data/logos/1e8bfe669a4824d5.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Portland Trail Blazers",
+       "prob": 0.5238373171562805,
+       "detail": "Local 52% · Visitante 48%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "Brooklyn Nets",
+       "prob": 0.5000831342272645,
+       "detail": "Brooklyn Nets +0.6 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5008264257342214,
+       "detail": "Línea 222.9 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 222.9",
+       "strong": false
+      },
+      {
+       "label": "Total 230.9",
+       "pick": "UNDER",
+       "prob": 0.6318,
+       "detail": "OVER 37% · UNDER 63%",
+       "strong": false
+      },
+      {
+       "label": "Total 214.9",
+       "pick": "OVER",
+       "prob": 0.6302,
+       "detail": "OVER 63% · UNDER 37%",
+       "strong": false
+      },
+      {
+       "label": "Total 228.9",
+       "pick": "UNDER",
+       "prob": 0.5998,
+       "detail": "OVER 40% · UNDER 60%",
+       "strong": false
+      },
+      {
+       "label": "Spread +8.6",
+       "pick": "VISITANTE",
+       "prob": 0.6912,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      },
+      {
+       "label": "Spread +7.4",
+       "pick": "LOCAL",
+       "prob": 0.6911,
+       "detail": "Local 69% · Visitante 31%",
+       "strong": true
+      },
+      {
+       "label": "Spread +6.6",
+       "pick": "VISITANTE",
+       "prob": 0.646,
+       "detail": "Local 35% · Visitante 65%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Sacramento Kings",
+     "away": "Philadelphia 76ers",
+     "home_logo": "data/logos/11548867a1486368.png",
+     "away_logo": "data/logos/b982ee13feadb04f.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Philadelphia 76ers",
+       "prob": 0.6465316990720326,
+       "detail": "Local 35% · Visitante 65%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Philadelphia 76ers",
+       "prob": 0.5008602180580124,
+       "detail": "Philadelphia 76ers -4.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5006918860239089,
+       "detail": "Línea 223.8 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 223.8",
+       "strong": false
+      },
+      {
+       "label": "Total 231.8",
+       "pick": "UNDER",
+       "prob": 0.6316,
+       "detail": "OVER 37% · UNDER 63%",
+       "strong": false
+      },
+      {
+       "label": "Total 215.8",
+       "pick": "OVER",
+       "prob": 0.6303,
+       "detail": "OVER 63% · UNDER 37%",
+       "strong": false
+      },
+      {
+       "label": "Total 229.8",
+       "pick": "UNDER",
+       "prob": 0.5997,
+       "detail": "OVER 40% · UNDER 60%",
+       "strong": false
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "VISITANTE",
+       "prob": 0.6919,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "LOCAL",
+       "prob": 0.6904,
+       "detail": "Local 69% · Visitante 31%",
+       "strong": true
+      },
+      {
+       "label": "Spread +1.5",
+       "pick": "VISITANTE",
+       "prob": 0.6467,
+       "detail": "Local 35% · Visitante 65%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Los Angeles Lakers",
+     "away": "Houston Rockets",
+     "home_logo": "data/logos/7b1221f5b1849373.png",
+     "away_logo": "data/logos/b37eb2777dae62f4.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Houston Rockets",
+       "prob": 0.5275413800580071,
+       "detail": "Local 47% · Visitante 53%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "Houston Rockets",
+       "prob": 0.5008941841275258,
+       "detail": "Houston Rockets -0.7 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5000361242697098,
+       "detail": "Línea 225.9 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 225.9",
+       "strong": false
+      },
+      {
+       "label": "Total 217.9",
+       "pick": "OVER",
+       "prob": 0.631,
+       "detail": "OVER 63% · UNDER 37%",
+       "strong": false
+      },
+      {
+       "label": "Total 233.9",
+       "pick": "UNDER",
+       "prob": 0.6309,
+       "detail": "OVER 37% · UNDER 63%",
+       "strong": false
+      },
+      {
+       "label": "Total 219.9",
+       "pick": "OVER",
+       "prob": 0.5991,
+       "detail": "OVER 60% · UNDER 40%",
+       "strong": false
+      },
+      {
+       "label": "Spread +7.3",
+       "pick": "VISITANTE",
+       "prob": 0.6919,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      },
+      {
+       "label": "Spread +8.7",
+       "pick": "LOCAL",
+       "prob": 0.6903,
+       "detail": "Local 69% · Visitante 31%",
+       "strong": true
+      },
+      {
+       "label": "Spread +5.3",
+       "pick": "VISITANTE",
+       "prob": 0.6467,
+       "detail": "Local 35% · Visitante 65%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Clemson Tigers",
+     "away": "Virginia Cavaliers",
+     "home_logo": "data/logos/6e5f520d53da613d.png",
+     "away_logo": "data/logos/7c1e9758caeefbc5.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Virginia Cavaliers",
+       "prob": 0.7022029923017377,
+       "detail": "Local 30% · Visitante 70%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Clemson Tigers",
+       "prob": 0.51873243030242,
+       "detail": "Clemson Tigers +10.5 · 52%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5680852195666023,
+       "detail": "Línea 139.5 · OVER 57% / UNDER 43%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 146.4",
+       "strong": false
+      },
+      {
+       "label": "Total 131.5",
+       "pick": "OVER",
+       "prob": 0.7713,
+       "detail": "OVER 77% · UNDER 23%",
+       "strong": true
+      },
+      {
+       "label": "Total 133.5",
+       "pick": "OVER",
+       "prob": 0.7399,
+       "detail": "OVER 74% · UNDER 26%",
+       "strong": true
+      },
+      {
+       "label": "Total 135.5",
+       "pick": "OVER",
+       "prob": 0.7065,
+       "detail": "OVER 71% · UNDER 29%",
+       "strong": true
+      },
+      {
+       "label": "Spread +18.5",
+       "pick": "LOCAL",
+       "prob": 0.696,
+       "detail": "Local 70% · Visitante 30%",
+       "strong": true
+      },
+      {
+       "label": "Spread +16.5",
+       "pick": "LOCAL",
+       "prob": 0.6584,
+       "detail": "Local 66% · Visitante 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread -2.5",
+       "pick": "VISITANTE",
+       "prob": 0.6275,
+       "detail": "Local 37% · Visitante 63%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Houston Cougars",
+     "away": "Texas A&M-Corpus Christi Islanders",
+     "home_logo": "data/logos/881cf3f05de41334.png",
+     "away_logo": "data/logos/f0e8f18da6bc7103.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Houston Cougars",
+       "prob": 0.9671313756205654,
+       "detail": "Local 97% · Visitante 3%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Texas A&M-Corpus Christi Islanders",
+       "prob": 0.6646671735056839,
+       "detail": "Texas A&M-Corpus Christi Islanders +36 · 66%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5966730574167323,
+       "detail": "Línea 137.5 · OVER 60% / UNDER 40%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 147.3",
+       "strong": false
+      },
+      {
+       "label": "Total 129.5",
+       "pick": "OVER",
+       "prob": 0.8132,
+       "detail": "OVER 81% · UNDER 19%",
+       "strong": true
+      },
+      {
+       "label": "Total 131.5",
+       "pick": "OVER",
+       "prob": 0.7851,
+       "detail": "OVER 79% · UNDER 21%",
+       "strong": true
+      },
+      {
+       "label": "Total 133.5",
+       "pick": "OVER",
+       "prob": 0.7548,
+       "detail": "OVER 75% · UNDER 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +44",
+       "pick": "VISITANTE",
+       "prob": 0.8883,
+       "detail": "Local 11% · Visitante 89%",
+       "strong": true
+      },
+      {
+       "label": "Spread +42",
+       "pick": "VISITANTE",
+       "prob": 0.8671,
+       "detail": "Local 13% · Visitante 87%",
+       "strong": true
+      },
+      {
+       "label": "Spread +40",
+       "pick": "VISITANTE",
+       "prob": 0.8433,
+       "detail": "Local 16% · Visitante 84%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Florida Gators",
+     "away": "Long Island University Sharks",
+     "home_logo": "data/logos/6712a307ddf060ba.png",
+     "away_logo": "data/logos/e34180e0e0eaa93a.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Florida Gators",
+       "prob": 0.9438748261164585,
+       "detail": "Local 94% · Visitante 6%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Long Island University Sharks",
+       "prob": 0.7252062145267216,
+       "detail": "Long Island University Sharks +40.5 · 73%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5773550643565601,
+       "detail": "Línea 147.5 · OVER 58% / UNDER 42%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 155.3",
+       "strong": false
+      },
+      {
+       "label": "Total 139.5",
+       "pick": "OVER",
+       "prob": 0.7854,
+       "detail": "OVER 79% · UNDER 21%",
+       "strong": true
+      },
+      {
+       "label": "Total 141.5",
+       "pick": "OVER",
+       "prob": 0.755,
+       "detail": "OVER 76% · UNDER 24%",
+       "strong": true
+      },
+      {
+       "label": "Total 143.5",
+       "pick": "OVER",
+       "prob": 0.7225,
+       "detail": "OVER 72% · UNDER 28%",
+       "strong": true
+      },
+      {
+       "label": "Spread +48.5",
+       "pick": "VISITANTE",
+       "prob": 0.9469,
+       "detail": "Local 5% · Visitante 95%",
+       "strong": true
+      },
+      {
+       "label": "Spread +46.5",
+       "pick": "VISITANTE",
+       "prob": 0.9346,
+       "detail": "Local 7% · Visitante 93%",
+       "strong": true
+      },
+      {
+       "label": "Spread +44.5",
+       "pick": "VISITANTE",
+       "prob": 0.9202,
+       "detail": "Local 8% · Visitante 92%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Illinois Fighting Illini",
+     "away": "Seattle U Redhawks",
+     "home_logo": "data/logos/b0acbc580ffe6d24.png",
+     "away_logo": "data/logos/308cb41eaef495d4.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Illinois Fighting Illini",
+       "prob": 0.9853333333333334,
+       "detail": "Local 99% · Visitante 1%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Seattle U Redhawks",
+       "prob": 0.5012882849389961,
+       "detail": "Seattle U Redhawks +27.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5718378769106374,
+       "detail": "Línea 167.5 · OVER 43% / UNDER 57%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 160.3",
+       "strong": false
+      },
+      {
+       "label": "Total 175.5",
+       "pick": "UNDER",
+       "prob": 0.7771,
+       "detail": "OVER 22% · UNDER 78%",
+       "strong": true
+      },
+      {
+       "label": "Total 173.5",
+       "pick": "UNDER",
+       "prob": 0.7461,
+       "detail": "OVER 25% · UNDER 75%",
+       "strong": true
+      },
+      {
+       "label": "Total 171.5",
+       "pick": "UNDER",
+       "prob": 0.713,
+       "detail": "OVER 29% · UNDER 71%",
+       "strong": true
+      },
+      {
+       "label": "Spread +35.5",
+       "pick": "VISITANTE",
+       "prob": 0.6648,
+       "detail": "Local 34% · Visitante 66%",
+       "strong": true
+      },
+      {
+       "label": "Spread -19.5",
+       "pick": "LOCAL",
+       "prob": 0.66,
+       "detail": "Local 66% · Visitante 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +33.5",
+       "pick": "VISITANTE",
+       "prob": 0.6258,
+       "detail": "Local 37% · Visitante 63%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Tennessee Volunteers",
+     "away": "Norfolk State Spartans",
+     "home_logo": "data/logos/e5a026524ff030b6.png",
+     "away_logo": "data/logos/52cb9d8b67ed2895.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Tennessee Volunteers",
+       "prob": 0.7824420847249791,
+       "detail": "Local 78% · Visitante 22%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Norfolk State Spartans",
+       "prob": 0.5001531846671533,
+       "detail": "Norfolk State Spartans +9.8 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5008779321146085,
+       "detail": "Línea 147.9 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 147.9",
+       "strong": false
+      },
+      {
+       "label": "Total 139.9",
+       "pick": "OVER",
+       "prob": 0.6563,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Total 155.9",
+       "pick": "UNDER",
+       "prob": 0.6547,
+       "detail": "OVER 35% · UNDER 65%",
+       "strong": true
+      },
+      {
+       "label": "Total 141.9",
+       "pick": "OVER",
+       "prob": 0.6188,
+       "detail": "OVER 62% · UNDER 38%",
+       "strong": false
+      },
+      {
+       "label": "Spread +17.8",
+       "pick": "VISITANTE",
+       "prob": 0.6626,
+       "detail": "Local 34% · Visitante 66%",
+       "strong": true
+      },
+      {
+       "label": "Spread -1.8",
+       "pick": "LOCAL",
+       "prob": 0.6623,
+       "detail": "Local 66% · Visitante 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +15.8",
+       "pick": "VISITANTE",
+       "prob": 0.6235,
+       "detail": "Local 38% · Visitante 62%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Texas Longhorns",
+     "away": "East Texas A&M Lions",
+     "home_logo": "data/logos/78b0b4c8e7c45cbf.png",
+     "away_logo": "data/logos/406d91d63cd5db72.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Texas Longhorns",
+       "prob": 0.9817668964857327,
+       "detail": "Local 98% · Visitante 2%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "East Texas A&M Lions",
+       "prob": 0.501029992399951,
+       "detail": "East Texas A&M Lions +23.2 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5004228561837977,
+       "detail": "Línea 151.1 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 151.1",
+       "strong": false
+      },
+      {
+       "label": "Total 143.1",
+       "pick": "OVER",
+       "prob": 0.6559,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Total 159.1",
+       "pick": "UNDER",
+       "prob": 0.6551,
+       "detail": "OVER 34% · UNDER 66%",
+       "strong": true
+      },
+      {
+       "label": "Total 145.1",
+       "pick": "OVER",
+       "prob": 0.6184,
+       "detail": "OVER 62% · UNDER 38%",
+       "strong": false
+      },
+      {
+       "label": "Spread +31.2",
+       "pick": "VISITANTE",
+       "prob": 0.6634,
+       "detail": "Local 34% · Visitante 66%",
+       "strong": true
+      },
+      {
+       "label": "Spread -15.2",
+       "pick": "LOCAL",
+       "prob": 0.6615,
+       "detail": "Local 66% · Visitante 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +29.2",
+       "pick": "VISITANTE",
+       "prob": 0.6243,
+       "detail": "Local 38% · Visitante 62%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Michigan State Spartans",
+     "away": "Pennsylvania Quakers",
+     "home_logo": "data/logos/aee5a568b4f3fdb4.png",
+     "away_logo": "data/logos/677f2aab1b0591ec.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Michigan State Spartans",
+       "prob": 0.9381469520231911,
+       "detail": "Local 94% · Visitante 6%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Pennsylvania Quakers",
+       "prob": 0.5661660501325623,
+       "detail": "Pennsylvania Quakers +23.5 · 57%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5204442726600543,
+       "detail": "Línea 151.5 · OVER 48% / UNDER 52%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 149.5",
+       "strong": false
+      },
+      {
+       "label": "Total 159.5",
+       "pick": "UNDER",
+       "prob": 0.6924,
+       "detail": "OVER 31% · UNDER 69%",
+       "strong": true
+      },
+      {
+       "label": "Total 157.5",
+       "pick": "UNDER",
+       "prob": 0.6564,
+       "detail": "OVER 34% · UNDER 66%",
+       "strong": true
+      },
+      {
+       "label": "Total 155.5",
+       "pick": "UNDER",
+       "prob": 0.6189,
+       "detail": "OVER 38% · UNDER 62%",
+       "strong": false
+      },
+      {
+       "label": "Spread +31.5",
+       "pick": "VISITANTE",
+       "prob": 0.7741,
+       "detail": "Local 23% · Visitante 77%",
+       "strong": true
+      },
+      {
+       "label": "Spread +29.5",
+       "pick": "VISITANTE",
+       "prob": 0.7414,
+       "detail": "Local 26% · Visitante 74%",
+       "strong": true
+      },
+      {
+       "label": "Spread +27.5",
+       "pick": "VISITANTE",
+       "prob": 0.7064,
+       "detail": "Local 29% · Visitante 71%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Vanderbilt Commodores",
+     "away": "Alcorn State Braves",
+     "home_logo": "data/logos/ad8a3974442bb05c.png",
+     "away_logo": "data/logos/07b315fb4647b3a5.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Vanderbilt Commodores",
+       "prob": 0.9887213114754099,
+       "detail": "Local 99% · Visitante 1%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Alcorn State Braves",
+       "prob": 0.5008337363017921,
+       "detail": "Alcorn State Braves +27.8 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5191729690886424,
+       "detail": "Línea 161 · OVER 48% / UNDER 52%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 161.0",
+       "strong": false
+      },
+      {
+       "label": "Total 169",
+       "pick": "UNDER",
+       "prob": 0.6732,
+       "detail": "OVER 33% · UNDER 67%",
+       "strong": true
+      },
+      {
+       "label": "Total 153",
+       "pick": "OVER",
+       "prob": 0.6378,
+       "detail": "OVER 64% · UNDER 36%",
+       "strong": false
+      },
+      {
+       "label": "Total 167",
+       "pick": "UNDER",
+       "prob": 0.6363,
+       "detail": "OVER 36% · UNDER 64%",
+       "strong": false
+      },
+      {
+       "label": "Spread +35.8",
+       "pick": "VISITANTE",
+       "prob": 0.6632,
+       "detail": "Local 34% · Visitante 66%",
+       "strong": true
+      },
+      {
+       "label": "Spread -19.8",
+       "pick": "LOCAL",
+       "prob": 0.6616,
+       "detail": "Local 66% · Visitante 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +33.8",
+       "pick": "VISITANTE",
+       "prob": 0.6241,
+       "detail": "Local 38% · Visitante 62%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Kansas Jayhawks",
+     "away": "LSU New Orleans Privateers",
+     "home_logo": "data/logos/1ee23f9f9eebf948.png",
+     "away_logo": "data/logos/9c3c82171a302ceb.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Kansas Jayhawks",
+       "prob": 0.9367326702806715,
+       "detail": "Local 94% · Visitante 6%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Kansas Jayhawks",
+       "prob": 0.5006541119287424,
+       "detail": "Kansas Jayhawks -23.3 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5002874833495049,
+       "detail": "Línea 154.2 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 154.2",
+       "strong": false
+      },
+      {
+       "label": "Total 162.2",
+       "pick": "UNDER",
+       "prob": 0.6557,
+       "detail": "OVER 34% · UNDER 66%",
+       "strong": true
+      },
+      {
+       "label": "Total 146.2",
+       "pick": "OVER",
+       "prob": 0.6552,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Total 160.2",
+       "pick": "UNDER",
+       "prob": 0.6182,
+       "detail": "OVER 38% · UNDER 62%",
+       "strong": false
+      },
+      {
+       "label": "Spread -15.3",
+       "pick": "LOCAL",
+       "prob": 0.663,
+       "detail": "Local 66% · Visitante 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +31.3",
+       "pick": "VISITANTE",
+       "prob": 0.6618,
+       "detail": "Local 34% · Visitante 66%",
+       "strong": true
+      },
+      {
+       "label": "Spread -17.3",
+       "pick": "LOCAL",
+       "prob": 0.624,
+       "detail": "Local 62% · Visitante 38%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Miami Hurricanes",
+     "away": "NC State Wolfpack",
+     "home_logo": "data/logos/16a5829eec333729.png",
+     "away_logo": "data/logos/c6d889603fe3d692.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Miami Hurricanes",
+       "prob": 0.9600523731587561,
+       "detail": "Local 96% · Visitante 4%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Miami Hurricanes",
+       "prob": 0.6473227274805865,
+       "detail": "Miami Hurricanes -10.5 · 65%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5708521254864086,
+       "detail": "Línea 153.5 · OVER 57% / UNDER 43%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 160.6",
+       "strong": false
+      },
+      {
+       "label": "Total 145.5",
+       "pick": "OVER",
+       "prob": 0.7756,
+       "detail": "OVER 78% · UNDER 22%",
+       "strong": true
+      },
+      {
+       "label": "Total 147.5",
+       "pick": "OVER",
+       "prob": 0.7445,
+       "detail": "OVER 74% · UNDER 26%",
+       "strong": true
+      },
+      {
+       "label": "Total 149.5",
+       "pick": "OVER",
+       "prob": 0.7113,
+       "detail": "OVER 71% · UNDER 29%",
+       "strong": true
+      },
+      {
+       "label": "Spread -2.5",
+       "pick": "LOCAL",
+       "prob": 0.8801,
+       "detail": "Local 88% · Visitante 12%",
+       "strong": true
+      },
+      {
+       "label": "Spread -4.5",
+       "pick": "LOCAL",
+       "prob": 0.8578,
+       "detail": "Local 86% · Visitante 14%",
+       "strong": true
+      },
+      {
+       "label": "Spread -6.5",
+       "pick": "LOCAL",
+       "prob": 0.8329,
+       "detail": "Local 83% · Visitante 17%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Texas A&M Aggies",
+     "away": "Prairie View A&M Panthers",
+     "home_logo": "data/logos/96d8f845551031c7.png",
+     "away_logo": "data/logos/7c39511ad2306b34.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Texas A&M Aggies",
+       "prob": 0.6684266626281306,
+       "detail": "Local 67% · Visitante 33%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Prairie View A&M Panthers",
+       "prob": 0.500982754640137,
+       "detail": "Prairie View A&M Panthers +4.8 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5003856795883963,
+       "detail": "Línea 154.2 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 154.2",
+       "strong": false
+      },
+      {
+       "label": "Total 146.2",
+       "pick": "OVER",
+       "prob": 0.6558,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Total 162.2",
+       "pick": "UNDER",
+       "prob": 0.6551,
+       "detail": "OVER 34% · UNDER 66%",
+       "strong": true
+      },
+      {
+       "label": "Total 148.2",
+       "pick": "OVER",
+       "prob": 0.6183,
+       "detail": "OVER 62% · UNDER 38%",
+       "strong": false
+      },
+      {
+       "label": "Spread +12.8",
+       "pick": "VISITANTE",
+       "prob": 0.6633,
+       "detail": "Local 34% · Visitante 66%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.2",
+       "pick": "LOCAL",
+       "prob": 0.6615,
+       "detail": "Local 66% · Visitante 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.8",
+       "pick": "VISITANTE",
+       "prob": 0.6243,
+       "detail": "Local 38% · Visitante 62%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Utah State Aggies",
+     "away": "Pacific Tigers",
+     "home_logo": "data/logos/334a8f94e1da1a0a.png",
+     "away_logo": "data/logos/f4b0c461be706171.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Utah State Aggies",
+       "prob": 0.9246253976492068,
+       "detail": "Local 92% · Visitante 8%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Pacific Tigers",
+       "prob": 0.5565733539723824,
+       "detail": "Pacific Tigers +21.5 · 56%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5062411949615232,
+       "detail": "Línea 152.5 · OVER 49% / UNDER 51%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 151.9",
+       "strong": false
+      },
+      {
+       "label": "Total 160.5",
+       "pick": "UNDER",
+       "prob": 0.6669,
+       "detail": "OVER 33% · UNDER 67%",
+       "strong": true
+      },
+      {
+       "label": "Total 144.5",
+       "pick": "OVER",
+       "prob": 0.6439,
+       "detail": "OVER 64% · UNDER 36%",
+       "strong": false
+      },
+      {
+       "label": "Total 158.5",
+       "pick": "UNDER",
+       "prob": 0.6298,
+       "detail": "OVER 37% · UNDER 63%",
+       "strong": false
+      },
+      {
+       "label": "Spread +29.5",
+       "pick": "VISITANTE",
+       "prob": 0.7592,
+       "detail": "Local 24% · Visitante 76%",
+       "strong": true
+      },
+      {
+       "label": "Spread +27.5",
+       "pick": "VISITANTE",
+       "prob": 0.7254,
+       "detail": "Local 27% · Visitante 73%",
+       "strong": true
+      },
+      {
+       "label": "Spread +25.5",
+       "pick": "VISITANTE",
+       "prob": 0.6894,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "UCLA Bruins",
+     "away": "San Diego State Aztecs",
+     "home_logo": "data/logos/6d6b4326ee99d7db.png",
+     "away_logo": "data/logos/b094971d58a810f0.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "UCLA Bruins",
+       "prob": 0.8977601830536532,
+       "detail": "Local 90% · Visitante 10%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "UCLA Bruins",
+       "prob": 0.5744367502118553,
+       "detail": "UCLA Bruins -9.5 · 57%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5379061400552243,
+       "detail": "Línea 148.5 · OVER 54% / UNDER 46%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 152.3",
+       "strong": false
+      },
+      {
+       "label": "Total 140.5",
+       "pick": "OVER",
+       "prob": 0.7226,
+       "detail": "OVER 72% · UNDER 28%",
+       "strong": true
+      },
+      {
+       "label": "Total 142.5",
+       "pick": "OVER",
+       "prob": 0.6881,
+       "detail": "OVER 69% · UNDER 31%",
+       "strong": true
+      },
+      {
+       "label": "Total 144.5",
+       "pick": "OVER",
+       "prob": 0.6519,
+       "detail": "OVER 65% · UNDER 35%",
+       "strong": true
+      },
+      {
+       "label": "Spread -1.5",
+       "pick": "LOCAL",
+       "prob": 0.7865,
+       "detail": "Local 79% · Visitante 21%",
+       "strong": true
+      },
+      {
+       "label": "Spread -3.5",
+       "pick": "LOCAL",
+       "prob": 0.7548,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread -5.5",
+       "pick": "LOCAL",
+       "prob": 0.7207,
+       "detail": "Local 72% · Visitante 28%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "FENERBAHCE TARFIN ISTANBUL",
+     "away": "PANATHINAIKOS AKTOR ATHENS",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "EUR",
+     "league_label": "Euroliga",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "FENERBAHCE TARFIN ISTANBUL",
+       "prob": 0.6476343296667137,
+       "detail": "Local 65% · Visitante 35%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "FENERBAHCE TARFIN ISTANBUL",
+       "prob": 0.5247456462347335,
+       "detail": "FENERBAHCE TARFIN ISTANBUL -3.5 · 52%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.6280498374979933,
+       "detail": "Línea 161.5 · OVER 63% / UNDER 37%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 173.5",
+       "strong": false
+      },
+      {
+       "label": "Total 153.5",
+       "pick": "OVER",
+       "prob": 0.8621,
+       "detail": "OVER 86% · UNDER 14%",
+       "strong": true
+      },
+      {
+       "label": "Total 155.5",
+       "pick": "OVER",
+       "prob": 0.8366,
+       "detail": "OVER 84% · UNDER 16%",
+       "strong": true
+      },
+      {
+       "label": "Total 157.5",
+       "pick": "OVER",
+       "prob": 0.8083,
+       "detail": "OVER 81% · UNDER 19%",
+       "strong": true
+      },
+      {
+       "label": "Spread +4.5",
+       "pick": "LOCAL",
+       "prob": 0.7783,
+       "detail": "Local 78% · Visitante 22%",
+       "strong": true
+      },
+      {
+       "label": "Spread +2.5",
+       "pick": "LOCAL",
+       "prob": 0.7277,
+       "detail": "Local 73% · Visitante 27%",
+       "strong": true
+      },
+      {
+       "label": "Spread +11.5",
+       "pick": "VISITANTE",
+       "prob": 0.6979,
+       "detail": "Local 30% · Visitante 70%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "REAL MADRID",
+     "away": "DUBAI BASKETBALL",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "EUR",
+     "league_label": "Euroliga",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "REAL MADRID",
+       "prob": 0.5894250514037316,
+       "detail": "Local 59% · Visitante 41%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "REAL MADRID",
+       "prob": 0.5013986394933967,
+       "detail": "REAL MADRID -2.6 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5010159867759842,
+       "detail": "Línea 180.7 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 180.7",
+       "strong": false
+      },
+      {
+       "label": "Total 188.7",
+       "pick": "UNDER",
+       "prob": 0.6697,
+       "detail": "OVER 33% · UNDER 67%",
+       "strong": true
+      },
+      {
+       "label": "Total 172.7",
+       "pick": "OVER",
+       "prob": 0.6678,
+       "detail": "OVER 67% · UNDER 33%",
+       "strong": true
+      },
+      {
+       "label": "Total 186.7",
+       "pick": "UNDER",
+       "prob": 0.6292,
+       "detail": "OVER 37% · UNDER 63%",
+       "strong": false
+      },
+      {
+       "label": "Spread +5.4",
+       "pick": "LOCAL",
+       "prob": 0.7408,
+       "detail": "Local 74% · Visitante 26%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.6",
+       "pick": "VISITANTE",
+       "prob": 0.7386,
+       "detail": "Local 26% · Visitante 74%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.4",
+       "pick": "LOCAL",
+       "prob": 0.6863,
+       "detail": "Local 69% · Visitante 31%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "KOSNER BASKONIA VITORIA-GASTEIZ",
+     "away": "VALENCIA BASKET",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "EUR",
+     "league_label": "Euroliga",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "VALENCIA BASKET",
+       "prob": 0.5962027336457547,
+       "detail": "Local 40% · Visitante 60%",
+       "strong": false
+      },
+      {
+       "label": "Spread",
+       "pick": "KOSNER BASKONIA VITORIA-GASTEIZ",
+       "prob": 0.5288666752404203,
+       "detail": "KOSNER BASKONIA VITORIA-GASTEIZ +4.5 · 53%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5395715588515434,
+       "detail": "Línea 182.5 · OVER 46% / UNDER 54%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 178.9",
+       "strong": false
+      },
+      {
+       "label": "Total 190.5",
+       "pick": "UNDER",
+       "prob": 0.7373,
+       "detail": "OVER 26% · UNDER 74%",
+       "strong": true
+      },
+      {
+       "label": "Total 188.5",
+       "pick": "UNDER",
+       "prob": 0.7006,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 186.5",
+       "pick": "UNDER",
+       "prob": 0.6616,
+       "detail": "OVER 34% · UNDER 66%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "LOCAL",
+       "prob": 0.7844,
+       "detail": "Local 78% · Visitante 22%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "LOCAL",
+       "prob": 0.7346,
+       "detail": "Local 73% · Visitante 27%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "VISITANTE",
+       "prob": 0.6906,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "HAPOEL IBI TEL AVIV",
+     "away": "MACCABI RAPYD TEL AVIV",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "EUR",
+     "league_label": "Euroliga",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "HAPOEL IBI TEL AVIV",
+       "prob": 0.6618762586167151,
+       "detail": "Local 66% · Visitante 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "MACCABI RAPYD TEL AVIV",
+       "prob": 0.5333978241345676,
+       "detail": "MACCABI RAPYD TEL AVIV +6 · 53%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5006922301098213,
+       "detail": "Línea 176.4 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 176.4",
+       "strong": false
+      },
+      {
+       "label": "Total 184.4",
+       "pick": "UNDER",
+       "prob": 0.6694,
+       "detail": "OVER 33% · UNDER 67%",
+       "strong": true
+      },
+      {
+       "label": "Total 168.4",
+       "pick": "OVER",
+       "prob": 0.6681,
+       "detail": "OVER 67% · UNDER 33%",
+       "strong": true
+      },
+      {
+       "label": "Total 182.4",
+       "pick": "UNDER",
+       "prob": 0.6289,
+       "detail": "OVER 37% · UNDER 63%",
+       "strong": false
+      },
+      {
+       "label": "Spread +14",
+       "pick": "VISITANTE",
+       "prob": 0.7668,
+       "detail": "Local 23% · Visitante 77%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12",
+       "pick": "VISITANTE",
+       "prob": 0.7147,
+       "detail": "Local 29% · Visitante 71%",
+       "strong": true
+      },
+      {
+       "label": "Spread +2",
+       "pick": "LOCAL",
+       "prob": 0.7125,
+       "detail": "Local 71% · Visitante 29%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "PARTIZAN MOZZART BET BELGRADE",
+     "away": "ZALGIRIS KAUNAS",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "EUR",
+     "league_label": "Euroliga",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "PARTIZAN MOZZART BET BELGRADE",
+       "prob": 0.6203496753827612,
+       "detail": "Local 62% · Visitante 38%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "PARTIZAN MOZZART BET BELGRADE",
+       "prob": 0.5191507184343465,
+       "detail": "PARTIZAN MOZZART BET BELGRADE -2.5 · 52%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5686067883980421,
+       "detail": "Línea 168.5 · OVER 57% / UNDER 43%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 174.8",
+       "strong": false
+      },
+      {
+       "label": "Total 160.5",
+       "pick": "OVER",
+       "prob": 0.7829,
+       "detail": "OVER 78% · UNDER 22%",
+       "strong": true
+      },
+      {
+       "label": "Total 162.5",
+       "pick": "OVER",
+       "prob": 0.7495,
+       "detail": "OVER 75% · UNDER 25%",
+       "strong": true
+      },
+      {
+       "label": "Total 164.5",
+       "pick": "OVER",
+       "prob": 0.7136,
+       "detail": "OVER 71% · UNDER 29%",
+       "strong": true
+      },
+      {
+       "label": "Spread +5.5",
+       "pick": "LOCAL",
+       "prob": 0.7699,
+       "detail": "Local 77% · Visitante 23%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "LOCAL",
+       "prob": 0.7183,
+       "detail": "Local 72% · Visitante 28%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "VISITANTE",
+       "prob": 0.7076,
+       "detail": "Local 29% · Visitante 71%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Gladiators Trier",
+     "away": "Syntainics MBC",
+     "home_logo": "data/logos/b3d135433f811e1f.png",
+     "away_logo": "data/logos/5039c03adccddedb.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "GER",
+     "league_label": "BBL Alemania",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Gladiators Trier",
+       "prob": 0.7556233943254712,
+       "detail": "Local 76% · Visitante 24%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Gladiators Trier",
+       "prob": 0.5,
+       "detail": "Gladiators Trier -8.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 176.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 176.5",
+       "strong": false
+      },
+      {
+       "label": "Total 184.5",
+       "pick": "UNDER",
+       "prob": 0.7031,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 168.5",
+       "pick": "OVER",
+       "prob": 0.7031,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 170.5",
+       "pick": "OVER",
+       "prob": 0.6554,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread -0.5",
+       "pick": "LOCAL",
+       "prob": 0.7475,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +16.5",
+       "pick": "VISITANTE",
+       "prob": 0.7475,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +14.5",
+       "pick": "VISITANTE",
+       "prob": 0.6915,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "S.oliver Wurzburg",
+     "away": "Medipolis SC Jena",
+     "home_logo": "data/logos/b9579700e1084e48.png",
+     "away_logo": "data/logos/11e6ade9d05b2c5a.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "GER",
+     "league_label": "BBL Alemania",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "S.oliver Wurzburg",
+       "prob": 0.8388509699725343,
+       "detail": "Local 84% · Visitante 16%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "S.oliver Wurzburg",
+       "prob": 0.5,
+       "detail": "S.oliver Wurzburg -10.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 164.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 164.5",
+       "strong": false
+      },
+      {
+       "label": "Total 172.5",
+       "pick": "UNDER",
+       "prob": 0.7031,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 156.5",
+       "pick": "OVER",
+       "prob": 0.7031,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 158.5",
+       "pick": "OVER",
+       "prob": 0.6554,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread -2.5",
+       "pick": "LOCAL",
+       "prob": 0.7475,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +18.5",
+       "pick": "VISITANTE",
+       "prob": 0.7475,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +16.5",
+       "pick": "VISITANTE",
+       "prob": 0.6915,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Anyang JungKwanJang",
+     "away": "LG Sakers",
+     "home_logo": "data/logos/0282cbb99afcd896.png",
+     "away_logo": "data/logos/5707e2e61f6109c7.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "KOR",
+     "league_label": "KBL Corea",
+     "context": "Sin histórico de liga · probabilidad base",
+     "extra": "Sin histórico de liga · probabilidad base",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Anyang JungKwanJang",
+       "prob": 0.6062963362447668,
+       "detail": "Local 61% · Visitante 39%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "LG Sakers",
+       "prob": 0.5010261853358494,
+       "detail": "LG Sakers +4.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5001130021944945,
+       "detail": "Línea 197.8 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 197.8",
+       "strong": false
+      },
+      {
+       "label": "Total 189.8",
+       "pick": "OVER",
+       "prob": 0.7032,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 205.8",
+       "pick": "UNDER",
+       "prob": 0.703,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 191.8",
+       "pick": "OVER",
+       "prob": 0.6555,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "VISITANTE",
+       "prob": 0.7483,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "LOCAL",
+       "prob": 0.7467,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "VISITANTE",
+       "prob": 0.6924,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Jiangsu Dragons",
+     "away": "Xinjiang",
+     "home_logo": "data/logos/c31eb5b4976a8b7a.png",
+     "away_logo": "data/logos/deda2a947b6d4bc8.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHN",
+     "league_label": "CBA China",
+     "context": "Sin histórico de liga · probabilidad base",
+     "extra": "Sin histórico de liga · probabilidad base",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Jiangsu Dragons",
+       "prob": 0.6062963362447668,
+       "detail": "Local 61% · Visitante 39%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Xinjiang",
+       "prob": 0.5010261853358494,
+       "detail": "Xinjiang +4.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5001130021944945,
+       "detail": "Línea 197.8 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 197.8",
+       "strong": false
+      },
+      {
+       "label": "Total 189.8",
+       "pick": "OVER",
+       "prob": 0.7032,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 205.8",
+       "pick": "UNDER",
+       "prob": 0.703,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 191.8",
+       "pick": "OVER",
+       "prob": 0.6555,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "VISITANTE",
+       "prob": 0.7483,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "LOCAL",
+       "prob": 0.7467,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "VISITANTE",
+       "prob": 0.6924,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Shenzhen",
+     "away": "Ningbo Rockets",
+     "home_logo": "data/logos/d5a0ed2718867f01.png",
+     "away_logo": "data/logos/7e5528ec7c5820cd.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "CHN",
+     "league_label": "CBA China",
+     "context": "Sin histórico de liga · probabilidad base",
+     "extra": "Sin histórico de liga · probabilidad base",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Shenzhen",
+       "prob": 0.6062963362447668,
+       "detail": "Local 61% · Visitante 39%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Ningbo Rockets",
+       "prob": 0.5010261853358494,
+       "detail": "Ningbo Rockets +4.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5001130021944945,
+       "detail": "Línea 197.8 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 197.8",
+       "strong": false
+      },
+      {
+       "label": "Total 189.8",
+       "pick": "OVER",
+       "prob": 0.7032,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 205.8",
+       "pick": "UNDER",
+       "prob": 0.703,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 191.8",
+       "pick": "OVER",
+       "prob": 0.6555,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +12.5",
+       "pick": "VISITANTE",
+       "prob": 0.7483,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +3.5",
+       "pick": "LOCAL",
+       "prob": 0.7467,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +10.5",
+       "pick": "VISITANTE",
+       "prob": 0.6924,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    }
+   ],
+   "elapsed_s": 62.8,
+   "sport": "basquet",
+   "sport_name": "Básquetbol",
+   "all_leagues": true,
+   "picks_total_brutos": 24,
+   "picks_policy": {
+    "mercados_excluidos": [],
+    "min_prob": {
+     "CHN": 0.65,
+     "EUR": 0.75,
+     "GER": 0.75,
+     "KOR": 0.65,
+     "NBA": 0.75,
+     "NCAA": 0.75
+    },
+    "conservados": 6,
+    "descartados": 18,
+    "descartados_ev_extremo": 0
+   }
+  },
+  "esports": {
+   "ok": true,
+   "date": "2026-12-29",
+   "league": "ALL",
+   "league_label": "Todas las ligas",
+   "n": 0,
+   "message": "Sin partidos tier-1 con cuotas para esa fecha. Prueba otro dia o revisa ESPORTS_TIER1_ESTRICTO.",
+   "picks": [],
+   "predictions": [],
+   "elapsed_s": 0.0,
+   "sport": "esports",
+   "sport_name": "Esports",
+   "all_leagues": true
+  },
+  "hockey": {
+   "ok": true,
+   "date": "2026-12-29",
+   "league": "ALL",
+   "league_label": "Todas las ligas",
+   "n": 25,
+   "message": "25 partidos proyectados",
+   "picks": [
+    {
+     "match": "Mamonty Ugry @ JHC Molot",
+     "market": "Moneyline",
+     "pick": "ML: AWAY (Mamonty Ugry)",
+     "pick_side": "AWAY",
+     "prob": 0.8461,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=85% · sin cuota",
+     "league_code": "MHL",
+     "league_label": "MHL (Rusia juvenil)",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "JHC Molot",
+     "away_team": "Mamonty Ugry",
+     "home_logo": "data/logos/638ac7185edfe44a.png",
+     "away_logo": "data/logos/3dbb6212bc1fed8f.png",
+     "crest_team": "Mamonty Ugry",
+     "crest_logo": "data/logos/3dbb6212bc1fed8f.png"
+    },
+    {
+     "match": "San Jose Sharks @ Calgary Flames",
+     "market": "Spread",
+     "pick": "SPREAD: San Jose Sharks +1.5",
+     "pick_side": "AWAY",
+     "prob": 0.8311,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": ">=83% · San Jose Sharks +1.5 · momio 1.4082 · EV +17.0%",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "odds": 1.408,
+     "line": 1.5,
+     "edge": null,
+     "ev": 0.1704,
+     "convergence": false,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Calgary Flames",
+     "away_team": "San Jose Sharks",
+     "home_logo": "data/logos/6bbcf242237f236e.png",
+     "away_logo": "data/logos/a89df605eef1778d.png",
+     "crest_team": "San Jose Sharks",
+     "crest_logo": "data/logos/a89df605eef1778d.png",
+     "ev_alto": true,
+     "kelly_pct": 5.0
+    },
+    {
+     "match": "Spartak @ CSKA",
+     "market": "Spread",
+     "pick": "SPREAD: CSKA +1.5",
+     "pick_side": "HOME",
+     "prob": 0.8014,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": ">=80% · CSKA +1.5 · sin cuota",
+     "league_code": "KHL",
+     "league_label": "KHL (Rusia)",
+     "odds": null,
+     "line": 1.5,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "CSKA",
+     "away_team": "Spartak",
+     "home_logo": "data/logos/870d8f8e68eb01cd.png",
+     "away_logo": "data/logos/4ac4e8415d3c1b83.png",
+     "crest_team": "CSKA",
+     "crest_logo": "data/logos/870d8f8e68eb01cd.png"
+    },
+    {
+     "match": "Dynamo Msk @ Barys",
+     "market": "Moneyline",
+     "pick": "ML: AWAY (Dynamo Msk)",
+     "pick_side": "AWAY",
+     "prob": 0.7641,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=76% · sin cuota",
+     "league_code": "KHL",
+     "league_label": "KHL (Rusia)",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Barys",
+     "away_team": "Dynamo Msk",
+     "home_logo": "data/logos/d0a927b72b183d8d.png",
+     "away_logo": "data/logos/992bedab7e795e5f.png",
+     "crest_team": "Dynamo Msk",
+     "crest_logo": "data/logos/992bedab7e795e5f.png"
+    },
+    {
+     "match": "EHC Red Bull München @ Kölner Haie",
+     "market": "Spread",
+     "pick": "SPREAD: EHC Red Bull München +1.5",
+     "pick_side": "AWAY",
+     "prob": 0.746,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": "EV -4.1% · >=75% · EHC Red Bull München +1.5 · momio 1.2857 · favorito del mercado · sin historico",
+     "league_code": "DEL",
+     "league_label": "DEL (Alemania)",
+     "odds": 1.286,
+     "line": 1.5,
+     "edge": null,
+     "ev": -0.0409,
+     "convergence": false,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Kölner Haie",
+     "away_team": "EHC Red Bull München",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "EHC Red Bull München",
+     "crest_logo": "",
+     "ev_alto": false,
+     "kelly_pct": 0.0
+    },
+    {
+     "match": "Spartak @ CSKA",
+     "market": "Totales",
+     "pick": "TOTAL: UNDER 4.5",
+     "pick_side": "UNDER",
+     "prob": 0.7458,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=75% · línea 4.5 · sin cuota",
+     "league_code": "KHL",
+     "league_label": "KHL (Rusia)",
+     "odds": null,
+     "line": 4.5,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "CSKA",
+     "away_team": "Spartak",
+     "home_logo": "data/logos/870d8f8e68eb01cd.png",
+     "away_logo": "data/logos/4ac4e8415d3c1b83.png",
+     "crest_team": "CSKA",
+     "crest_logo": "data/logos/870d8f8e68eb01cd.png"
+    },
+    {
+     "match": "Detroit Red Wings @ New York Rangers",
+     "market": "Spread",
+     "pick": "SPREAD: Detroit Red Wings +1.5",
+     "pick_side": "AWAY",
+     "prob": 0.7411,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": ">=74% · Detroit Red Wings +1.5 · momio 1.5 · EV +11.2%",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "odds": 1.5,
+     "line": 1.5,
+     "edge": null,
+     "ev": 0.1117,
+     "convergence": false,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "New York Rangers",
+     "away_team": "Detroit Red Wings",
+     "home_logo": "data/logos/f9943872b500bcdf.png",
+     "away_logo": "data/logos/50cf6daa5907c9d5.png",
+     "crest_team": "Detroit Red Wings",
+     "crest_logo": "data/logos/50cf6daa5907c9d5.png",
+     "ev_alto": true,
+     "kelly_pct": 5.0
+    },
+    {
+     "match": "Carolina Hurricanes @ Pittsburgh Penguins",
+     "market": "Moneyline",
+     "pick": "ML: AWAY (Carolina Hurricanes)",
+     "pick_side": "AWAY",
+     "prob": 0.7261,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=73% · momio 1.4545 · EV +5.6%",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "odds": 1.454,
+     "line": null,
+     "edge": null,
+     "ev": 0.0561,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Pittsburgh Penguins",
+     "away_team": "Carolina Hurricanes",
+     "home_logo": "data/logos/55f1584c20a3a8d2.png",
+     "away_logo": "data/logos/31a6caae36fc5fb7.png",
+     "crest_team": "Carolina Hurricanes",
+     "crest_logo": "data/logos/31a6caae36fc5fb7.png",
+     "ev_alto": true,
+     "kelly_pct": 3.07
+    },
+    {
+     "match": "Augsburger Panther @ Eisbaren Berlin",
+     "market": "Moneyline",
+     "pick": "ML: HOME (Eisbaren Berlin)",
+     "pick_side": "HOME",
+     "prob": 0.7235,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": "EV -3.8% · >=72% · momio 1.33 · favorito del mercado · sin historico",
+     "league_code": "DEL",
+     "league_label": "DEL (Alemania)",
+     "odds": 1.33,
+     "line": null,
+     "edge": null,
+     "ev": -0.0377,
+     "convergence": false,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Eisbaren Berlin",
+     "away_team": "Augsburger Panther",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Eisbaren Berlin",
+     "crest_logo": "",
+     "ev_alto": false,
+     "kelly_pct": 0.0
+    },
+    {
+     "match": "Nashville Predators @ Tampa Bay Lightning",
+     "market": "Spread",
+     "pick": "SPREAD: Nashville Predators +1.5",
+     "pick_side": "AWAY",
+     "prob": 0.7153,
+     "tier": "BUENO",
+     "units": "1.0",
+     "note": ">=72% · Nashville Predators +1.5 · momio 1.5952 · EV +14.1%",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "odds": 1.595,
+     "line": 1.5,
+     "edge": null,
+     "ev": 0.141,
+     "convergence": false,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Tampa Bay Lightning",
+     "away_team": "Nashville Predators",
+     "home_logo": "data/logos/5f5da71ff628de79.png",
+     "away_logo": "data/logos/cb633d4dab87824e.png",
+     "crest_team": "Nashville Predators",
+     "crest_logo": "data/logos/cb633d4dab87824e.png",
+     "ev_alto": true,
+     "kelly_pct": 5.0
+    },
+    {
+     "match": "Neftekhimik @ Avangard",
+     "market": "Moneyline",
+     "pick": "ML: HOME (Avangard)",
+     "pick_side": "HOME",
+     "prob": 0.7114,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=71% · sin cuota",
+     "league_code": "KHL",
+     "league_label": "KHL (Rusia)",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Avangard",
+     "away_team": "Neftekhimik",
+     "home_logo": "data/logos/34168f370767fdd5.png",
+     "away_logo": "data/logos/e174fa6e07c636f8.png",
+     "crest_team": "Avangard",
+     "crest_logo": "data/logos/34168f370767fdd5.png"
+    },
+    {
+     "match": "Fischtown Pinguins @ Krefeld Pinguine",
+     "market": "Spread",
+     "pick": "SPREAD: Krefeld Pinguine +1.5",
+     "pick_side": "HOME",
+     "prob": 0.7067,
+     "tier": "BUENO",
+     "units": "1.0",
+     "note": "EV -5.4% · >=71% · Krefeld Pinguine +1.5 · momio 1.339 · favorito del mercado · sin historico",
+     "league_code": "DEL",
+     "league_label": "DEL (Alemania)",
+     "odds": 1.339,
+     "line": 1.5,
+     "edge": null,
+     "ev": -0.0537,
+     "convergence": false,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "Krefeld Pinguine",
+     "away_team": "Fischtown Pinguins",
+     "home_logo": "",
+     "away_logo": "",
+     "crest_team": "Krefeld Pinguine",
+     "crest_logo": "",
+     "ev_alto": false,
+     "kelly_pct": 0.0
+    },
+    {
+     "match": "Dragons @ SKA",
+     "market": "Moneyline",
+     "pick": "ML: HOME (SKA)",
+     "pick_side": "HOME",
+     "prob": 0.7065,
+     "tier": "TOP PICK",
+     "units": "2.0",
+     "note": ">=71% · sin cuota",
+     "league_code": "KHL",
+     "league_label": "KHL (Rusia)",
+     "odds": null,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "convergence": true,
+     "odds_provider": "",
+     "odds_checked_at": "",
+     "home_team": "SKA",
+     "away_team": "Dragons",
+     "home_logo": "data/logos/fb9e420a0905d235.png",
+     "away_logo": "data/logos/5e9d446a66a64b1b.png",
+     "crest_team": "SKA",
+     "crest_logo": "data/logos/fb9e420a0905d235.png"
+    }
+   ],
+   "predictions": [
+    {
+     "home": "Eisbaren Berlin",
+     "away": "Augsburger Panther",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "DEL",
+     "league_label": "DEL (Alemania)",
+     "context": "Mercado (devig)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Eisbaren Berlin",
+       "prob": 0.7235,
+       "detail": "Local 72% · Visitante 28% · Mercado (devig)",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Eisbaren Berlin -1.5",
+       "prob": 0.5045,
+       "detail": "Línea -1.5 · Eisbaren Berlin 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5045,
+       "detail": "Línea 6.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Krefeld Pinguine",
+     "away": "Fischtown Pinguins",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "DEL",
+     "league_label": "DEL (Alemania)",
+     "context": "Mercado (devig)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Fischtown Pinguins",
+       "prob": 0.5337,
+       "detail": "Local 47% · Visitante 53% · Mercado (devig)",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Krefeld Pinguine +1.5",
+       "prob": 0.7067,
+       "detail": "Línea +1.5 · Krefeld Pinguine 71%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5445,
+       "detail": "Línea 5.5 · OVER 46% / UNDER 54%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Straubing Tigers",
+     "away": "Grizzlys Wolfsburg",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "DEL",
+     "league_label": "DEL (Alemania)",
+     "context": "Mercado (devig)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Straubing Tigers",
+       "prob": 0.6672,
+       "detail": "Local 67% · Visitante 33% · Mercado (devig)",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Grizzlys Wolfsburg +1.5",
+       "prob": 0.5536,
+       "detail": "Línea +1.5 · Grizzlys Wolfsburg 55%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5045,
+       "detail": "Línea 5.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Schwenninger Wild Wings",
+     "away": "Löwen Frankfurt",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "DEL",
+     "league_label": "DEL (Alemania)",
+     "context": "Mercado (devig)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Schwenninger Wild Wings",
+       "prob": 0.6551,
+       "detail": "Local 66% · Visitante 34% · Mercado (devig)",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Löwen Frankfurt +1.5",
+       "prob": 0.5891,
+       "detail": "Línea +1.5 · Löwen Frankfurt 59%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5272,
+       "detail": "Línea 5.5 · OVER 47% / UNDER 53%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Kölner Haie",
+     "away": "EHC Red Bull München",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "DEL",
+     "league_label": "DEL (Alemania)",
+     "context": "Mercado (devig)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "EHC Red Bull München",
+       "prob": 0.5326,
+       "detail": "Local 47% · Visitante 53% · Mercado (devig)",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "EHC Red Bull München +1.5",
+       "prob": 0.746,
+       "detail": "Línea +1.5 · EHC Red Bull München 75%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.584,
+       "detail": "Línea 6.5 · OVER 42% / UNDER 58%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Avangard",
+     "away": "Neftekhimik",
+     "home_logo": "data/logos/34168f370767fdd5.png",
+     "away_logo": "data/logos/e174fa6e07c636f8.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "KHL",
+     "league_label": "KHL (Rusia)",
+     "context": "Elo+Poisson (líneas del modelo)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Avangard",
+       "prob": 0.7114,
+       "detail": "Local 71% · Visitante 29% · Elo+Poisson (líneas del modelo)",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Neftekhimik +1.5",
+       "prob": 0.5131,
+       "detail": "Línea +1.5 · Neftekhimik 51%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5038,
+       "detail": "Línea 6.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.65",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Barys",
+     "away": "Dynamo Msk",
+     "home_logo": "data/logos/d0a927b72b183d8d.png",
+     "away_logo": "data/logos/992bedab7e795e5f.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "KHL",
+     "league_label": "KHL (Rusia)",
+     "context": "Elo+Poisson (líneas del modelo)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Dynamo Msk",
+       "prob": 0.7641,
+       "detail": "Local 24% · Visitante 76% · Elo+Poisson (líneas del modelo)",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Dynamo Msk -1.5",
+       "prob": 0.5019,
+       "detail": "Línea -1.5 · Dynamo Msk 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5065,
+       "detail": "Línea 4.5 · OVER 49% / UNDER 51%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 4.64",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "SKA",
+     "away": "Dragons",
+     "home_logo": "data/logos/fb9e420a0905d235.png",
+     "away_logo": "data/logos/5e9d446a66a64b1b.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "KHL",
+     "league_label": "KHL (Rusia)",
+     "context": "Elo+Poisson (líneas del modelo)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "SKA",
+       "prob": 0.7065,
+       "detail": "Local 71% · Visitante 29% · Elo+Poisson (líneas del modelo)",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "SKA -1.5",
+       "prob": 0.5045,
+       "detail": "Línea -1.5 · SKA 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5747,
+       "detail": "Línea 8.5 · OVER 43% / UNDER 57%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 8.13",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "CSKA",
+     "away": "Spartak",
+     "home_logo": "data/logos/870d8f8e68eb01cd.png",
+     "away_logo": "data/logos/4ac4e8415d3c1b83.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "KHL",
+     "league_label": "KHL (Rusia)",
+     "context": "Elo+Poisson (líneas del modelo)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Spartak",
+       "prob": 0.5019,
+       "detail": "Local 50% · Visitante 50% · Elo+Poisson (líneas del modelo)",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "CSKA +1.5",
+       "prob": 0.8014,
+       "detail": "Línea +1.5 · CSKA 80%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.7458,
+       "detail": "Línea 4.5 · OVER 25% / UNDER 75%",
+       "strong": true
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 3.39",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Assat",
+     "away": "Mikkelin Jukurit",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "LII",
+     "league_label": "Liiga (Finlandia)",
+     "context": "Mercado (devig)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Assat",
+       "prob": 0.5805,
+       "detail": "Local 58% · Visitante 42% · Mercado (devig)",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Mikkelin Jukurit +1.5",
+       "prob": 0.6817,
+       "detail": "Línea +1.5 · Mikkelin Jukurit 68%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5891,
+       "detail": "Línea 4.5 · OVER 59% / UNDER 41%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "HPK",
+     "away": "TPS",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "LII",
+     "league_label": "Liiga (Finlandia)",
+     "context": "Mercado (devig)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "HPK",
+       "prob": 0.5527,
+       "detail": "Local 55% · Visitante 45% · Mercado (devig)",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "TPS +1.5",
+       "prob": 0.6817,
+       "detail": "Línea +1.5 · TPS 68%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.6235,
+       "detail": "Línea 5.5 · OVER 38% / UNDER 62%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Jokerit",
+     "away": "Kiekko-Espoo",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "LII",
+     "league_label": "Liiga (Finlandia)",
+     "context": "Mercado (devig)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Jokerit",
+       "prob": 0.5478,
+       "detail": "Local 55% · Visitante 45% · Mercado (devig)",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Kiekko-Espoo +1.5",
+       "prob": 0.6817,
+       "detail": "Línea +1.5 · Kiekko-Espoo 68%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5578,
+       "detail": "Línea 5.5 · OVER 44% / UNDER 56%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Pelicans Lahti",
+     "away": "KalPa Hockey",
+     "home_logo": "",
+     "away_logo": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "LII",
+     "league_label": "Liiga (Finlandia)",
+     "context": "Mercado (devig)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Pelicans Lahti",
+       "prob": 0.6152,
+       "detail": "Local 62% · Visitante 38% · Mercado (devig)",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "KalPa Hockey +1.5",
+       "prob": 0.64,
+       "detail": "Línea +1.5 · KalPa Hockey 64%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5974,
+       "detail": "Línea 5.5 · OVER 40% / UNDER 60%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "JHC Molot",
+     "away": "Mamonty Ugry",
+     "home_logo": "data/logos/638ac7185edfe44a.png",
+     "away_logo": "data/logos/3dbb6212bc1fed8f.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "MHL",
+     "league_label": "MHL (Rusia juvenil)",
+     "context": "Elo+Poisson (líneas del modelo)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Mamonty Ugry",
+       "prob": 0.8461,
+       "detail": "Local 15% · Visitante 85% · Elo+Poisson (líneas del modelo)",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Mamonty Ugry -1.5",
+       "prob": 0.6149,
+       "detail": "Línea -1.5 · Mamonty Ugry 61%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5159,
+       "detail": "Línea 4.5 · OVER 48% / UNDER 52%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 4.59",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Pittsburgh Penguins",
+     "away": "Carolina Hurricanes",
+     "home_logo": "data/logos/55f1584c20a3a8d2.png",
+     "away_logo": "data/logos/31a6caae36fc5fb7.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Carolina Hurricanes",
+       "prob": 0.7261,
+       "detail": "Local 27% · Visitante 73% · Elo+ML+Poisson+mercado",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Carolina Hurricanes -1.5",
+       "prob": 0.5177,
+       "detail": "Línea -1.5 · Carolina Hurricanes 52%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5198,
+       "detail": "Línea 6.5 · OVER 48% / UNDER 52%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Ottawa Senators",
+     "away": "Dallas Stars",
+     "home_logo": "data/logos/907ebdbe345fada7.png",
+     "away_logo": "data/logos/6e33052bfb927bab.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Ottawa Senators",
+       "prob": 0.5415,
+       "detail": "Local 54% · Visitante 46% · Elo+ML+Poisson+mercado",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Dallas Stars +1.5",
+       "prob": 0.6834,
+       "detail": "Línea +1.5 · Dallas Stars 68%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5279,
+       "detail": "Línea 5.5 · OVER 47% / UNDER 53%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 5.50",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "New York Rangers",
+     "away": "Detroit Red Wings",
+     "home_logo": "data/logos/f9943872b500bcdf.png",
+     "away_logo": "data/logos/50cf6daa5907c9d5.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "New York Rangers",
+       "prob": 0.5244,
+       "detail": "Local 52% · Visitante 48% · Elo+ML+Poisson+mercado",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Detroit Red Wings +1.5",
+       "prob": 0.7411,
+       "detail": "Línea +1.5 · Detroit Red Wings 74%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5007,
+       "detail": "Línea 5.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 5.50",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "Tampa Bay Lightning",
+     "away": "Nashville Predators",
+     "home_logo": "data/logos/5f5da71ff628de79.png",
+     "away_logo": "data/logos/cb633d4dab87824e.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Tampa Bay Lightning",
+       "prob": 0.5318,
+       "detail": "Local 53% · Visitante 47% · Elo+ML+Poisson+mercado",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Nashville Predators +1.5",
+       "prob": 0.7153,
+       "detail": "Línea +1.5 · Nashville Predators 72%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5387,
+       "detail": "Línea 6.5 · OVER 46% / UNDER 54%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "Montreal Canadiens",
+     "away": "Columbus Blue Jackets",
+     "home_logo": "data/logos/fcb7b25a68c5fffd.png",
+     "away_logo": "data/logos/ef8f677b3de41f01.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Mercado (devig)",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Montreal Canadiens",
+       "prob": 0.5847,
+       "detail": "Local 58% · Visitante 42% · Mercado (devig)",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Columbus Blue Jackets +1.5",
+       "prob": 0.6491,
+       "detail": "Línea +1.5 · Columbus Blue Jackets 65%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5434,
+       "detail": "Línea 5.5 · OVER 54% / UNDER 46%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Calgary Flames",
+     "away": "San Jose Sharks",
+     "home_logo": "data/logos/6bbcf242237f236e.png",
+     "away_logo": "data/logos/a89df605eef1778d.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "San Jose Sharks",
+       "prob": 0.5471,
+       "detail": "Local 45% · Visitante 55% · Elo+ML+Poisson+mercado",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "San Jose Sharks +1.5",
+       "prob": 0.8311,
+       "detail": "Línea +1.5 · San Jose Sharks 83%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5097,
+       "detail": "Línea 6.5 · OVER 49% / UNDER 51%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "Chicago Blackhawks",
+     "away": "Vegas Golden Knights",
+     "home_logo": "data/logos/0fa0687ccc6d6d79.png",
+     "away_logo": "data/logos/c9cec0d9e75fa987.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Vegas Golden Knights",
+       "prob": 0.6251,
+       "detail": "Local 37% · Visitante 63% · Elo+ML+Poisson+mercado",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Chicago Blackhawks +1.5",
+       "prob": 0.5755,
+       "detail": "Línea +1.5 · Chicago Blackhawks 58%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5228,
+       "detail": "Línea 6.5 · OVER 48% / UNDER 52%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Utah Mammoth",
+     "away": "New Jersey Devils",
+     "home_logo": "data/logos/fa4d141685f5d7e7.png",
+     "away_logo": "data/logos/3708435c7046fc8b.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "New Jersey Devils",
+       "prob": 0.6014,
+       "detail": "Local 40% · Visitante 60% · Elo+ML+Poisson+mercado",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Utah Mammoth +1.5",
+       "prob": 0.5869,
+       "detail": "Línea +1.5 · Utah Mammoth 59%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5189,
+       "detail": "Línea 6.5 · OVER 48% / UNDER 52%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Colorado Avalanche",
+     "away": "St. Louis Blues",
+     "home_logo": "data/logos/0bfa894e069d27e9.png",
+     "away_logo": "data/logos/48553de7159e64e7.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Colorado Avalanche",
+       "prob": 0.6195,
+       "detail": "Local 62% · Visitante 38% · Elo+ML+Poisson+mercado",
+       "strong": true
+      },
+      {
+       "label": "Puck Line",
+       "pick": "St. Louis Blues +1.5",
+       "prob": 0.602,
+       "detail": "Línea +1.5 · St. Louis Blues 60%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5094,
+       "detail": "Línea 6.5 · OVER 49% / UNDER 51%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
+    {
+     "home": "Seattle Kraken",
+     "away": "Philadelphia Flyers",
+     "home_logo": "data/logos/a710d16844518040.png",
+     "away_logo": "data/logos/55dbc9f980e172cf.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Seattle Kraken",
+       "prob": 0.5221,
+       "detail": "Local 52% · Visitante 48% · Elo+ML+Poisson+mercado",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Seattle Kraken +1.5",
+       "prob": 0.6323,
+       "detail": "Línea +1.5 · Seattle Kraken 63%",
+       "strong": true
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5214,
+       "detail": "Línea 6.5 · OVER 48% / UNDER 52%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": false,
+     "momentum_ok": false
+    },
+    {
+     "home": "Anaheim Ducks",
+     "away": "Toronto Maple Leafs",
+     "home_logo": "data/logos/142be7d840658424.png",
+     "away_logo": "data/logos/26044e7c8ecb8220.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NHL",
+     "league_label": "NHL",
+     "context": "Elo+ML+Poisson+mercado",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Anaheim Ducks",
+       "prob": 0.5873,
+       "detail": "Local 59% · Visitante 41% · Elo+ML+Poisson+mercado",
+       "strong": false
+      },
+      {
+       "label": "Puck Line",
+       "pick": "Toronto Maple Leafs +1.5",
+       "prob": 0.5173,
+       "detail": "Línea +1.5 · Toronto Maple Leafs 52%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "UNDER",
+       "prob": 0.5059,
+       "detail": "Línea 6.5 · OVER 49% / UNDER 51%",
+       "strong": false
+      },
+      {
+       "label": "Goles esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 6.50",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    }
+   ],
+   "elapsed_s": 12.7,
+   "sport": "hockey",
+   "sport_name": "Hockey sobre hielo",
+   "all_leagues": true,
+   "picks_total_brutos": 21,
+   "picks_policy": {
+    "mercados_excluidos": [],
+    "min_prob": {
+     "DEL": 0.7,
+     "KHL": 0.7,
+     "LII": 0.7,
+     "MHL": 0.7,
+     "NHL": 0.7
+    },
+    "conservados": 13,
+    "descartados": 8,
+    "descartados_ev_extremo": 0
+   }
+  }
+ }
+}
