@@ -1,15 +1,33 @@
 {
  "day": "2026-12-30",
- "generated_at": "2026-12-30T16:10:43",
+ "generated_at": "2026-12-30T17:40:16",
  "total": {
-  "ganados": 0,
-  "perdidos": 0,
+  "ganados": 2,
+  "perdidos": 1,
   "anulados": 0,
-  "pendientes": 18,
-  "n": 18,
-  "win_pct": null
+  "pendientes": 17,
+  "n": 20,
+  "win_pct": 0.667
  },
  "picks": [
+  {
+   "fecha": "2026-12-30",
+   "deporte": "tenis",
+   "liga": "ATP",
+   "liga_nombre": "ATP Tour",
+   "local": "Gunawan Trismuwantara",
+   "visitante": "Ryuki Matsuda",
+   "partido": "Gunawan Trismuwantara vs Ryuki Matsuda",
+   "mercado": "ML",
+   "pick": "Ryuki Matsuda",
+   "cuota": 1.125,
+   "prob": 0.9145,
+   "ev": 0.0288,
+   "tier": "TOP PICK",
+   "estado": "PENDIENTE",
+   "ev_alto": false,
+   "kelly_pct": 5.0
+  },
   {
    "fecha": "2026-12-30",
    "deporte": "hockey",
@@ -40,7 +58,7 @@
    "prob": 0.8808660251246674,
    "ev": 0.4208,
    "tier": "TOP PICK",
-   "estado": "PENDIENTE",
+   "estado": "PERDIDO",
    "ev_alto": true,
    "kelly_pct": 5.0
   },
@@ -90,7 +108,7 @@
    "prob": 0.8476870308163471,
    "ev": 0.0342,
    "tier": "MUY BUENO",
-   "estado": "PENDIENTE",
+   "estado": "GANADO",
    "ev_alto": false,
    "kelly_pct": 3.88
   },
@@ -160,7 +178,7 @@
    "prob": 0.7998942050207405,
    "ev": 0.0479,
    "tier": "MUY BUENO",
-   "estado": "PENDIENTE",
+   "estado": "GANADO",
    "ev_alto": false,
    "kelly_pct": 3.86
   },
@@ -282,6 +300,24 @@
   },
   {
    "fecha": "2026-12-30",
+   "deporte": "basquet",
+   "liga": "NBA",
+   "liga_nombre": "NBA",
+   "local": "Phoenix Suns",
+   "visitante": "Philadelphia 76ers",
+   "partido": "Philadelphia 76ers @ Phoenix Suns",
+   "mercado": "ML",
+   "pick": "ML: HOME (Phoenix Suns)",
+   "cuota": 1.581,
+   "prob": 0.6942,
+   "ev": 0.0979,
+   "tier": "MUY BUENO",
+   "estado": "PENDIENTE",
+   "ev_alto": true,
+   "kelly_pct": 4.2
+  },
+  {
+   "fecha": "2026-12-30",
    "deporte": "hockey",
    "liga": "NHL",
    "liga_nombre": "NHL",
@@ -309,12 +345,12 @@
    "mercado": "ML",
    "pick": "ML: AWAY (Seattle Kraken)",
    "cuota": 1.901,
-   "prob": 0.6044,
-   "ev": 0.1346,
+   "prob": 0.6075,
+   "ev": 0.1267,
    "tier": "BUENO",
    "estado": "PENDIENTE",
    "ev_alto": true,
-   "kelly_pct": 4.13
+   "kelly_pct": 4.3
   }
  ]
 }
