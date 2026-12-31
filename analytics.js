@@ -1,17 +1,19 @@
 /* Kronos · Google Analytics 4 (gtag.js)
  * -----------------------------------------------------------------------------
- * Un solo archivo para las dos webs publicadas. El ID de medicion NO va aqui:
+ * Un solo archivo para las webs publicadas. El ID de medicion NO va aqui:
  * cada index.html lo declara en el atributo data-ga de la etiqueta <script>.
  *
- *   v2 oscura  -> https://adlax08.github.io/kronos-picks/      G-EQKTSJ2WYD
- *   v1 blanca  -> https://adlax08.github.io/kronos-picks-web/  G-V1ZQNRPE72
+ *   v2 oscura  -> https://adlax08.github.io/kronos-picks/          G-EQKTSJ2WYD
+ *   v1 blanca  -> https://adlax08.github.io/kronos-picks-web/      G-V1ZQNRPE72
+ *   v3 1xBet   -> https://adlax08.github.io/kronos-picks-1xbet/    (sin GA4 por ahora)
  *
- * Lo copian publish.py (a public/) y publish2.py (a public2/), asi que para
- * cambiar un ID basta editar el index.html correspondiente y republicar.
+ * Lo copian publish.py (a public/), publish2.py (a public2/) y publish3.py (a public3/),
+ * asi que para cambiar un ID basta editar el index.html correspondiente y republicar.
  *
  * Reglas de seguridad (para no ensuciar las estadisticas):
  *   - En local (localhost / 127.0.0.1 / file://) no se envia nada.
  *   - Si el ID falta o no tiene formato G-XXXXXXX no se envia nada.
+ *   - La v3 (kronos-picks-1xbet) no cae en el ID de la v2: sin data-ga queda apagada.
  * -----------------------------------------------------------------------------
  */
 (function () {
@@ -25,6 +27,8 @@
     var etiqueta = document.querySelector("script[data-ga]");
     var declarado = etiqueta ? (etiqueta.getAttribute("data-ga") || "").trim() : "";
     if (declarado) return declarado;
+    // v3 (1xBet): sin data-ga no se mide (evita mezclar datos con la propiedad de v2).
+    if (/kronos-picks-1xbet/.test(location.pathname)) return "";
     // Respaldo: deducir por la ruta en GitHub Pages.
     return /kronos-picks-web/.test(location.pathname) ? ID_BLANCA : ID_OSCURA;
   }
