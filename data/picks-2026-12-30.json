@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T20:10:05",
- "sports_total": "20 partidos",
+ "generated_at": "2026-12-30T22:09:44",
+ "sports_total": "12 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -356,7 +356,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 5,
-   "message": "3 partidos proyectados",
+   "message": "1 partidos proyectados Sin cuotas disponibles de las fuentes actuales; no se generaron picks.",
    "picks": [
     {
      "match": "Gunawan Trismuwantara vs Ryuki Matsuda",
@@ -376,6 +376,59 @@
     }
    ],
    "predictions": [
+    {
+     "home": "Gunawan Trismuwantara",
+     "away": "Ryuki Matsuda",
+     "home_logo": "",
+     "away_logo": "",
+     "home_flag": "",
+     "away_flag": "",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "ATP",
+     "league_label": "ATP Tour",
+     "context": "Hard, BO3",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Ganador del partido",
+       "pick": "Ryuki Matsuda",
+       "prob": 0.9145,
+       "detail": "Gunawan Trismuwantara 9% · Ryuki Matsuda 91%",
+       "strong": true
+      },
+      {
+       "label": "Total Juegos O/U",
+       "pick": "UNDER",
+       "prob": 0.6406000000000001,
+       "detail": "UNDER 21.5 · 64% · Proyectado 20.1",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Juegos",
+       "pick": "Gunawan Trismuwantara",
+       "prob": 0.5547,
+       "detail": "Gunawan Trismuwantara +5.5 (mercado) · 55%",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Sets",
+       "pick": "Ryuki Matsuda",
+       "prob": 0.9378,
+       "detail": "Hándicap Sets -1.5 · 6% · (+1507)",
+       "strong": false
+      },
+      {
+       "label": "Juegos 1er Set O/U",
+       "pick": "OVER",
+       "prob": 0.5839,
+       "detail": "OVER 8.5 · 58% · Proyectado 9.5",
+       "strong": false
+      }
+     ],
+     "convergence": true,
+     "momentum_ok": false
+    },
     {
      "home": "Fitriadi M Rifqi",
      "away": "Riku Takahata",
@@ -536,59 +589,6 @@
      "momentum_ok": true
     },
     {
-     "home": "Gunawan Trismuwantara",
-     "away": "Ryuki Matsuda",
-     "home_logo": "",
-     "away_logo": "",
-     "home_flag": "",
-     "away_flag": "",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "ATP",
-     "league_label": "ATP Tour",
-     "context": "Hard, BO3",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Ganador del partido",
-       "pick": "Ryuki Matsuda",
-       "prob": 0.9145,
-       "detail": "Gunawan Trismuwantara 9% · Ryuki Matsuda 91%",
-       "strong": true
-      },
-      {
-       "label": "Total Juegos O/U",
-       "pick": "UNDER",
-       "prob": 0.5836,
-       "detail": "UNDER 19.5 · 58% · Proyectado 20.1",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Juegos",
-       "pick": "Gunawan Trismuwantara",
-       "prob": 0.5547,
-       "detail": "Gunawan Trismuwantara +5.5 (mercado) · 55%",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Sets",
-       "pick": "Ryuki Matsuda",
-       "prob": 0.9378,
-       "detail": "Hándicap Sets -1.5 · 6% · (+1507)",
-       "strong": false
-      },
-      {
-       "label": "Juegos 1er Set O/U",
-       "pick": "OVER",
-       "prob": 0.5839,
-       "detail": "OVER 8.5 · 58% · Proyectado 9.5",
-       "strong": false
-      }
-     ],
-     "convergence": true,
-     "momentum_ok": false
-    },
-    {
      "home": "Pawit Sornlaksup",
      "away": "Sam Ryan Ziegann",
      "home_logo": "",
@@ -642,24 +642,10 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 78.3,
+   "elapsed_s": 77.9,
    "sport": "tenis",
    "sport_name": "Tenis",
-   "all_leagues": true,
-   "picks_total_brutos": 2,
-   "picks_policy": {
-    "mercados_excluidos": [
-     "HANDICAP JUEGOS",
-     "SET1 JUEGOS"
-    ],
-    "min_prob": {
-     "ATP": 0.7,
-     "WTA": 0.7
-    },
-    "conservados": 0,
-    "descartados": 2,
-    "descartados_ev_extremo": 0
-   }
+   "all_leagues": true
   },
   "futbol": {
    "ok": true,
@@ -1841,7 +1827,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 10.5,
+   "elapsed_s": 14.5,
    "sport": "amfut",
    "sport_name": "NFL/NCAAF",
    "all_leagues": true
@@ -1852,7 +1838,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 30,
-   "message": "14 partidos proyectados",
+   "message": "10 partidos proyectados",
    "picks": [
     {
      "match": "St. John's Red Storm @ Providence Friars",
@@ -2115,264 +2101,6 @@
    ],
    "predictions": [
     {
-     "home": "Detroit Pistons",
-     "away": "New Orleans Pelicans",
-     "home_logo": "data/logos/28a3da947d54630b.png",
-     "away_logo": "data/logos/3fdc0bc3d8301751.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NBA",
-     "league_label": "NBA",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Detroit Pistons",
-       "prob": 0.7116593824640182,
-       "detail": "Local 71% · Visitante 29%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "New Orleans Pelicans",
-       "prob": 0.5284566263558754,
-       "detail": "New Orleans Pelicans +10.5 · 53%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.575195655379352,
-       "detail": "Línea 217.5 · OVER 58% / UNDER 42%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 226.6",
-       "strong": false
-      },
-      {
-       "label": "Total 209.5",
-       "pick": "OVER",
-       "prob": 0.7623,
-       "detail": "OVER 76% · UNDER 24%",
-       "strong": true
-      },
-      {
-       "label": "Total 211.5",
-       "pick": "OVER",
-       "prob": 0.7357,
-       "detail": "OVER 74% · UNDER 26%",
-       "strong": true
-      },
-      {
-       "label": "Total 213.5",
-       "pick": "OVER",
-       "prob": 0.7077,
-       "detail": "OVER 71% · UNDER 29%",
-       "strong": true
-      },
-      {
-       "label": "Spread +18.5",
-       "pick": "VISITANTE",
-       "prob": 0.7394,
-       "detail": "Local 26% · Visitante 74%",
-       "strong": true
-      },
-      {
-       "label": "Spread +16.5",
-       "pick": "VISITANTE",
-       "prob": 0.6973,
-       "detail": "Local 30% · Visitante 70%",
-       "strong": true
-      },
-      {
-       "label": "Spread +14.5",
-       "pick": "VISITANTE",
-       "prob": 0.6525,
-       "detail": "Local 35% · Visitante 65%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Toronto Raptors",
-     "away": "Washington Wizards",
-     "home_logo": "data/logos/ddc2d6ce3c0f9989.png",
-     "away_logo": "data/logos/a49d3ec9895ef73a.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NBA",
-     "league_label": "NBA",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Toronto Raptors",
-       "prob": 0.615692824938574,
-       "detail": "Local 62% · Visitante 38%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Washington Wizards",
-       "prob": 0.539972090402697,
-       "detail": "Washington Wizards +7.5 · 54%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.547157707189786,
-       "detail": "Línea 218.5 · OVER 55% / UNDER 45%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 224.2",
-       "strong": false
-      },
-      {
-       "label": "Total 210.5",
-       "pick": "OVER",
-       "prob": 0.7162,
-       "detail": "OVER 72% · UNDER 28%",
-       "strong": true
-      },
-      {
-       "label": "Total 212.5",
-       "pick": "OVER",
-       "prob": 0.6872,
-       "detail": "OVER 69% · UNDER 31%",
-       "strong": true
-      },
-      {
-       "label": "Total 214.5",
-       "pick": "OVER",
-       "prob": 0.657,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +15.5",
-       "pick": "VISITANTE",
-       "prob": 0.7578,
-       "detail": "Local 24% · Visitante 76%",
-       "strong": true
-      },
-      {
-       "label": "Spread +13.5",
-       "pick": "VISITANTE",
-       "prob": 0.7172,
-       "detail": "Local 28% · Visitante 72%",
-       "strong": true
-      },
-      {
-       "label": "Spread +11.5",
-       "pick": "VISITANTE",
-       "prob": 0.6737,
-       "detail": "Local 33% · Visitante 67%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Chicago Bulls",
-     "away": "Boston Celtics",
-     "home_logo": "data/logos/2e625f4650dda191.png",
-     "away_logo": "data/logos/fa391ce671bc1351.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NBA",
-     "league_label": "NBA",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Boston Celtics",
-       "prob": 0.7414329653760943,
-       "detail": "Local 26% · Visitante 74%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Chicago Bulls",
-       "prob": 0.5529644489879142,
-       "detail": "Chicago Bulls +12.5 · 55%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5293146686752814,
-       "detail": "Línea 225.5 · OVER 53% / UNDER 47%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 229.0",
-       "strong": false
-      },
-      {
-       "label": "Total 217.5",
-       "pick": "OVER",
-       "prob": 0.685,
-       "detail": "OVER 68% · UNDER 31%",
-       "strong": true
-      },
-      {
-       "label": "Total 219.5",
-       "pick": "OVER",
-       "prob": 0.6547,
-       "detail": "OVER 65% · UNDER 35%",
-       "strong": true
-      },
-      {
-       "label": "Total 221.5",
-       "pick": "OVER",
-       "prob": 0.6234,
-       "detail": "OVER 62% · UNDER 38%",
-       "strong": false
-      },
-      {
-       "label": "Spread +20.5",
-       "pick": "LOCAL",
-       "prob": 0.7778,
-       "detail": "Local 78% · Visitante 22%",
-       "strong": true
-      },
-      {
-       "label": "Spread +18.5",
-       "pick": "LOCAL",
-       "prob": 0.739,
-       "detail": "Local 74% · Visitante 26%",
-       "strong": true
-      },
-      {
-       "label": "Spread +16.5",
-       "pick": "LOCAL",
-       "prob": 0.6969,
-       "detail": "Local 70% · Visitante 30%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
      "home": "Phoenix Suns",
      "away": "Philadelphia 76ers",
      "home_logo": "data/logos/9d9eacf3b681ebcc.png",
@@ -2566,15 +2294,15 @@
       {
        "label": "Spread",
        "pick": "Houston Rockets",
-       "prob": 0.5294222008387415,
-       "detail": "Houston Rockets -4.5 · 53%",
+       "prob": 0.5170113324395529,
+       "detail": "Houston Rockets -5.5 · 52%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.6014246462303433,
-       "detail": "Línea 219.5 · OVER 60% / UNDER 40%",
+       "prob": 0.577027453812391,
+       "detail": "Línea 222.5 · OVER 58% / UNDER 42%",
        "strong": false
       },
       {
@@ -2585,131 +2313,45 @@
        "strong": false
       },
       {
-       "label": "Total 211.5",
+       "label": "Total 214.5",
        "pick": "OVER",
-       "prob": 0.802,
-       "detail": "OVER 80% · UNDER 20%",
+       "prob": 0.7652,
+       "detail": "OVER 77% · UNDER 23%",
        "strong": true
       },
       {
-       "label": "Total 213.5",
+       "label": "Total 216.5",
        "pick": "OVER",
-       "prob": 0.7779,
-       "detail": "OVER 78% · UNDER 22%",
+       "prob": 0.7388,
+       "detail": "OVER 74% · UNDER 26%",
        "strong": true
       },
       {
-       "label": "Total 215.5",
+       "label": "Total 218.5",
        "pick": "OVER",
-       "prob": 0.7522,
-       "detail": "OVER 75% · UNDER 25%",
+       "prob": 0.7109,
+       "detail": "OVER 71% · UNDER 29%",
        "strong": true
       },
       {
-       "label": "Spread +3.5",
+       "label": "Spread +2.5",
        "pick": "VISITANTE",
-       "prob": 0.7409,
-       "detail": "Local 26% · Visitante 74%",
+       "prob": 0.7204,
+       "detail": "Local 28% · Visitante 72%",
        "strong": true
       },
       {
-       "label": "Spread +1.5",
+       "label": "Spread +0.5",
        "pick": "VISITANTE",
-       "prob": 0.699,
-       "detail": "Local 30% · Visitante 70%",
+       "prob": 0.677,
+       "detail": "Local 32% · Visitante 68%",
        "strong": true
       },
       {
-       "label": "Spread -0.5",
-       "pick": "VISITANTE",
-       "prob": 0.6543,
-       "detail": "Local 35% · Visitante 65%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
-     "home": "Georgia Tech Yellow Jackets",
-     "away": "Duke Blue Devils",
-     "home_logo": "data/logos/7438485d2b5923a1.png",
-     "away_logo": "data/logos/5f3cf207b7a680c8.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "NCAA",
-     "league_label": "Todas las ligas",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Duke Blue Devils",
-       "prob": 0.9101622849011995,
-       "detail": "Local 9% · Visitante 91%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Georgia Tech Yellow Jackets",
-       "prob": 0.5503754810804745,
-       "detail": "Georgia Tech Yellow Jackets +21.5 · 55%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5228114301774553,
-       "detail": "Línea 149.5 · OVER 52% / UNDER 48%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 151.8",
-       "strong": false
-      },
-      {
-       "label": "Total 141.5",
-       "pick": "OVER",
-       "prob": 0.6968,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 143.5",
-       "pick": "OVER",
-       "prob": 0.6609,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Total 145.5",
-       "pick": "OVER",
-       "prob": 0.6235,
-       "detail": "OVER 62% · UNDER 38%",
-       "strong": false
-      },
-      {
-       "label": "Spread +29.5",
+       "label": "Spread +13.5",
        "pick": "LOCAL",
-       "prob": 0.7493,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +27.5",
-       "pick": "LOCAL",
-       "prob": 0.7148,
-       "detail": "Local 71% · Visitante 29%",
-       "strong": true
-      },
-      {
-       "label": "Spread +25.5",
-       "pick": "LOCAL",
-       "prob": 0.6782,
-       "detail": "Local 68% · Visitante 32%",
+       "prob": 0.6603,
+       "detail": "Local 66% · Visitante 34%",
        "strong": true
       }
      ],
@@ -3312,6 +2954,350 @@
        "pick": "VISITANTE",
        "prob": 0.6915,
        "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Detroit Pistons",
+     "away": "New Orleans Pelicans",
+     "home_logo": "data/logos/28a3da947d54630b.png",
+     "away_logo": "data/logos/3fdc0bc3d8301751.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Detroit Pistons",
+       "prob": 0.7116593824640182,
+       "detail": "Local 71% · Visitante 29%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "New Orleans Pelicans",
+       "prob": 0.5284566263558754,
+       "detail": "New Orleans Pelicans +10.5 · 53%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.575195655379352,
+       "detail": "Línea 217.5 · OVER 58% / UNDER 42%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 226.6",
+       "strong": false
+      },
+      {
+       "label": "Total 209.5",
+       "pick": "OVER",
+       "prob": 0.7623,
+       "detail": "OVER 76% · UNDER 24%",
+       "strong": true
+      },
+      {
+       "label": "Total 211.5",
+       "pick": "OVER",
+       "prob": 0.7357,
+       "detail": "OVER 74% · UNDER 26%",
+       "strong": true
+      },
+      {
+       "label": "Total 213.5",
+       "pick": "OVER",
+       "prob": 0.7077,
+       "detail": "OVER 71% · UNDER 29%",
+       "strong": true
+      },
+      {
+       "label": "Spread +18.5",
+       "pick": "VISITANTE",
+       "prob": 0.7394,
+       "detail": "Local 26% · Visitante 74%",
+       "strong": true
+      },
+      {
+       "label": "Spread +16.5",
+       "pick": "VISITANTE",
+       "prob": 0.6973,
+       "detail": "Local 30% · Visitante 70%",
+       "strong": true
+      },
+      {
+       "label": "Spread +14.5",
+       "pick": "VISITANTE",
+       "prob": 0.6525,
+       "detail": "Local 35% · Visitante 65%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Toronto Raptors",
+     "away": "Washington Wizards",
+     "home_logo": "data/logos/ddc2d6ce3c0f9989.png",
+     "away_logo": "data/logos/a49d3ec9895ef73a.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Toronto Raptors",
+       "prob": 0.615692824938574,
+       "detail": "Local 62% · Visitante 38%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Washington Wizards",
+       "prob": 0.539972090402697,
+       "detail": "Washington Wizards +7.5 · 54%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.547157707189786,
+       "detail": "Línea 218.5 · OVER 55% / UNDER 45%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 224.2",
+       "strong": false
+      },
+      {
+       "label": "Total 210.5",
+       "pick": "OVER",
+       "prob": 0.7162,
+       "detail": "OVER 72% · UNDER 28%",
+       "strong": true
+      },
+      {
+       "label": "Total 212.5",
+       "pick": "OVER",
+       "prob": 0.6872,
+       "detail": "OVER 69% · UNDER 31%",
+       "strong": true
+      },
+      {
+       "label": "Total 214.5",
+       "pick": "OVER",
+       "prob": 0.657,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +15.5",
+       "pick": "VISITANTE",
+       "prob": 0.7578,
+       "detail": "Local 24% · Visitante 76%",
+       "strong": true
+      },
+      {
+       "label": "Spread +13.5",
+       "pick": "VISITANTE",
+       "prob": 0.7172,
+       "detail": "Local 28% · Visitante 72%",
+       "strong": true
+      },
+      {
+       "label": "Spread +11.5",
+       "pick": "VISITANTE",
+       "prob": 0.6737,
+       "detail": "Local 33% · Visitante 67%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Chicago Bulls",
+     "away": "Boston Celtics",
+     "home_logo": "data/logos/2e625f4650dda191.png",
+     "away_logo": "data/logos/fa391ce671bc1351.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NBA",
+     "league_label": "NBA",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Boston Celtics",
+       "prob": 0.7414329653760943,
+       "detail": "Local 26% · Visitante 74%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Chicago Bulls",
+       "prob": 0.5529644489879142,
+       "detail": "Chicago Bulls +12.5 · 55%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5293146686752814,
+       "detail": "Línea 225.5 · OVER 53% / UNDER 47%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 229.0",
+       "strong": false
+      },
+      {
+       "label": "Total 217.5",
+       "pick": "OVER",
+       "prob": 0.685,
+       "detail": "OVER 68% · UNDER 31%",
+       "strong": true
+      },
+      {
+       "label": "Total 219.5",
+       "pick": "OVER",
+       "prob": 0.6547,
+       "detail": "OVER 65% · UNDER 35%",
+       "strong": true
+      },
+      {
+       "label": "Total 221.5",
+       "pick": "OVER",
+       "prob": 0.6234,
+       "detail": "OVER 62% · UNDER 38%",
+       "strong": false
+      },
+      {
+       "label": "Spread +20.5",
+       "pick": "LOCAL",
+       "prob": 0.7778,
+       "detail": "Local 78% · Visitante 22%",
+       "strong": true
+      },
+      {
+       "label": "Spread +18.5",
+       "pick": "LOCAL",
+       "prob": 0.739,
+       "detail": "Local 74% · Visitante 26%",
+       "strong": true
+      },
+      {
+       "label": "Spread +16.5",
+       "pick": "LOCAL",
+       "prob": 0.6969,
+       "detail": "Local 70% · Visitante 30%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
+    },
+    {
+     "home": "Georgia Tech Yellow Jackets",
+     "away": "Duke Blue Devils",
+     "home_logo": "data/logos/7438485d2b5923a1.png",
+     "away_logo": "data/logos/5f3cf207b7a680c8.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "NCAA",
+     "league_label": "Todas las ligas",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Duke Blue Devils",
+       "prob": 0.9101622849011995,
+       "detail": "Local 9% · Visitante 91%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Georgia Tech Yellow Jackets",
+       "prob": 0.5503754810804745,
+       "detail": "Georgia Tech Yellow Jackets +21.5 · 55%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5228114301774553,
+       "detail": "Línea 149.5 · OVER 52% / UNDER 48%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 151.8",
+       "strong": false
+      },
+      {
+       "label": "Total 141.5",
+       "pick": "OVER",
+       "prob": 0.6968,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 143.5",
+       "pick": "OVER",
+       "prob": 0.6609,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Total 145.5",
+       "pick": "OVER",
+       "prob": 0.6235,
+       "detail": "OVER 62% · UNDER 38%",
+       "strong": false
+      },
+      {
+       "label": "Spread +29.5",
+       "pick": "LOCAL",
+       "prob": 0.7493,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +27.5",
+       "pick": "LOCAL",
+       "prob": 0.7148,
+       "detail": "Local 71% · Visitante 29%",
+       "strong": true
+      },
+      {
+       "label": "Spread +25.5",
+       "pick": "LOCAL",
+       "prob": 0.6782,
+       "detail": "Local 68% · Visitante 32%",
        "strong": true
       }
      ],
@@ -4695,11 +4681,11 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 53.6,
+   "elapsed_s": 56.1,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 9,
+   "picks_total_brutos": 7,
    "picks_policy": {
     "mercados_excluidos": [],
     "min_prob": {
@@ -4708,7 +4694,7 @@
      "NBA": 0.75
     },
     "conservados": 6,
-    "descartados": 3,
+    "descartados": 1,
     "descartados_ev_extremo": 0
    }
   },
@@ -4732,7 +4718,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 36,
-   "message": "2 partidos proyectados",
+   "message": "Sin partidos de hockey con cuotas para esa fecha.",
    "picks": [
     {
      "match": "Lada @ Dinamo Mn",
@@ -5170,55 +5156,33 @@
      "match": "Toronto Maple Leafs @ Los Angeles Kings",
      "market": "Moneyline",
      "pick": "ML: HOME (Los Angeles Kings)",
-     "pick_side": "HOME",
      "prob": 0.6573,
      "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": ">=66% · momio 1.6536 · EV +8.7%",
+     "units": null,
+     "note": null,
      "league_code": "NHL",
      "league_label": "NHL",
-     "odds": 1.654,
+     "odds": 1.662,
      "line": null,
      "edge": null,
-     "ev": 0.0869,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Los Angeles Kings",
-     "away_team": "Toronto Maple Leafs",
-     "home_logo": "data/logos/22a634c175087e30.png",
-     "away_logo": "data/logos/26044e7c8ecb8220.png",
-     "crest_team": "Los Angeles Kings",
-     "crest_logo": "data/logos/22a634c175087e30.png",
-     "ev_alto": true,
-     "kelly_pct": 3.33
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Seattle Kraken @ Vancouver Canucks",
      "market": "Moneyline",
      "pick": "ML: AWAY (Seattle Kraken)",
-     "pick_side": "AWAY",
      "prob": 0.6075,
      "tier": "BUENO",
-     "units": "1.0",
-     "note": ">=61% · momio 1.8547 · EV +12.7%",
+     "units": null,
+     "note": null,
      "league_code": "NHL",
      "league_label": "NHL",
-     "odds": 1.855,
+     "odds": 1.901,
      "line": null,
      "edge": null,
-     "ev": 0.1267,
-     "convergence": true,
-     "odds_provider": "",
-     "odds_checked_at": "",
-     "home_team": "Vancouver Canucks",
-     "away_team": "Seattle Kraken",
-     "home_logo": "data/logos/fa397da880aae1a4.png",
-     "away_logo": "data/logos/a710d16844518040.png",
-     "crest_team": "Seattle Kraken",
-     "crest_logo": "data/logos/a710d16844518040.png",
-     "ev_alto": true,
-     "kelly_pct": 3.71
+     "ev": null,
+     "estado": "PENDIENTE"
     }
    ],
    "predictions": [
@@ -6611,20 +6575,11 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 19.4,
+   "elapsed_s": 0.0,
    "sport": "hockey",
    "sport_name": "Hockey sobre hielo",
-   "all_leagues": true,
-   "picks_total_brutos": 2,
-   "picks_policy": {
-    "mercados_excluidos": [],
-    "min_prob": {
-     "NHL": 0.7
-    },
-    "conservados": 2,
-    "descartados": 0,
-    "descartados_ev_extremo": 0
-   }
+   "all_leagues": true
   }
- }
+ },
+ "historico": true
 }
