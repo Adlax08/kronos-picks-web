@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T10:13:51",
- "sports_total": "37 partidos",
+ "generated_at": "2026-12-31T12:12:08",
+ "sports_total": "35 partidos",
  "sports": [
   {
    "key": "beisbol",
@@ -661,7 +661,7 @@
        "label": "Hándicap Juegos",
        "pick": "Oleksandra Oliynykova",
        "prob": 0.7404,
-       "detail": "Oleksandra Oliynykova +4.0 (mercado) · 74%",
+       "detail": "Oleksandra Oliynykova +3.5 (mercado) · 74%",
        "strong": false
       },
       {
@@ -1312,7 +1312,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 20.1,
+   "elapsed_s": 15.0,
    "sport": "tenis",
    "sport_name": "Tenis",
    "all_leagues": true,
@@ -1336,23 +1336,23 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 3,
-   "message": "2 partidos proyectados",
+   "message": "1 partidos proyectados",
    "picks": [
     {
      "match": "Al Ittihad vs Al Taawoun",
-     "market": "O/U 1.5",
-     "pick": "O/U 1.5: OVER",
-     "prob": 0.8581862223838008,
+     "market": "Doble Oportunidad",
+     "pick": "DO: 1X",
+     "prob": 0.9306940520252264,
      "tier": "MUY BUENO",
      "units": "1.5",
-     "note": "EV +3.0% · >=75%",
-     "odds": 1.2,
-     "line": 1.5,
+     "note": "EV +4.0% · >=75%",
+     "odds": 1.1176,
+     "line": null,
      "edge": null,
-     "ev": 0.0298,
+     "ev": 0.0401,
      "convergence": true,
      "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-31T16:10:18.935708+00:00",
+     "odds_checked_at": "2026-12-31T18:09:22.749737+00:00",
      "league_code": "KSA",
      "league_label": "Saudi Pro League",
      "home_team": "Al Ittihad",
@@ -1362,7 +1362,23 @@
      "crest_team": "Al Ittihad",
      "crest_logo": "data/logos/4cbfb556bd2137af.png",
      "ev_alto": false,
-     "kelly_pct": 3.73
+     "kelly_pct": 5.0
+    },
+    {
+     "match": "Al Ittihad vs Al Taawoun",
+     "market": "O/U 1.5",
+     "pick": "O/U 1.5: OVER",
+     "prob": 0.8581862223838008,
+     "tier": "MUY BUENO",
+     "units": null,
+     "note": null,
+     "league_code": "KSA",
+     "league_label": "Saudi Pro League",
+     "odds": 1.205,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "estado": "PENDIENTE"
     },
     {
      "match": "Al Ettifaq vs Al Fayha",
@@ -1386,15 +1402,63 @@
      "pick": "1X2: HOME (1)",
      "prob": 0.7924973481917253,
      "tier": "TOP PICK",
-     "units": "2.0",
-     "note": "EV +22.8% · >=70%",
+     "units": null,
+     "note": null,
+     "league_code": "KSA",
+     "league_label": "Saudi Pro League",
      "odds": 1.55,
      "line": null,
      "edge": null,
-     "ev": 0.2284,
+     "ev": null,
+     "estado": "PENDIENTE"
+    },
+    {
+     "match": "Al Kholood vs Al Hazem",
+     "market": "Doble Oportunidad",
+     "pick": "DO: 12",
+     "prob": 0.7848164425148659,
+     "tier": "MUY BUENO",
+     "units": null,
+     "note": null,
+     "league_code": "KSA",
+     "league_label": "Saudi Pro League",
+     "odds": 1.2801,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "estado": "PENDIENTE"
+    },
+    {
+     "match": "Al Kholood vs Al Hazem",
+     "market": "O/U 2.5",
+     "pick": "O/U 2.5: OVER",
+     "prob": 0.7184941267522884,
+     "tier": "TOP PICK",
+     "units": null,
+     "note": null,
+     "league_code": "KSA",
+     "league_label": "Saudi Pro League",
+     "odds": 1.735,
+     "line": null,
+     "edge": null,
+     "ev": null,
+     "estado": "PENDIENTE"
+    },
+    {
+     "match": "Al Ittihad vs Al Taawoun",
+     "market": "O/U 2.5",
+     "pick": "O/U 2.5: OVER",
+     "prob": 0.6719255109371609,
+     "tier": "MUY BUENO",
+     "units": "1.5",
+     "note": "EV +32.4% · >=65%",
+     "odds": 1.971,
+     "line": 2.5,
+     "edge": null,
+     "ev": 0.3244,
      "convergence": true,
      "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-31T16:10:18.935708+00:00",
+     "odds_checked_at": "2026-12-31T18:09:22.749737+00:00",
      "league_code": "KSA",
      "league_label": "Saudi Pro League",
      "home_team": "Al Ittihad",
@@ -1405,77 +1469,117 @@
      "crest_logo": "data/logos/4cbfb556bd2137af.png",
      "ev_alto": true,
      "kelly_pct": 5.0
-    },
-    {
-     "match": "Al Kholood vs Al Hazem",
-     "market": "Doble Oportunidad",
-     "pick": "DO: 12",
-     "prob": 0.7848164425148659,
-     "tier": "MUY BUENO",
-     "units": "1.5",
-     "note": "EV +5.1% · >=75%",
-     "odds": 1.339,
-     "line": null,
-     "edge": null,
-     "ev": 0.0509,
-     "convergence": true,
-     "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-31T16:10:18.935708+00:00",
-     "league_code": "KSA",
-     "league_label": "Saudi Pro League",
-     "home_team": "Al Kholood",
-     "away_team": "Al Hazem",
-     "home_logo": "data/logos/e440f6caa5f845d3.png",
-     "away_logo": "data/logos/cefd3829bf50cb06.png",
-     "crest_team": "Al Kholood",
-     "crest_logo": "data/logos/e440f6caa5f845d3.png",
-     "ev_alto": true,
-     "kelly_pct": 3.75
-    },
-    {
-     "match": "Al Kholood vs Al Hazem",
-     "market": "O/U 2.5",
-     "pick": "O/U 2.5: OVER",
-     "prob": 0.7184941267522884,
-     "tier": "TOP PICK",
-     "units": "2.0",
-     "note": "EV +38.4% · >=70%",
-     "odds": 1.926,
-     "line": 2.5,
-     "edge": null,
-     "ev": 0.3838,
-     "convergence": true,
-     "odds_provider": "PropLine",
-     "odds_checked_at": "2026-12-31T16:10:18.935708+00:00",
-     "league_code": "KSA",
-     "league_label": "Saudi Pro League",
-     "home_team": "Al Kholood",
-     "away_team": "Al Hazem",
-     "home_logo": "data/logos/e440f6caa5f845d3.png",
-     "away_logo": "data/logos/cefd3829bf50cb06.png",
-     "crest_team": "Al Kholood",
-     "crest_logo": "data/logos/e440f6caa5f845d3.png",
-     "ev_alto": true,
-     "kelly_pct": 5.0
-    },
-    {
-     "match": "Al Ittihad vs Al Taawoun",
-     "market": "O/U 2.5",
-     "pick": "O/U 2.5: OVER",
-     "prob": 0.6562326256340889,
-     "tier": "MUY BUENO",
-     "units": null,
-     "note": null,
-     "league_code": "KSA",
-     "league_label": "Saudi Pro League",
-     "odds": 1.613,
-     "line": null,
-     "edge": null,
-     "ev": null,
-     "estado": "PENDIENTE"
     }
    ],
    "predictions": [
+    {
+     "home": "Al Ittihad",
+     "away": "Al Taawoun",
+     "home_logo": "data/logos/4cbfb556bd2137af.png",
+     "away_logo": "data/logos/6182eea99fbe2bad.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "KSA",
+     "league_label": "Saudi Pro League",
+     "context": "",
+     "extra": "",
+     "markets": [
+      {
+       "label": "1X2",
+       "pick": "Al Ittihad",
+       "prob": 0.7924973481917253,
+       "detail": "Local 79% · Empate 14% · Visitante 7%",
+       "strong": true
+      },
+      {
+       "label": "Doble Oportunidad",
+       "pick": "1X",
+       "prob": 0.9306940520252264,
+       "detail": "1X 93% · X2 21% · 12 86%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 2.5",
+       "pick": "OVER",
+       "prob": 0.6719255109371609,
+       "detail": "OVER 2.5 goles · 67%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under 1.5",
+       "pick": "OVER",
+       "prob": 0.8581862223838008,
+       "detail": "OVER 1.5 goles · 86%",
+       "strong": false
+      },
+      {
+       "label": "Over/Under casa",
+       "pick": "-",
+       "prob": null,
+       "detail": "Línea 2.5 · OVER 1.97 · UNDER 2.00",
+       "strong": false
+      },
+      {
+       "label": "BTTS (Ambos marcan)",
+       "pick": "NO",
+       "prob": 0.5502179748495926,
+       "detail": "BTTS Sí 45%",
+       "strong": false
+      },
+      {
+       "label": "Total Goles",
+       "pick": "-",
+       "prob": null,
+       "detail": "Goles esperados 3.42",
+       "strong": false
+      },
+      {
+       "label": "Hándicap Asiático",
+       "pick": "HOME -0.5",
+       "prob": 0.913596788109922,
+       "detail": "Línea -0.5 · HOME 91%",
+       "strong": true
+      },
+      {
+       "label": "Equipo O/U 1.5",
+       "pick": "VISITANTE UNDER",
+       "prob": 0.9379231911362105,
+       "detail": "VISITANTE UNDER 1.5 goles 94%",
+       "strong": false
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false,
+     "scoreboard": {
+      "context": "2-0 12.1% · 3-0 11.2% · 1-0 8.9%",
+      "markets": [
+       {
+        "label": "Marcador",
+        "pick": "2-0",
+        "prob": 0.1215,
+        "detail": "12.2%",
+        "strong": true
+       },
+       {
+        "label": "Marcador",
+        "pick": "3-0",
+        "prob": 0.1119,
+        "detail": "11.2%",
+        "strong": false
+       },
+       {
+        "label": "Marcador",
+        "pick": "1-0",
+        "prob": 0.0887,
+        "detail": "8.9%",
+        "strong": false
+       }
+      ],
+      "score_pick": "2-0",
+      "score_prob": 0.12145,
+      "league_label": "Saudi Pro League"
+     }
+    },
     {
      "home": "Al Kholood",
      "away": "Al Hazem",
@@ -1585,114 +1689,6 @@
      }
     },
     {
-     "home": "Al Ittihad",
-     "away": "Al Taawoun",
-     "home_logo": "data/logos/4cbfb556bd2137af.png",
-     "away_logo": "data/logos/6182eea99fbe2bad.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "KSA",
-     "league_label": "Saudi Pro League",
-     "context": "",
-     "extra": "",
-     "markets": [
-      {
-       "label": "1X2",
-       "pick": "Al Ittihad",
-       "prob": 0.7924973481917253,
-       "detail": "Local 79% · Empate 14% · Visitante 7%",
-       "strong": true
-      },
-      {
-       "label": "Doble Oportunidad",
-       "pick": "1X",
-       "prob": 0.9306940520252264,
-       "detail": "1X 93% · X2 21% · 12 86%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 2.5",
-       "pick": "OVER",
-       "prob": 0.6719255109371609,
-       "detail": "OVER 2.5 goles · 67%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under 1.5",
-       "pick": "OVER",
-       "prob": 0.8581862223838008,
-       "detail": "OVER 1.5 goles · 86%",
-       "strong": false
-      },
-      {
-       "label": "Over/Under casa",
-       "pick": "-",
-       "prob": null,
-       "detail": "Línea 3.5 · OVER 2.56 · UNDER 1.71",
-       "strong": false
-      },
-      {
-       "label": "BTTS (Ambos marcan)",
-       "pick": "NO",
-       "prob": 0.5502179748495926,
-       "detail": "BTTS Sí 45%",
-       "strong": false
-      },
-      {
-       "label": "Total Goles",
-       "pick": "-",
-       "prob": null,
-       "detail": "Goles esperados 3.42",
-       "strong": false
-      },
-      {
-       "label": "Hándicap Asiático",
-       "pick": "HOME -0.5",
-       "prob": 0.913596788109922,
-       "detail": "Línea -0.5 · HOME 91%",
-       "strong": true
-      },
-      {
-       "label": "Equipo O/U 1.5",
-       "pick": "VISITANTE UNDER",
-       "prob": 0.9379231911362105,
-       "detail": "VISITANTE UNDER 1.5 goles 94%",
-       "strong": false
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false,
-     "scoreboard": {
-      "context": "2-0 12.1% · 3-0 11.2% · 1-0 8.9%",
-      "markets": [
-       {
-        "label": "Marcador",
-        "pick": "2-0",
-        "prob": 0.1215,
-        "detail": "12.2%",
-        "strong": true
-       },
-       {
-        "label": "Marcador",
-        "pick": "3-0",
-        "prob": 0.1119,
-        "detail": "11.2%",
-        "strong": false
-       },
-       {
-        "label": "Marcador",
-        "pick": "1-0",
-        "prob": 0.0887,
-        "detail": "8.9%",
-        "strong": false
-       }
-      ],
-      "score_pick": "2-0",
-      "score_prob": 0.12145,
-      "league_label": "Saudi Pro League"
-     }
-    },
-    {
      "home": "Al Ettifaq",
      "away": "Al Fayha",
      "home_logo": "data/logos/23422510811fea60.png",
@@ -1794,18 +1790,18 @@
      }
     }
    ],
-   "elapsed_s": 62.4,
+   "elapsed_s": 43.2,
    "sport": "futbol",
    "sport_name": "Fútbol",
    "all_leagues": true,
-   "picks_total_brutos": 6,
+   "picks_total_brutos": 3,
    "picks_policy": {
     "mercados_excluidos": [],
     "min_prob": {
      "KSA": 0.6
     },
-    "conservados": 4,
-    "descartados": 2,
+    "conservados": 2,
+    "descartados": 1,
     "descartados_ev_extremo": 0
    }
   },
@@ -2140,7 +2136,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 12.0,
+   "elapsed_s": 8.6,
    "sport": "amfut",
    "sport_name": "NFL/NCAAF",
    "all_leagues": true,
@@ -2161,7 +2157,7 @@
    "league": "ALL",
    "league_label": "Todas las ligas",
    "n": 16,
-   "message": "16 partidos proyectados",
+   "message": "15 partidos proyectados",
    "picks": [
     {
      "match": "UConn Huskies @ Butler Bulldogs",
@@ -2229,13 +2225,13 @@
      "prob": 0.7085,
      "tier": "TOP PICK",
      "units": "2.0",
-     "note": ">=71% · momio 1.5587 · EV +10.4%",
+     "note": ">=71% · momio 1.5525 · EV +10.0%",
      "league_code": "NBA",
      "league_label": "NBA",
-     "odds": 1.559,
+     "odds": 1.552,
      "line": null,
      "edge": null,
-     "ev": 0.1043,
+     "ev": 0.0999,
      "convergence": true,
      "odds_provider": "",
      "odds_checked_at": "",
@@ -2247,7 +2243,7 @@
      "crest_team": "Brooklyn Nets",
      "crest_logo": "data/logos/1e8bfe669a4824d5.png",
      "ev_alto": true,
-     "kelly_pct": 4.68
+     "kelly_pct": 4.51
     },
     {
      "match": "Seoul Thunders @ Anyang JungKwanJang",
@@ -2333,9 +2329,9 @@
       },
       {
        "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.6106561491850065,
-       "detail": "Línea 228.5 · OVER 39% / UNDER 61%",
+       "pick": "OVER",
+       "prob": 0.9961828069642005,
+       "detail": "Línea 87.5 · OVER 100% / UNDER 0%",
        "strong": false
       },
       {
@@ -2346,24 +2342,24 @@
        "strong": false
       },
       {
-       "label": "Total 236.5",
-       "pick": "UNDER",
-       "prob": 0.8151,
-       "detail": "OVER 18% · UNDER 82%",
+       "label": "Total 79.5",
+       "pick": "OVER",
+       "prob": 1.0,
+       "detail": "OVER 100% · UNDER 0%",
        "strong": true
       },
       {
-       "label": "Total 234.5",
-       "pick": "UNDER",
-       "prob": 0.7919,
-       "detail": "OVER 21% · UNDER 79%",
+       "label": "Total 81.5",
+       "pick": "OVER",
+       "prob": 1.0,
+       "detail": "OVER 100% · UNDER 0%",
        "strong": true
       },
       {
-       "label": "Total 232.5",
-       "pick": "UNDER",
-       "prob": 0.7671,
-       "detail": "OVER 23% · UNDER 77%",
+       "label": "Total 83.5",
+       "pick": "OVER",
+       "prob": 1.0,
+       "detail": "OVER 100% · UNDER 0%",
        "strong": true
       },
       {
@@ -3166,92 +3162,6 @@
      "momentum_ok": false
     },
     {
-     "home": "Alba Berlin",
-     "away": "Rostock Seawolves",
-     "home_logo": "data/logos/e015cc63498f63d1.png",
-     "away_logo": "data/logos/270838027d3b3f5d.png",
-     "home_abbrev": "",
-     "away_abbrev": "",
-     "league_code": "GER",
-     "league_label": "BBL Alemania",
-     "context": "Probabilidad implícita del mercado",
-     "extra": "Probabilidad implícita del mercado",
-     "markets": [
-      {
-       "label": "Moneyline",
-       "pick": "Alba Berlin",
-       "prob": 0.7011772387008787,
-       "detail": "Local 70% · Visitante 30%",
-       "strong": true
-      },
-      {
-       "label": "Spread",
-       "pick": "Alba Berlin",
-       "prob": 0.5,
-       "detail": "Alba Berlin -7.5 · 50%",
-       "strong": false
-      },
-      {
-       "label": "Totales",
-       "pick": "OVER",
-       "prob": 0.5,
-       "detail": "Línea 177.5 · OVER 50% / UNDER 50%",
-       "strong": false
-      },
-      {
-       "label": "Puntos esperados",
-       "pick": "-",
-       "prob": null,
-       "detail": "Total 177.5",
-       "strong": false
-      },
-      {
-       "label": "Total 185.5",
-       "pick": "UNDER",
-       "prob": 0.7031,
-       "detail": "OVER 30% · UNDER 70%",
-       "strong": true
-      },
-      {
-       "label": "Total 169.5",
-       "pick": "OVER",
-       "prob": 0.7031,
-       "detail": "OVER 70% · UNDER 30%",
-       "strong": true
-      },
-      {
-       "label": "Total 171.5",
-       "pick": "OVER",
-       "prob": 0.6554,
-       "detail": "OVER 66% · UNDER 34%",
-       "strong": true
-      },
-      {
-       "label": "Spread +0.5",
-       "pick": "LOCAL",
-       "prob": 0.7475,
-       "detail": "Local 75% · Visitante 25%",
-       "strong": true
-      },
-      {
-       "label": "Spread +15.5",
-       "pick": "VISITANTE",
-       "prob": 0.7475,
-       "detail": "Local 25% · Visitante 75%",
-       "strong": true
-      },
-      {
-       "label": "Spread +13.5",
-       "pick": "VISITANTE",
-       "prob": 0.6915,
-       "detail": "Local 31% · Visitante 69%",
-       "strong": true
-      }
-     ],
-     "convergence": null,
-     "momentum_ok": false
-    },
-    {
      "home": "Suwon KT",
      "away": "Goyang Sono",
      "home_logo": "data/logos/588ecfc5c744729a.png",
@@ -3680,24 +3590,109 @@
      ],
      "convergence": null,
      "momentum_ok": false
+    },
+    {
+     "home": "Alba Berlin",
+     "away": "Rostock Seawolves",
+     "home_logo": "data/logos/e015cc63498f63d1.png",
+     "away_logo": "data/logos/270838027d3b3f5d.png",
+     "home_abbrev": "",
+     "away_abbrev": "",
+     "league_code": "GER",
+     "league_label": "BBL Alemania",
+     "context": "Probabilidad implícita del mercado",
+     "extra": "Probabilidad implícita del mercado",
+     "markets": [
+      {
+       "label": "Moneyline",
+       "pick": "Alba Berlin",
+       "prob": 0.7011772387008787,
+       "detail": "Local 70% · Visitante 30%",
+       "strong": true
+      },
+      {
+       "label": "Spread",
+       "pick": "Alba Berlin",
+       "prob": 0.5,
+       "detail": "Alba Berlin -7.5 · 50%",
+       "strong": false
+      },
+      {
+       "label": "Totales",
+       "pick": "OVER",
+       "prob": 0.5,
+       "detail": "Línea 177.5 · OVER 50% / UNDER 50%",
+       "strong": false
+      },
+      {
+       "label": "Puntos esperados",
+       "pick": "-",
+       "prob": null,
+       "detail": "Total 177.5",
+       "strong": false
+      },
+      {
+       "label": "Total 185.5",
+       "pick": "UNDER",
+       "prob": 0.7031,
+       "detail": "OVER 30% · UNDER 70%",
+       "strong": true
+      },
+      {
+       "label": "Total 169.5",
+       "pick": "OVER",
+       "prob": 0.7031,
+       "detail": "OVER 70% · UNDER 30%",
+       "strong": true
+      },
+      {
+       "label": "Total 171.5",
+       "pick": "OVER",
+       "prob": 0.6554,
+       "detail": "OVER 66% · UNDER 34%",
+       "strong": true
+      },
+      {
+       "label": "Spread +0.5",
+       "pick": "LOCAL",
+       "prob": 0.7475,
+       "detail": "Local 75% · Visitante 25%",
+       "strong": true
+      },
+      {
+       "label": "Spread +15.5",
+       "pick": "VISITANTE",
+       "prob": 0.7475,
+       "detail": "Local 25% · Visitante 75%",
+       "strong": true
+      },
+      {
+       "label": "Spread +13.5",
+       "pick": "VISITANTE",
+       "prob": 0.6915,
+       "detail": "Local 31% · Visitante 69%",
+       "strong": true
+      }
+     ],
+     "convergence": null,
+     "momentum_ok": false
     }
    ],
-   "elapsed_s": 74.6,
+   "elapsed_s": 67.5,
    "sport": "basquet",
    "sport_name": "Básquetbol",
    "all_leagues": true,
-   "picks_total_brutos": 8,
+   "picks_total_brutos": 7,
    "picks_policy": {
     "mercados_excluidos": [],
     "min_prob": {
      "CHN": 0.65,
-     "GER": 0.75,
      "KOR": 0.65,
      "NBA": 0.75,
      "NCAA": 0.75
     },
     "conservados": 4,
-    "descartados": 4,
+    "descartados": 3,
     "descartados_ev_extremo": 0
    }
   },
@@ -3728,16 +3723,16 @@
      "market": "Spread",
      "pick": "SPREAD: Utah Mammoth +1.5",
      "pick_side": "HOME",
-     "prob": 0.7346,
+     "prob": 0.7325,
      "tier": "MUY BUENO",
      "units": "1.5",
-     "note": ">=73% · Utah Mammoth +1.5 · momio 1.4386 · EV +5.7%",
+     "note": ">=73% · Utah Mammoth +1.5 · momio 1.4484 · EV +6.1%",
      "league_code": "NHL",
      "league_label": "NHL",
-     "odds": 1.439,
+     "odds": 1.448,
      "line": 1.5,
      "edge": null,
-     "ev": 0.0568,
+     "ev": 0.061,
      "convergence": false,
      "odds_provider": "",
      "odds_checked_at": "",
@@ -3748,7 +3743,7 @@
      "crest_team": "Utah Mammoth",
      "crest_logo": "data/logos/fa4d141685f5d7e7.png",
      "ev_alto": true,
-     "kelly_pct": 3.25
+     "kelly_pct": 3.39
     },
     {
      "match": "Montreal Canadiens @ Tampa Bay Lightning",
@@ -3782,16 +3777,16 @@
      "market": "Spread",
      "pick": "SPREAD: Montreal Canadiens +1.5",
      "pick_side": "AWAY",
-     "prob": 0.7109,
+     "prob": 0.7162,
      "tier": "BUENO",
      "units": "1.0",
-     "note": "EV -2.3% · >=71% · Montreal Canadiens +1.5 · momio 1.3745 · favorito del mercado · sin historico",
+     "note": "EV -2.2% · >=72% · Montreal Canadiens +1.5 · momio 1.365 · favorito del mercado · sin historico",
      "league_code": "NHL",
      "league_label": "NHL",
-     "odds": 1.375,
+     "odds": 1.365,
      "line": 1.5,
      "edge": null,
-     "ev": -0.0229,
+     "ev": -0.0224,
      "convergence": false,
      "odds_provider": "",
      "odds_checked_at": "",
@@ -3825,16 +3820,16 @@
      "market": "Moneyline",
      "pick": "ML: HOME (Dallas Stars)",
      "pick_side": "HOME",
-     "prob": 0.6192,
+     "prob": 0.6099,
      "tier": "BUENO",
      "units": "1.0",
-     "note": ">=62% · momio 1.6993 · EV +5.2%",
+     "note": ">=61% · momio 1.7634 · EV +7.5%",
      "league_code": "NHL",
      "league_label": "NHL",
-     "odds": 1.699,
+     "odds": 1.763,
      "line": null,
      "edge": null,
-     "ev": 0.0522,
+     "ev": 0.0755,
      "convergence": true,
      "odds_provider": "",
      "odds_checked_at": "",
@@ -3845,7 +3840,7 @@
      "crest_team": "Dallas Stars",
      "crest_logo": "data/logos/6e33052bfb927bab.png",
      "ev_alto": true,
-     "kelly_pct": 1.86
+     "kelly_pct": 2.47
     }
    ],
    "predictions": [
@@ -3864,21 +3859,21 @@
       {
        "label": "Moneyline",
        "pick": "Carolina Hurricanes",
-       "prob": 0.7269,
+       "prob": 0.7278,
        "detail": "Local 27% · Visitante 73% · Elo+ML+Poisson+mercado",
        "strong": true
       },
       {
        "label": "Puck Line",
        "pick": "Detroit Red Wings +1.5",
-       "prob": 0.5061,
-       "detail": "Línea +1.5 · Detroit Red Wings 51%",
+       "prob": 0.505,
+       "detail": "Línea +1.5 · Detroit Red Wings 50%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5267,
+       "prob": 0.53,
        "detail": "Línea 6.5 · OVER 47% / UNDER 53%",
        "strong": false
       },
@@ -3908,22 +3903,22 @@
       {
        "label": "Moneyline",
        "pick": "Ottawa Senators",
-       "prob": 0.6904,
+       "prob": 0.6916,
        "detail": "Local 69% · Visitante 31% · Elo+ML+Poisson+mercado",
        "strong": true
       },
       {
        "label": "Puck Line",
        "pick": "Ottawa Senators -1.5",
-       "prob": 0.5175,
+       "prob": 0.5191,
        "detail": "Línea -1.5 · Ottawa Senators 52%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5237,
-       "detail": "Línea 6.5 · OVER 48% / UNDER 52%",
+       "prob": 0.5362,
+       "detail": "Línea 6.5 · OVER 46% / UNDER 54%",
        "strong": false
       },
       {
@@ -3952,22 +3947,22 @@
       {
        "label": "Moneyline",
        "pick": "Montreal Canadiens",
-       "prob": 0.5223,
-       "detail": "Local 48% · Visitante 52% · Mercado (devig)",
+       "prob": 0.5048,
+       "detail": "Local 50% · Visitante 50% · Mercado (devig)",
        "strong": false
       },
       {
        "label": "Puck Line",
-       "pick": "Tampa Bay Lightning +1.5",
-       "prob": 0.7208,
-       "detail": "Línea +1.5 · Tampa Bay Lightning 72%",
+       "pick": "Montreal Canadiens +1.5",
+       "prob": 0.7162,
+       "detail": "Línea +1.5 · Montreal Canadiens 72%",
        "strong": true
       },
       {
        "label": "Totales",
-       "pick": "UNDER",
-       "prob": 0.5094,
-       "detail": "Línea 5.5 · OVER 49% / UNDER 51%",
+       "pick": "OVER",
+       "prob": 0.5047,
+       "detail": "Línea 5.5 · OVER 50% / UNDER 50%",
        "strong": false
       }
      ],
@@ -3989,21 +3984,21 @@
       {
        "label": "Moneyline",
        "pick": "Washington Capitals",
-       "prob": 0.5375,
+       "prob": 0.5434,
        "detail": "Local 46% · Visitante 54% · Elo+ML+Poisson+mercado",
        "strong": false
       },
       {
        "label": "Puck Line",
        "pick": "Columbus Blue Jackets +1.5",
-       "prob": 0.579,
+       "prob": 0.5751,
        "detail": "Línea +1.5 · Columbus Blue Jackets 58%",
        "strong": false
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5018,
+       "prob": 0.5037,
        "detail": "Línea 6.5 · OVER 50% / UNDER 50%",
        "strong": false
       },
@@ -4033,22 +4028,22 @@
       {
        "label": "Moneyline",
        "pick": "Vegas Golden Knights",
-       "prob": 0.5796,
+       "prob": 0.5828,
        "detail": "Local 58% · Visitante 42% · Elo+ML+Poisson+mercado",
        "strong": false
       },
       {
        "label": "Puck Line",
        "pick": "St. Louis Blues +1.5",
-       "prob": 0.623,
+       "prob": 0.6207,
        "detail": "Línea +1.5 · St. Louis Blues 62%",
        "strong": true
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5256,
-       "detail": "Línea 6.5 · OVER 47% / UNDER 53%",
+       "prob": 0.5236,
+       "detail": "Línea 6.5 · OVER 48% / UNDER 52%",
        "strong": false
       },
       {
@@ -4077,22 +4072,22 @@
       {
        "label": "Moneyline",
        "pick": "Colorado Avalanche",
-       "prob": 0.5384,
+       "prob": 0.5421,
        "detail": "Local 46% · Visitante 54% · Elo+ML+Poisson+mercado",
        "strong": false
       },
       {
        "label": "Puck Line",
        "pick": "Utah Mammoth +1.5",
-       "prob": 0.7346,
+       "prob": 0.7325,
        "detail": "Línea +1.5 · Utah Mammoth 73%",
        "strong": true
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5026,
-       "detail": "Línea 6.5 · OVER 50% / UNDER 50%",
+       "prob": 0.5057,
+       "detail": "Línea 6.5 · OVER 49% / UNDER 51%",
        "strong": false
       },
       {
@@ -4121,21 +4116,21 @@
       {
        "label": "Moneyline",
        "pick": "Winnipeg Jets",
-       "prob": 0.5651,
+       "prob": 0.566,
        "detail": "Local 43% · Visitante 57% · Elo+ML+Poisson+mercado",
        "strong": false
       },
       {
        "label": "Puck Line",
        "pick": "Calgary Flames +1.5",
-       "prob": 0.6462,
-       "detail": "Línea +1.5 · Calgary Flames 65%",
+       "prob": 0.645,
+       "detail": "Línea +1.5 · Calgary Flames 64%",
        "strong": true
       },
       {
        "label": "Totales",
        "pick": "UNDER",
-       "prob": 0.5267,
+       "prob": 0.5277,
        "detail": "Línea 6.5 · OVER 47% / UNDER 53%",
        "strong": false
       },
@@ -4165,22 +4160,22 @@
       {
        "label": "Moneyline",
        "pick": "Dallas Stars",
-       "prob": 0.6192,
-       "detail": "Local 62% · Visitante 38% · Elo+ML+Poisson+mercado",
+       "prob": 0.6099,
+       "detail": "Local 61% · Visitante 39% · Elo+ML+Poisson+mercado",
        "strong": true
       },
       {
        "label": "Puck Line",
        "pick": "New York Rangers +1.5",
-       "prob": 0.6142,
-       "detail": "Línea +1.5 · New York Rangers 61%",
+       "prob": 0.6195,
+       "detail": "Línea +1.5 · New York Rangers 62%",
        "strong": true
       },
       {
        "label": "Totales",
        "pick": "OVER",
-       "prob": 0.5013,
-       "detail": "Línea 5.5 · OVER 50% / UNDER 50%",
+       "prob": 0.5113,
+       "detail": "Línea 5.5 · OVER 51% / UNDER 49%",
        "strong": false
       },
       {
@@ -4225,7 +4220,7 @@
      "momentum_ok": false
     }
    ],
-   "elapsed_s": 8.2,
+   "elapsed_s": 7.7,
    "sport": "hockey",
    "sport_name": "Hockey sobre hielo",
    "all_leagues": true,
